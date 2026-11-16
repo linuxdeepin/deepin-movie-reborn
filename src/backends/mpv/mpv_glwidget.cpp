@@ -462,6 +462,7 @@ namespace dmr {
 
         QPixmap pixmap2;
         QImage img1=QIcon::fromTheme("deepin-movie").pixmap(130, 130).toImage();
+        img1.setDevicePixelRatio(qApp->devicePixelRatio());
         pixmap2=pixmap2.fromImage(img1);
 
         QPainter painter(&pixmap);
@@ -477,6 +478,7 @@ namespace dmr {
 
         QPixmap pixmap4;
         QImage img2=QIcon::fromTheme("deepin-movie").pixmap(130, 130).toImage();
+        img2.setDevicePixelRatio(qApp->devicePixelRatio());
         pixmap4=pixmap4.fromImage(img2);
 
         QPainter painter1(&pixmap3);
@@ -733,7 +735,7 @@ namespace dmr {
         //HACK: we assume if any of width or height is 380, then we are in mini mode
         auto vp = rect().size();
 
-        auto bg_size = QSizeF(m_imgBgDark.size()) / devicePixelRatioF();
+        auto bg_size = QSizeF(m_imgBgDark.size()) / m_imgBgDark.devicePixelRatio();
         m_bInMiniMode = vp.width() <= 380 || vp.height() <= 380;
         auto tex_sz = m_bInMiniMode ? bg_size/2 : bg_size;
 

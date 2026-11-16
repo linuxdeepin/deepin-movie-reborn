@@ -513,9 +513,11 @@ void PlayerEngine::paintEvent(QPaintEvent *e)
         if (_state != Idle && m_bAudio) {
             p.fillRect(rect, QBrush(QColor(0, 0, 0)));
         } else {
-            QImage icon = QIcon::fromTheme("deepin-movie").pixmap(130, 130).toImage();;
+            qreal dpr = qApp->devicePixelRatio();
+            QImage icon = QIcon::fromTheme("deepin-movie").pixmap(130, 130).toImage();
+            icon.setDevicePixelRatio(dpr);
             QPixmap pix = QPixmap::fromImage(icon);
-            QPointF pos = rect.center() - QPoint(pix.width() / 2, pix.height() / 2) / devicePixelRatioF();
+            QPointF pos = rect.center() - QPointF(pix.width() / 2.0 / dpr, pix.height() / 2.0 / dpr);
 
             if (DGuiApplicationHelper::LightType == DGuiApplicationHelper::instance()->themeType()) {
                 p.fillRect(rect, QBrush(QColor(255, 255, 255)));
