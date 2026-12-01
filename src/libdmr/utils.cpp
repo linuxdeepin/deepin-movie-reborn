@@ -1,5 +1,5 @@
 // Copyright (C) 2020 ~ 2021, Deepin Technology Co., Ltd. <support@deepin.org>
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -515,10 +515,26 @@ bool ValidateScreenshotPath(const QString &path)
 
 QImage LoadHiDPIImage(const QString &filename)
 {
+    return LoadHiDPIImage(filename, qApp->devicePixelRatio());
+}
+
+/**
+ * @brief LoadHiDPIImage 按指定 DPR 光栅化并打标图片
+ *
+ * 位图应以目标绘制设备的 DPR 生成并标记。应用级 DPR
+ * （qApp->devicePixelRatio()/QScreen）可能与目标窗口不一致（分数缩放、
+ * 多屏 DPR 不同），需要绘制到某个窗口的位图应传该窗口的
+ * devicePixelRatioF()，保证"按哪个 DPR 取图、就按哪个 DPR 标记"，
+ * 几何换算才自洽。
+ */
+QImage LoadHiDPIImage(const QString &filename, qreal dpr)
+{
+    if (dpr <= 0.0)
+        dpr = qApp->devicePixelRatio();
     QImageReader reader(filename);
-    reader.setScaledSize(reader.size() * qApp->devicePixelRatio());
+    reader.setScaledSize(reader.size() * dpr);
     auto img =  reader.read();
-    img.setDevicePixelRatio(qApp->devicePixelRatio());
+    img.setDevicePixelRatio(dpr);
     return img;
 }
 
