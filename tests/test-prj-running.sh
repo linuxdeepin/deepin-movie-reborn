@@ -86,7 +86,17 @@ mkdir -p "${projectdir}/tests/assets/DMovie"
 test_exit_code=0
 
 # 重置历史覆盖率计数
-lcov --directory "${build_path}" --zerocounters >/dev/null 2>&1 || true
+# CI 镜像 lcov 为 2.x：对 gcov 计数器与源码不一致（inconsistent/mismatch）
+# 直接报错中断，任一阶段失败都会导致覆盖率无法产出。
+# 因此每一步 lcov/genhtml 都需要带上 --ignore-errors
+# （lcov 1.x 不支持 --ignore-errors，保持原行为）。
+LCOV_MAJOR=$(lcov --version 2>/dev/null | grep -oE '[0-9]+(\.[0-9]+)+' | head -1 | cut -d. -f1)
+LCOV_IGN=""
+if [ "${LCOV_MAJOR:-0}" -ge 2 ]; then
+    LCOV_IGN="--ignore-errors inconsistent,mismatch"
+fi
+
+lcov $LCOV_IGN --directory "${build_path}" --zerocounters >/dev/null 2>&1 || true
 
 mkdir -p "${build_path}/report"
 
@@ -252,13 +262,13 @@ run_suite "ut_dmr-test" "ut_dmr-test" "report_dmr-test.xml" "${RUNNER_UI[@]}"
 workdir="${build_path}"
 
 #统计代码覆盖率并生成html报告 (各步骤失败仅降级,不中断)
-lcov -d "${workdir}" -c -o ./coverage.info || true
+lcov $LCOV_IGN -d "${workdir}" -c -o ./coverage.info || true
 
 # 仅保留项目 src 源码, 去掉单测代码自身与系统头
-lcov --extract ./coverage.info '*/src/*' -o ./coverage.info || true
-lcov --remove  ./coverage.info '*/tests/*' -o ./coverage.info || true
+lcov $LCOV_IGN --extract ./coverage.info '*/src/*' -o ./coverage.info || true
+lcov $LCOV_IGN --remove  ./coverage.info '*/tests/*' -o ./coverage.info || true
 
-genhtml -o ./html ./coverage.info || true
+genhtml $LCOV_IGN -o ./html ./coverage.info || true
 mv ./html/index.html ./html/cov_deepin-movie-reborn.html 2>/dev/null || true
 
 #对结果收集至指定文件夹 (report 与构建目录为同一目录时无需拷贝)
