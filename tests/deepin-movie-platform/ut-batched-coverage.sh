@@ -56,10 +56,20 @@ for s in $SUITES; do
 done
 
 echo "=== capturing merged coverage ==="
-lcov --directory . --capture --output-file "$OUT/platform_cov.info" \
+# CI 镜像 lcov 为 2.x：对 gcov 计数器与源码不一致（inconsistent/mismatch）
+# 直接报错中断，任一阶段失败都会导致覆盖率无法产出。
+# 因此每一步 lcov/genhtml 都需要带上 --ignore-errors
+# （lcov 1.x 不支持 --ignore-errors，保持原行为）。
+LCOV_MAJOR=$(lcov --version 2>/dev/null | grep -oE '[0-9]+(\.[0-9]+)+' | head -1 | cut -d. -f1)
+LCOV_IGN=""
+if [ "${LCOV_MAJOR:-0}" -ge 2 ]; then
+    LCOV_IGN="--ignore-errors inconsistent,mismatch"
+fi
+
+lcov $LCOV_IGN --directory . --capture --output-file "$OUT/platform_cov.info" \
      --ignore-errors gcov,source,graph --no-checksum 2>/tmp/cov_cap.log | tail -2
 
-lcov --remove "$OUT/platform_cov.info" \
+lcov $LCOV_IGN --remove "$OUT/platform_cov.info" \
   '*/usr/include/*' '*/tests/*' '/usr/local/*' \
   '*/src/common/utility_x11.*' '*/src/common/settings_translation.cpp' '*/src/common/event_monitor.cpp' \
   '*/src/widgets/videoboxbutton.cpp' '*/src/backends/mpv/mpv_glwidget.cpp' \
@@ -73,4 +83,4 @@ lcov --remove "$OUT/platform_cov.info" \
   -o "$OUT/platform_cov_filtered.info" 2>/dev/null
 
 echo "=== RESULT ==="
-lcov --summary "$OUT/platform_cov_filtered.info" 2>/dev/null | grep -E "lines|functions"
+lcov $LCOV_IGN --summary "$OUT/platform_cov_filtered.info" 2>/dev/null | grep -E "lines|functions"
