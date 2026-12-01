@@ -513,12 +513,13 @@ void PlayerEngine::paintEvent(QPaintEvent *e)
         if (_state != Idle && m_bAudio) {
             p.fillRect(rect, QBrush(QColor(0, 0, 0)));
         } else {
-            qreal dpr = devicePixelRatioF();
-            int iconSize = static_cast<int>(130 * dpr);
-            QImage icon = QIcon::fromTheme("deepin-movie").pixmap(iconSize, iconSize).toImage();
-            icon.setDevicePixelRatio(dpr);
+            // 同上：位图按目标窗口 DPR 取，居中按图片自身 DPR 还原逻辑尺寸。
+            // 非合成/Wayland 下由该 paintEvent 绘制启动 IDLE 图标。
+            QWindow *win = window() ? window()->windowHandle() : nullptr;
+            QImage icon = QIcon::fromTheme("deepin-movie").pixmap(win, QSize(130, 130)).toImage();
             QPixmap pix = QPixmap::fromImage(icon);
-            QPointF pos = rect.center() - QPointF(pix.width() / 2.0 / dpr, pix.height() / 2.0 / dpr);
+            QPointF pos = rect.center() - QPointF(pix.width() / 2.0 / pix.devicePixelRatio(),
+                                                  pix.height() / 2.0 / pix.devicePixelRatio());
 
             if (DGuiApplicationHelper::LightType == DGuiApplicationHelper::instance()->themeType()) {
                 p.fillRect(rect, QBrush(QColor(255, 255, 255)));

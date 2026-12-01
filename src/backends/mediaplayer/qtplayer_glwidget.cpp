@@ -1,5 +1,5 @@
 // Copyright (C) 2020 ~ 2021, Deepin Technology Co., Ltd. <support@deepin.org>
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -330,33 +330,38 @@ namespace dmr {
 
     void QtPlayerGLWidget::prepareSplashImages()
     {
+        // 位图按目标窗口的 DPR 光栅化并标记，避免应用级 DPR 与窗口 DPR
+        // 不一致时几何换算出错。
+        const qreal dpr = devicePixelRatioF();
+        QWindow *win = window() ? window()->windowHandle() : nullptr;
+
         QPixmap pixmap;
-        QImage img=utils::LoadHiDPIImage(":/resources/icons/dark/init-splash-bac.svg");
+        QImage img=utils::LoadHiDPIImage(":/resources/icons/dark/init-splash-bac.svg", dpr);
         pixmap=pixmap.fromImage(img);
 
         QPixmap pixmap2;
-        QImage img1=QIcon::fromTheme("deepin-movie").pixmap(130, 130).toImage();
+        QImage img1=QIcon::fromTheme("deepin-movie").pixmap(win, QSize(130, 130)).toImage();
         pixmap2=pixmap2.fromImage(img1);
 
         QPainter painter(&pixmap);
         painter.drawPixmap(98,127,pixmap2);
         m_imgBgDark=pixmap.toImage();
-        m_imgBgDark.setDevicePixelRatio(qApp->devicePixelRatio());
+        m_imgBgDark.setDevicePixelRatio(dpr);
 
         QPixmap pixmap3;
         QImage image(pixmap.size(),QImage::Format_Alpha8);
         image.fill(QColor(0, 0, 0, 0));
-        image.setDevicePixelRatio(qApp->devicePixelRatio());
+        image.setDevicePixelRatio(dpr);
         pixmap3=pixmap3.fromImage(image);
 
         QPixmap pixmap4;
-        QImage img2=QIcon::fromTheme("deepin-movie").pixmap(130, 130).toImage();
+        QImage img2=QIcon::fromTheme("deepin-movie").pixmap(win, QSize(130, 130)).toImage();
         pixmap4=pixmap4.fromImage(img2);
 
         QPainter painter1(&pixmap3);
         painter1.drawPixmap(98,127,pixmap4);
         m_imgBgLight = pixmap3.toImage();
-        m_imgBgLight.setDevicePixelRatio(qApp->devicePixelRatio());
+        m_imgBgLight.setDevicePixelRatio(dpr);
     }
 
     //cppcheck误报
@@ -585,7 +590,8 @@ namespace dmr {
         //HACK: we assume if any of width or height is 380, then we are in mini mode
         auto vp = rect().size();
 
-        auto bg_size = QSizeF(m_imgBgDark.size()) / devicePixelRatioF();
+        // 用图片自身的 DPR 还原逻辑尺寸（splash 位图按窗口 DPR 生成并标记）。
+        auto bg_size = QSizeF(m_imgBgDark.size()) / m_imgBgDark.devicePixelRatio();
         m_bInMiniMode = vp.width() <= 380 || vp.height() <= 380;
         auto tex_sz = m_bInMiniMode ? bg_size/2 : bg_size;
 
