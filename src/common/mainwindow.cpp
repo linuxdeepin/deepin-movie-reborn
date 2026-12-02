@@ -198,6 +198,8 @@ static QWidget *createDecodeOptionHandle(QObject *pObj)
     DSettingsOption *pSettingOption = qobject_cast<DTK_CORE_NAMESPACE::DSettingsOption *>(pObj);
     QWidget *mainWidget = new QWidget;
     QComboBox *combobox = new QComboBox;
+    combobox->setObjectName("DecodeOptionComboBox");
+    combobox->setAccessibleName("DecodeOptionComboBox");
     QHBoxLayout *pLayout = new QHBoxLayout;
 
     combobox->addItems(pSettingOption->data("items").toStringList());
@@ -333,6 +335,8 @@ static QWidget *createSelectableLineEditOptionHandle(QObject *pObj)
 
     pMainWid->setLayout(pLayout);
     DIconButton *pIconButton = new DIconButton(nullptr);
+    pIconButton->setObjectName("SelectElementButton");
+    pIconButton->setAccessibleName("SelectElementButton");
     pIconButton->setIcon(DStyle::SP_SelectElement);
 
     pLineEdit->setObjectName("OptionSelectableLineEdit");

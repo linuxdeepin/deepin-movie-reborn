@@ -336,6 +336,8 @@ static QWidget *createSelectableLineEditOptionHandle(QObject *pObj)
 
     pMainWid->setLayout(pLayout);
     DIconButton *pIconButton = new DIconButton(nullptr);
+    pIconButton->setObjectName("SelectElementButton");
+    pIconButton->setAccessibleName("SelectElementButton");
     pIconButton->setIcon(DStyle::SP_SelectElement);
 
     pLineEdit->setFixedHeight(21);
