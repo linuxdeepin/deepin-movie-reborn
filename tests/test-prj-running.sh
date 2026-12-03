@@ -44,7 +44,15 @@ cd "${build_path}"
 #  - RUNNER_UI   : platform/ut_dmr 的用例只依赖事件派发/定时器/widget 状态,
 #                  走 Qt offscreen (dxcb+Xvfb 软件渲染下多套用例崩溃)
 if command -v xvfb-run >/dev/null 2>&1; then
-    RUNNER_MOVIE=(xvfb-run -a --server-args="-screen 0 1600x1200x24" env DMR_UT_XVFB=1)
+    # 软件渲染: Xvfb 默认无 GPU, QOpenGLWidget/mpv 的 GL 用例需要 GLX 软渲染
+    # (#603: 无 mesa DRI 驱动时 MpvGLWidget/MpvProxy 等用例全崩/挂死被剔除);
+    # LIBGL_ALWAYS_SOFTWARE=1 强制 llvmpipe, 不依赖宿主 GPU
+    if ! dpkg -s libgl1-mesa-dri >/dev/null 2>&1; then
+        echo ">>> installing libgl1-mesa-dri (software GL for Xvfb)"
+        apt-get install -y -qq libgl1-mesa-dri \
+            || echo "WARN: failed to install libgl1-mesa-dri, GL tests may fail" >&2
+    fi
+    RUNNER_MOVIE=(xvfb-run -a --server-args="-screen 0 1600x1200x24" env DMR_UT_XVFB=1 LIBGL_ALWAYS_SOFTWARE=1)
 else
     RUNNER_MOVIE=(env DMR_UT_FORCE_DISPLAY=1)
     export DISPLAY="${DISPLAY:-:0}"
