@@ -39,6 +39,21 @@ mkdir -p "${report_path}"
 
 cd "${build_path}"
 
+# UT 容器可能未预装运行期工具，缺则自动补装（容器内为 root，无需 sudo）：
+# - ffmpeg: gen_assets.sh 现场合成测试媒体（H.264/AAC/MP3 编码）必需
+# - xvfb  : 真实 mpv 渲染用例需要 X11（xvfb-run）
+# ⚠ 必须在下方 RUNNER_MOVIE 判定之前安装：#615 实证先判 xvfb-run 后装
+# xvfb 时，容器缺 xvfb-run 会走 FORCE_DISPLAY 分支，mesa-dri/LIBGL 全部跳过
+if ! command -v ffmpeg >/dev/null 2>&1; then
+    echo ">>> installing ffmpeg"
+    apt-get update -qq && apt-get install -y -qq ffmpeg \
+        || { echo "ERROR: failed to install ffmpeg" >&2; exit 1; }
+fi
+if ! command -v xvfb-run >/dev/null 2>&1; then
+    echo ">>> installing xvfb"
+    apt-get install -y -qq xvfb || echo "WARN: failed to install xvfb, playback tests may fail" >&2
+fi
+
 # 运行环境分两类:
 #  - RUNNER_MOVIE: deepin-movie-test 含真实 mpv 视频渲染用例, 必须 X11 (Xvfb)
 #  - RUNNER_UI   : platform/ut_dmr 的用例只依赖事件派发/定时器/widget 状态,
@@ -76,19 +91,6 @@ cmake -DCMAKE_BUILD_TYPE=Debug \
 
 # 编译三个单测目标
 make -j"$(nproc)" deepin-movie-test deepin-movie-platform-test ut_dmr-test || exit 1
-
-# UT 容器可能未预装运行期工具，缺则自动补装（容器内为 root，无需 sudo）：
-# - ffmpeg: gen_assets.sh 现场合成测试媒体（H.264/AAC/MP3 编码）必需
-# - xvfb  : 真实 mpv 渲染用例需要 X11（xvfb-run），缺失会退化为无显示环境
-if ! command -v ffmpeg >/dev/null 2>&1; then
-    echo ">>> installing ffmpeg"
-    apt-get update -qq && apt-get install -y -qq ffmpeg \
-        || { echo "ERROR: failed to install ffmpeg" >&2; exit 1; }
-fi
-if ! command -v xvfb-run >/dev/null 2>&1; then
-    echo ">>> installing xvfb"
-    apt-get install -y -qq xvfb || echo "WARN: failed to install xvfb, playback tests may fail" >&2
-fi
 
 # 测试媒体资产不入库（.gitignore，见 tests/assets/gen_assets.sh），由 ffmpeg 现场合成。
 # CI 的 source_sync 步骤执行 git clean -fdx 会把它们删掉，资产缺失会导致播放类用例
