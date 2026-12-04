@@ -57,6 +57,8 @@ DMenu *ActionFactory::titlebarMenu()
     if (!m_pTitlebarMenu) {
         qCDebug(appMovie) << "Titlebar menu is null, creating new titlebar menu.";
         DMenu *pMenu_p = new DMenu();
+        pMenu_p->setObjectName("TitlebarMenu");
+        pMenu_p->setAccessibleName("TitlebarMenu");
         DEF_ACTION(tr("Open file"), ActionKind::OpenFileList);
         if (!CompositingManager::isPadSystem()) {
             qCDebug(appMovie) << "System is not a pad system. Adding desktop menu items.";
@@ -73,6 +75,8 @@ DMenu *ActionFactory::titlebarMenu()
             {
                 DMenu *pParent = pMenu_p;
                 DMenu *pMenu = new DMenu(tr("Play Mode"));
+                pMenu->setObjectName("PlayModeMenu");
+                pMenu->setAccessibleName("PlayModeMenu");
                 QActionGroup *pActionGroup = new QActionGroup(pMenu);
                 DEF_ACTION_CHECKED_GROUP(tr("Order Play"), ActionKind::OrderPlay, pActionGroup);
                 DEF_ACTION_CHECKED_GROUP(tr("Shuffle Play"), ActionKind::ShufflePlay, pActionGroup);
@@ -214,6 +218,8 @@ DMenu *ActionFactory::mainContextMenu()
             {
                 DMenu *parent_track = pMenu;
                 DMenu *pMenutemp = new DMenu(tr("Track"));
+                pMenutemp->setObjectName("TrackMenu");
+                pMenutemp->setAccessibleName("TrackMenu");
                 m_pTracksMenu = pMenutemp;
                 //DEF_ACTION(tr("Select Track"), ActionKind::SelectTrack);
                 parent_track->addMenu(pMenutemp);
