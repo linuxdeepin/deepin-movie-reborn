@@ -71,6 +71,7 @@ mpv_handle *ut_fakeHandle()
 struct UtProp {
     QString name;
     QString value;
+    uint64_t userdata {0};
 };
 static QVector<UtProp> g_ut_props;        // my_set_property（m_bInited=true 时）
 static QVector<UtProp> g_ut_propsAsync;   // my_set_property_async
@@ -146,7 +147,7 @@ int ut_setProperty_stub(mpv_handle *ctx, const char *name, mpv_format format, vo
     QString v;
     if (data && format == MPV_FORMAT_NODE)
         v = ut_nodeToString(static_cast<mpv_node *>(data));
-    g_ut_props.append({n, v});
+    g_ut_props.append({n, v, 0});
     return 0;
 }
 
@@ -159,7 +160,7 @@ int ut_setPropertyAsync_stub(mpv_handle *ctx, uint64_t userdata, const char *nam
     QString v;
     if (data && format == MPV_FORMAT_NODE)
         v = ut_nodeToString(static_cast<mpv_node *>(data));
-    g_ut_propsAsync.append({n, v});
+    g_ut_propsAsync.append({n, v, userdata});
     return 0;
 }
 
@@ -266,9 +267,26 @@ void ut_freeNodecontents_stub(mpv_node *node)
 // ============================ 事件序列 stub ============================
 
 static QVector<mpv_event_id> g_ut_eventSeq;
+static QVector<uint64_t> g_ut_eventUserdatas;
+static QVector<int> g_ut_eventErrors;
 static int g_ut_evIdx = 0;
 static mpv_event g_ut_lastEvent;
 static mpv_event_end_file g_ut_endFileData;
+
+void ut_appendEvent(mpv_event_id id, uint64_t userdata = 0, int error = 0)
+{
+    g_ut_eventSeq.append(id);
+    g_ut_eventUserdatas.append(userdata);
+    g_ut_eventErrors.append(error);
+}
+
+void ut_clearEventMeta()
+{
+    g_ut_eventSeq.clear();
+    g_ut_eventUserdatas.clear();
+    g_ut_eventErrors.clear();
+    g_ut_evIdx = 0;
+}
 
 mpv_event *ut_waitEvent_stub(mpv_handle *ctx, double timeout)
 {
@@ -281,10 +299,12 @@ mpv_event *ut_waitEvent_stub(mpv_handle *ctx, double timeout)
         g_ut_lastEvent.data = nullptr;
         return &g_ut_lastEvent;
     }
-    mpv_event_id id = g_ut_eventSeq[g_ut_evIdx++];
+    const int idx = g_ut_evIdx++;
+    mpv_event_id id = g_ut_eventSeq[idx];
     g_ut_lastEvent.event_id = id;
-    g_ut_lastEvent.error = 0;
-    g_ut_lastEvent.reply_userdata = 0;
+    g_ut_lastEvent.error = idx < g_ut_eventErrors.size() ? g_ut_eventErrors[idx] : 0;
+    g_ut_lastEvent.reply_userdata = idx < g_ut_eventUserdatas.size()
+            ? g_ut_eventUserdatas[idx] : 0;
     g_ut_lastEvent.data = nullptr;
     if (id == MPV_EVENT_END_FILE) {
         g_ut_endFileData.reason = MPV_END_FILE_REASON_EOF;
@@ -404,6 +424,24 @@ private:
 // GTest fixture（TEST_F 规范要求）；无前置状态，各用例自建 stub/proxy
 // 用例命名规范：TEST_F(MpvProxyTest, {MethodName}_{Scenario}_{Expected})
 class MpvProxyTest : public ::testing::Test {};
+
+class MpvProxyGeometryTest : public ::testing::Test
+{
+protected:
+    void SetUp() override
+    {
+        ut_clearEventMeta();
+        ut_resetRecorders();
+    }
+
+    void TearDown() override
+    {
+        ut_clearEventMeta();
+    }
+};
+
+constexpr uint64_t kUtVideoOutputDisableTag = 3;
+constexpr uint64_t kUtVideoOutputRestoreTag = 4;
 
 void ut_installMpvStubs(MpvProxy *proxy);   // 前置声明（定义在 ut_createPlayerEngine 前）
 
@@ -1036,6 +1074,110 @@ TEST_F(MpvProxyTest, handleEvents_FileLoadedFlushesConfigAndSetsPlaying)
         if (p.name == "sub-delay") { found = true; break; }
     }
     EXPECT_TRUE(found);
+}
+
+// ============================ video output geometry ============================
+
+TEST_F(MpvProxyGeometryTest, reconfigureVideoOutput_NonCompositedQueuesDisable)
+{
+    Stub stub;
+    QWidget *parent = new QWidget;
+    MpvProxy *proxy = ut_createProxy(stub, parent, false);
+    ASSERT_NE(nullptr, proxy);
+    proxy->m_handle = MpvHandle::fromRawHandle(ut_fakeHandle());
+    proxy->m_getProperty = ut_getPropertyAnswer_stub;
+    stub.set(ADDR(utils, check_wayland_env), ut_waylandFalse_stub);
+    proxy->showFullScreen();
+    QCoreApplication::processEvents();
+    ASSERT_TRUE(proxy->topLevelWidget()->isFullScreen());
+    proxy->_state = Backend::PlayState::Playing;
+    g_ut_propAnswers.insert(QStringLiteral("current-vo"), QStringLiteral("vaapi"));
+    g_ut_propAnswers.insert(QStringLiteral("osd-dimensions"),
+                            QVariantMap{{QStringLiteral("w"), 1920},
+                                        {QStringLiteral("h"), 1080}});
+    ASSERT_TRUE(static_cast<bool>(proxy->m_handle));
+    ASSERT_EQ(Backend::PlayState::Playing, proxy->state());
+    ASSERT_EQ(QStringLiteral("vaapi"),
+              proxy->my_get_property(proxy->m_handle, QStringLiteral("current-vo")).toString());
+
+    proxy->reconfigureVideoOutput();
+
+    EXPECT_TRUE(proxy->m_bVideoOutputReconfiguring);
+    EXPECT_EQ(QStringLiteral("vaapi"), proxy->m_sVideoOutputBeforeReconfigure);
+    bool queuedDisable = false;
+    for (const auto &prop : g_ut_propsAsync) {
+        if (prop.name == QStringLiteral("vo") && prop.value == QStringLiteral("null")
+                && prop.userdata == kUtVideoOutputDisableTag) {
+            queuedDisable = true;
+            break;
+        }
+    }
+    EXPECT_TRUE(queuedDisable);
+}
+
+TEST_F(MpvProxyGeometryTest, handleEvents_DisableReplyQueuesRestore)
+{
+    Stub stub;
+    MpvProxy *proxy = ut_createProxy(stub, nullptr, true);
+    ASSERT_NE(nullptr, proxy);
+    proxy->m_handle = MpvHandle::fromRawHandle(ut_fakeHandle());
+    proxy->_state = Backend::PlayState::Playing;
+    proxy->m_bVideoOutputReconfiguring = true;
+    proxy->m_sVideoOutputBeforeReconfigure = QStringLiteral("vaapi");
+    ut_appendEvent(MPV_EVENT_SET_PROPERTY_REPLY, kUtVideoOutputDisableTag);
+    ut_appendEvent(MPV_EVENT_NONE);
+
+    proxy->handle_mpv_events();
+
+    bool queuedRestore = false;
+    for (const auto &prop : g_ut_propsAsync) {
+        if (prop.name == QStringLiteral("vo") && prop.value == QStringLiteral("vaapi")
+                && prop.userdata == kUtVideoOutputRestoreTag) {
+            queuedRestore = true;
+            break;
+        }
+    }
+    EXPECT_TRUE(queuedRestore);
+    EXPECT_TRUE(proxy->m_bVideoOutputReconfiguring);
+    EXPECT_EQ(QStringLiteral("vaapi"), proxy->m_sVideoOutputBeforeReconfigure);
+}
+
+TEST_F(MpvProxyGeometryTest, handleEvents_RestoreReplyClearsReconfigureState)
+{
+    Stub stub;
+    MpvProxy *proxy = ut_createProxy(stub, nullptr, true);
+    ASSERT_NE(nullptr, proxy);
+    proxy->m_handle = MpvHandle::fromRawHandle(ut_fakeHandle());
+    proxy->_state = Backend::PlayState::Playing;
+    proxy->m_bVideoOutputReconfiguring = true;
+    proxy->m_sVideoOutputBeforeReconfigure = QStringLiteral("vaapi");
+    ut_appendEvent(MPV_EVENT_SET_PROPERTY_REPLY, kUtVideoOutputRestoreTag);
+    ut_appendEvent(MPV_EVENT_NONE);
+
+    proxy->handle_mpv_events();
+
+    EXPECT_FALSE(proxy->m_bVideoOutputReconfiguring);
+    EXPECT_TRUE(proxy->m_sVideoOutputBeforeReconfigure.isEmpty());
+}
+
+TEST_F(MpvProxyGeometryTest, handleEvents_DisableFailureClearsReconfigureState)
+{
+    Stub stub;
+    MpvProxy *proxy = ut_createProxy(stub, nullptr, true);
+    ASSERT_NE(nullptr, proxy);
+    proxy->m_handle = MpvHandle::fromRawHandle(ut_fakeHandle());
+    proxy->_state = Backend::PlayState::Playing;
+    proxy->m_bVideoOutputReconfiguring = true;
+    proxy->m_bVideoOutputReconfigurePending = true;
+    proxy->m_sVideoOutputBeforeReconfigure = QStringLiteral("vaapi");
+    ut_appendEvent(MPV_EVENT_SET_PROPERTY_REPLY, kUtVideoOutputDisableTag, -5);
+    ut_appendEvent(MPV_EVENT_NONE);
+
+    proxy->handle_mpv_events();
+
+    EXPECT_FALSE(proxy->m_bVideoOutputReconfiguring);
+    EXPECT_FALSE(proxy->m_bVideoOutputReconfigurePending);
+    EXPECT_TRUE(proxy->m_sVideoOutputBeforeReconfigure.isEmpty());
 }
 
 // ============================ configureJjwGPU ============================
@@ -2404,12 +2546,15 @@ TEST_F(MpvProxyTest, resizeEvent_ForwardsToBase)
     EXPECT_NO_THROW(proxy->resizeEvent(&ev));
 }
 
-// showEvent：首次调用翻转连接状态标志
+// showEvent：窗口句柄可用时首次调用翻转连接状态标志
 TEST_F(MpvProxyTest, showEvent_FlipsConnectStateFlag)
 {
     Stub stub;
     MpvProxy *proxy = ut_createProxy(stub, nullptr, true);
     ASSERT_NE(nullptr, proxy);
+    proxy->show();
+    QCoreApplication::processEvents();
+    ASSERT_NE(nullptr, proxy->window()->windowHandle());
     proxy->m_bConnectStateChange = false;
 
     QShowEvent ev;
