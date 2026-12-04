@@ -424,6 +424,7 @@ private:
     void processPropertyChange(mpv_event_property *pEvent);
     void processPropertyChange(const QString &name);
     void processLogMessage(mpv_event_log_message *pEvent);
+    void reconfigureVideoOutput();
     QImage takeOneScreenshot();
     void updatePlayingMovieInfo();
     void setState(PlayState state);
@@ -469,6 +470,9 @@ private:
     PlayingMovieInfo m_movieInfo;          //播放过的影片的信息
 
     QString m_sInitVo;                     //初始vo方式
+    QString m_sVideoOutputBeforeReconfigure;
+    bool m_bVideoOutputReconfiguring {false};          //避免重复重建VO
+    bool m_bVideoOutputReconfigurePending {false};     //重建期间又有resize，完成后重来一次
     QVariant m_posBeforeBurst;             //截图前影片播放位置
     QList<qint64> m_listBurstPoints;       //存储连拍截图截图位置
 

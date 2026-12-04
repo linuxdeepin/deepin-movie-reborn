@@ -48,7 +48,9 @@ static const int POLLING_END_TIMEOUT = 200;
 enum AsyncReplyTag {
     SEEK,
     CHANNEL,
-    SPEED
+    SPEED,
+    VIDEO_OUTPUT_DISABLE,
+    VIDEO_OUTPUT_RESTORE
 };
 typedef enum {
   UN_KNOW = 0, //初始值
@@ -1267,6 +1269,70 @@ void MpvProxy::handle_mpv_events()
             }
             break;
 
+        case MPV_EVENT_SET_PROPERTY_REPLY:
+            if (pEvent->reply_userdata == AsyncReplyTag::VIDEO_OUTPUT_DISABLE) {
+                if (pEvent->error < 0) {
+                    qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] disable failed, error="
+                                      << pEvent->error;
+                    m_bVideoOutputReconfiguring = false;
+                    m_bVideoOutputReconfigurePending = false;
+                    m_sVideoOutputBeforeReconfigure.clear();
+                } else if (state() != PlayState::Stopped && m_handle
+                           && !m_sVideoOutputBeforeReconfigure.isEmpty()) {
+                    qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] disable completed, restore="
+                                      << m_sVideoOutputBeforeReconfigure
+                                      << "pending=" << m_bVideoOutputReconfigurePending;
+                    if (my_set_property_async(m_handle, "vo",
+                                              m_sVideoOutputBeforeReconfigure,
+                                              AsyncReplyTag::VIDEO_OUTPUT_RESTORE) < 0) {
+                        qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] restore queue failed";
+                        m_bVideoOutputReconfiguring = false;
+                        m_bVideoOutputReconfigurePending = false;
+                        m_sVideoOutputBeforeReconfigure.clear();
+                    }
+                } else {
+                    qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] restore skipped, state="
+                                      << state() << "handle=" << bool(m_handle)
+                                      << "vo=" << m_sVideoOutputBeforeReconfigure;
+                    m_bVideoOutputReconfiguring = false;
+                    m_bVideoOutputReconfigurePending = false;
+                    m_sVideoOutputBeforeReconfigure.clear();
+                }
+            } else if (pEvent->reply_userdata == AsyncReplyTag::VIDEO_OUTPUT_RESTORE) {
+                if (pEvent->error < 0) {
+                    qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] restore failed, error="
+                                      << pEvent->error;
+                } else {
+                    qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] restore completed, pending="
+                                      << m_bVideoOutputReconfigurePending;
+                }
+                m_bVideoOutputReconfiguring = false;
+                m_sVideoOutputBeforeReconfigure.clear();
+                QTimer::singleShot(0, this, [this]() {
+                    if (!m_handle || state() == PlayState::Stopped)
+                        return;
+                    const QVariantMap dims =
+                            my_get_property(m_handle, "osd-dimensions").toMap();
+                    const int actualW = dims.value("w").toInt();
+                    const int actualH = dims.value("h").toInt();
+                    const int expectedW = qRound(width() * devicePixelRatioF());
+                    const int expectedH = qRound(height() * devicePixelRatioF());
+                    const bool match = actualW > 0 && actualH > 0
+                            && qAbs(actualW - expectedW) <= 1
+                            && qAbs(actualH - expectedH) <= 1;
+                    qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] after restore, osd="
+                                      << QSize(actualW, actualH)
+                                      << "expected=" << QSize(expectedW, expectedH)
+                                      << "match=" << match
+                                      << "vo=" << my_get_property(m_handle, "current-vo").toString();
+                });
+                if (m_bVideoOutputReconfigurePending) {
+                    m_bVideoOutputReconfigurePending = false;
+                    QTimer::singleShot(0, this, &MpvProxy::reconfigureVideoOutput);
+                }
+            }
+            break;
+
         case MPV_EVENT_PLAYBACK_RESTART:
             // caused by seek or just playing
             break;
@@ -1571,16 +1637,68 @@ void MpvProxy::updateSubStyle(const QString &sFont, int nSize)
 
 void MpvProxy::showEvent(QShowEvent *pEvent)
 {
-    if (!m_bConnectStateChange) {
+    if (!m_bConnectStateChange && window()->windowHandle()) {
         m_bConnectStateChange = true;
+        connect(window()->windowHandle(), &QWindow::windowStateChanged, this,
+                [this](Qt::WindowState state) {
+                    if (state == Qt::WindowMaximized || state == Qt::WindowFullScreen) {
+                        m_bVideoOutputReconfigurePending = true;
+                        reconfigureVideoOutput();
+                    }
+                });
     }
     Backend::showEvent(pEvent);
+}
+
+void MpvProxy::reconfigureVideoOutput()
+{
+    if (state() == PlayState::Stopped || !m_handle || m_bVideoOutputReconfiguring)
+        return;
+
+    QWidget *top = topLevelWidget();
+    if (!top || (!top->isMaximized() && !top->isFullScreen()))
+        return;
+
+    const QString vo = my_get_property(m_handle, "current-vo").toString();
+    if (vo.isEmpty() || vo == QLatin1String("null"))
+        return;
+
+    const QVariantMap dims = my_get_property(m_handle, "osd-dimensions").toMap();
+    QScreen *screen = top->screen();
+    qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] start, vo=" << vo
+                      << "host=" << size()
+                      << "dpr=" << devicePixelRatioF()
+                      << "top=" << top->size()
+                      << "state=" << top->windowState()
+                      << "screen=" << (screen ? screen->name() : QString())
+                      << "screenGeo=" << (screen ? screen->geometry() : QRect())
+                      << "available=" << (screen ? screen->availableGeometry() : QRect())
+                      << "osd=" << QSize(dims.value("w").toInt(), dims.value("h").toInt())
+                      << "pending=" << m_bVideoOutputReconfigurePending;
+    m_sVideoOutputBeforeReconfigure = vo;
+    m_bVideoOutputReconfiguring = true;
+    m_bVideoOutputReconfigurePending = false;
+    if (my_set_property_async(m_handle, "vo", "null", AsyncReplyTag::VIDEO_OUTPUT_DISABLE) < 0) {
+        qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] disable queue failed";
+        m_bVideoOutputReconfiguring = false;
+        m_sVideoOutputBeforeReconfigure.clear();
+    }
 }
 
 void MpvProxy::resizeEvent(QResizeEvent *pEvent)
 {
     if (state() == PlayState::Stopped) {
         return;
+    }
+    if (!CompositingManager::get().composited() && !utils::check_wayland_env() && m_handle) {
+        QWidget *top = topLevelWidget();
+        qCWarning(dmrMpv) << "[VIDEO-GEOMETRY] resize"
+                          << pEvent->oldSize() << "->" << pEvent->size()
+                          << "topState=" << (top ? int(top->windowState()) : -1)
+                          << "reconfiguring=" << m_bVideoOutputReconfiguring;
+        // 若当前正在重建 VO，记录本次 resize，等 mpv 确认恢复后按最新尺寸再做一次。
+        m_bVideoOutputReconfigurePending = true;
+        reconfigureVideoOutput();
     }
     Backend::resizeEvent(pEvent);
 }
