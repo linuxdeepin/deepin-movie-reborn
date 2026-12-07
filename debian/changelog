@@ -1,3 +1,13 @@
+deepin-movie-reborn (6.5.64) unstable; urgency=medium
+
+  * chore: Update version to 6.5.64
+  * fix(ut): auto-install ffmpeg and xvfb for test runtime in UT script
+  * fix(ut): enable software GL rendering for Xvfb test runs
+  * fix(ut): install runtime deps before runner selection
+  * fix: rebuild mpv video output after display mode changes
+  * test: cover mpv video output geometry reconfiguration
+
+ -- dengzhongyuan <dengzhongyuan@uniontech.com>  Mon, 07 Dec 2026 10:22:34 +0800
 deepin-movie-reborn (6.5.63) unstable; urgency=medium
 
   * chore: Update version to 6.5.63
