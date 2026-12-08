@@ -3767,7 +3767,7 @@ void Platform_MainWindow::closeEvent(QCloseEvent *pEvent)
 
 void Platform_MainWindow::wheelEvent(QWheelEvent *pEvent)
 {
-    if (insideToolsArea(pEvent->pos()) || insideResizeArea(pEvent->globalPos()))
+    if (insideToolsArea(pEvent->pos()) || insideResizeArea(mapToGlobal(pEvent->pos())))
         return;
 
     if (m_pToolbox->isInMircastWidget(pEvent->pos()))
