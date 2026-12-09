@@ -16,3 +16,6 @@ set(CMAKE_AUTOUIC ON)
 add_subdirectory(deepin-movie)
 add_subdirectory(ut_dmr-test)
 add_subdirectory(deepin-movie-platform)
+
+# PMS 384255 bug-driven standalone test (DMRSlider sliderReleased signal)
+add_subdirectory(slider-bug384255)
