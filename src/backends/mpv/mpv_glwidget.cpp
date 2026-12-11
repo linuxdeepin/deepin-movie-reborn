@@ -772,6 +772,31 @@ namespace dmr {
         m_vbo.release();
     }
 
+    bool MpvGLWidget::event(QEvent *e)
+    {
+        const bool ret = QOpenGLWidget::event(e);
+
+        // 分数缩放下 dpr 可能就地变化：基类会重建 widget FBO（内容清空），
+        // 但不会安排重绘。控件若此刻不在可见区域，之后也不会因为"被移动进视野"
+        // 而重绘，整块区域就一直是 alpha 0（透出桌面）。
+        // 这里补上 Qt 缺的那次重绘。
+        //
+        // QEvent::DevicePixelRatioChange 是分数缩放补丁（Introduce-events-for-
+        // Window-device-pixel-ratio-changes）新增的枚举（值 222），并非所有镜像的
+        // Qt 都带（5.11/5.15 原生与 +dde 线都没有），直接写枚举名会在那些镜像上
+        // 编译失败。这里按数值比较：没有该补丁的 Qt 不会产生 222 这个事件。
+        static const int kDprChangeEvent = 222;
+        if (e->type() == QEvent::ScreenChangeInternal
+                || static_cast<int>(e->type()) == kDprChangeEvent) {
+            qInfo() << "[DMR] dpr-change event" << e->type()
+                    << "dpr" << devicePixelRatioF()
+                    << "fbo" << (m_pFbo ? m_pFbo->size() : QSize())
+                    << "visible" << isVisible();
+            update();
+        }
+        return ret;
+    }
+
     void MpvGLWidget::resizeGL(int nWidth, int nHeight)
     {
 

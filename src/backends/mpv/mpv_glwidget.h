@@ -55,6 +55,7 @@ protected:
     void initializeGL() override;
     void resizeGL(int nWidth, int nHeight) override;
     void paintGL() override;
+    bool event(QEvent *e) override;
 
     void setPlaying(bool);
     void setMiniMode(bool);
