@@ -1269,7 +1269,15 @@ MainWindow::MainWindow(QWidget *parent)
     qDBusRegisterMetaType<SessionInfo>();
     qDBusRegisterMetaType<SessionInfoList>();
     QDBusPendingReply<SessionInfoList> reply = m_pDBus->call("ListSessions");
-    QString path = reply.value().last().sessionPath.path();
+    // logind ListSessions 可能为空（容器/精简环境无会话），直接 .last() 触发
+    // Q_ASSERT_X(!isEmpty()) 导致 SIGABRT，此处做空列表防护。
+    const SessionInfoList sessions = reply.value();
+    QString path;
+    if (!sessions.isEmpty()) {
+        path = sessions.last().sessionPath.path();
+    } else {
+        qCWarning(appMovie) << "logind ListSessions returned empty list, skip session monitor";
+    }
 
     QDBusConnection::systemBus().connect("org.freedesktop.login1", path,
                                          "org.freedesktop.DBus.Properties", "PropertiesChanged", this,
