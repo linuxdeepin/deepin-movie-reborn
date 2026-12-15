@@ -69,12 +69,6 @@ DWIDGET_USE_NAMESPACE
                     m_pPlaylist->setAutoFillBackground(true);\
                     m_pPlaylist->setPalette(pal);\
                 }\
-                if(m_pEngine )\
-                {\
-                    QPalette pal(qApp->palette());\
-                    m_pEngine->setAutoFillBackground(true);\
-                    m_pEngine->setPalette(pal);\
-                }\
             }\
             else\
             {\
@@ -88,13 +82,6 @@ DWIDGET_USE_NAMESPACE
                     pal.setColor(QPalette::Window,Qt::black);\
                     m_pPlaylist->setAutoFillBackground(true);\
                     m_pPlaylist->setPalette(pal);\
-                }\
-                if(m_pEngine)\
-                {\
-                    QPalette pal(qApp->palette());\
-                    pal.setColor(QPalette::Window,Qt::black);\
-                    m_pEngine->setAutoFillBackground(true);\
-                    m_pEngine->setPalette(pal);\
                 }\
             }\
         }\
