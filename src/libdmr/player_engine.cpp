@@ -260,24 +260,6 @@ void PlayerEngine::onBackendStateChanged()
         emit stateChanged();
     }
 
-    auto systemEnv = QProcessEnvironment::systemEnvironment();
-    QString XDG_SESSION_TYPE = systemEnv.value(QStringLiteral("XDG_SESSION_TYPE"));
-    QString WAYLAND_DISPLAY = systemEnv.value(QStringLiteral("WAYLAND_DISPLAY"));
-    if (XDG_SESSION_TYPE == QLatin1String("wayland") ||
-            WAYLAND_DISPLAY.contains(QLatin1String("wayland"), Qt::CaseInsensitive)) {
-#ifndef USE_TEST
-        if (_state == CoreState::Idle) {
-            QPalette pal(qApp->palette());
-            this->setAutoFillBackground(true);
-            this->setPalette(pal);
-        } else {
-            QPalette pal(this->palette());
-            pal.setColor(QPalette::Window, Qt::black);
-            this->setAutoFillBackground(true);
-            this->setPalette(pal);
-        }
-#endif
-    }
     qCDebug(dmrLib) << "Exiting onBackendStateChanged function";
 }
 
