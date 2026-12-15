@@ -42,313 +42,348 @@ Bu əməliyyat zamanı lütfən Kino tətbiqini bağlamayın.</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/backends/mpv/mpv_proxy.cpp" line="582"/>
-        <location filename="../src/main.cpp" line="238"/>
-        <location filename="../src/main.cpp" line="295"/>
-        <location filename="../src/widgets/volumeslider.cpp" line="113"/>
-        <location filename="../src/widgets/platform/platform_volumeslider.cpp" line="116"/>
+        <location filename="../src/backends/mpv/mpv_proxy.cpp" line="671"/>
+        <location filename="../src/common/dmr_settings.cpp" line="349"/>
         <location filename="../src/common/volumemonitoring.cpp" line="68"/>
-        <location filename="../src/common/dmr_settings.cpp" line="195"/>
+        <location filename="../src/libdmr/utils.cpp" line="660"/>
+        <location filename="../src/main.cpp" line="327"/>
+        <location filename="../src/main.cpp" line="401"/>
+        <location filename="../src/widgets/platform/platform_volumeslider.cpp" line="116"/>
+        <location filename="../src/widgets/volumeslider.cpp" line="113"/>
         <source>Movie</source>
         <translation>Kinoteatr</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="239"/>
+        <location filename="../src/main.cpp" line="328"/>
         <source>Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.</source>
         <translation>Kinoteatr, bir çox video formatlarında yerli və şəbəkə üzərindəki media fayllarının oxunmasını dəstəkləyən, tam funksiyalı video pleyerdir.</translation>
     </message>
     <message>
+        <location filename="../src/common/settings_translation.cpp" line="60"/>
         <location filename="../src/common/shortcut_manager.cpp" line="186"/>
-        <location filename="../src/common/settings_translation.cpp" line="59"/>
         <source>Settings</source>
         <translation>Tənzimləmələr</translation>
     </message>
     <message>
+        <location filename="../src/common/settings_translation.cpp" line="58"/>
         <location filename="../src/common/shortcut_manager.cpp" line="189"/>
-        <location filename="../src/common/settings_translation.cpp" line="57"/>
         <source>Help</source>
         <translation>Kömək</translation>
     </message>
     <message>
+        <location filename="../src/common/settings_translation.cpp" line="59"/>
         <location filename="../src/common/shortcut_manager.cpp" line="194"/>
-        <location filename="../src/common/settings_translation.cpp" line="58"/>
         <source>Display shortcuts</source>
         <translation>Qısayolları göstərmək</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="10"/>
+        <location filename="../src/common/settings_translation.cpp" line="11"/>
         <source>Auto add similar files to play</source>
         <translation>Oxutmaq üçün oxşar faylları əlavə edin</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="11"/>
+        <location filename="../src/common/settings_translation.cpp" line="10"/>
+        <source>Display countdown in full screen mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/settings_translation.cpp" line="12"/>
         <source>Clear playlist when exit</source>
         <translation>Çıxışda mahnı siyahısı təmizlənsin</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="12"/>
+        <location filename="../src/common/settings_translation.cpp" line="13"/>
         <source>Show thumbnails in progress bar</source>
         <translation>Gedişat sətrində miniatürləri göstərmək</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="13"/>
+        <location filename="../src/common/settings_translation.cpp" line="14"/>
         <source>Show video preview on mouseover</source>
         <translation>Kursor üzərində dayandıqda miniatür videonu göstərmək</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="14"/>
+        <location filename="../src/common/settings_translation.cpp" line="15"/>
         <source>Open a new player for each file played</source>
         <translation>Hər faylı oxutmaq üçün yeni pleyer açmaq</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="15"/>
+        <location filename="../src/common/settings_translation.cpp" line="16"/>
         <source>Pause when minimized</source>
         <translation>Yığıldıqda fasilə vermək</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="16"/>
+        <location filename="../src/common/settings_translation.cpp" line="17"/>
         <source>Remember playback position</source>
         <translation>Oynatma mövqeyini yadda saxlamaq</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="17"/>
+        <location filename="../src/common/settings_translation.cpp" line="18"/>
         <source>Default play mode</source>
         <translation>Standart oynatma rejimi</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="18"/>
+        <location filename="../src/common/settings_translation.cpp" line="19"/>
         <source>Path</source>
         <translation>Yol</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="19"/>
+        <location filename="../src/common/settings_translation.cpp" line="20"/>
         <source>Basic</source>
         <translation>Əsas</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="20"/>
+        <location filename="../src/common/settings_translation.cpp" line="21"/>
         <source>Play</source>
         <translation>Oxut</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="21"/>
-        <location filename="../src/common/settings_translation.cpp" line="26"/>
+        <location filename="../src/common/settings_translation.cpp" line="22"/>
+        <location filename="../src/common/settings_translation.cpp" line="27"/>
         <source>Screenshot</source>
         <translation>Ekran görüntüsü çəkmək</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="22"/>
+        <location filename="../src/common/settings_translation.cpp" line="23"/>
         <source>Shortcuts</source>
         <translation>Qısayollar</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="23"/>
+        <location filename="../src/common/settings_translation.cpp" line="24"/>
         <source>File</source>
         <translation>Fayl</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="24"/>
+        <location filename="../src/common/settings_translation.cpp" line="25"/>
         <source>Frame/Sound</source>
         <translation>Çərçivə/Səs</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="25"/>
+        <location filename="../src/common/settings_translation.cpp" line="26"/>
         <source>Playback</source>
         <translation>Oynatma</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="27"/>
         <location filename="../src/common/settings_translation.cpp" line="28"/>
+        <location filename="../src/common/settings_translation.cpp" line="29"/>
         <source>Subtitle</source>
         <translation>Alt yazı</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="29"/>
+        <location filename="../src/common/settings_translation.cpp" line="30"/>
         <source>Font Style</source>
         <translation>Şrift üslubu</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="30"/>
+        <location filename="../src/common/settings_translation.cpp" line="31"/>
         <source>Restore Defaults</source>
         <translation>Varsayəlanların bərpası</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="31"/>
+        <location filename="../src/common/settings_translation.cpp" line="32"/>
         <source>Open file</source>
         <translation>Fayl aç</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="32"/>
+        <location filename="../src/common/settings_translation.cpp" line="33"/>
         <source>Open next</source>
         <translation>Sonrakını aç</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="33"/>
+        <location filename="../src/common/settings_translation.cpp" line="34"/>
         <source>Open previous</source>
         <translation>Əvvəlkini aç</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="34"/>
+        <location filename="../src/common/settings_translation.cpp" line="35"/>
         <source>Mini mode</source>
         <translation>Mini forma</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="35"/>
+        <location filename="../src/common/settings_translation.cpp" line="36"/>
         <source>Mute</source>
         <translation>Səssiz</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="36"/>
+        <location filename="../src/common/settings_translation.cpp" line="37"/>
         <source>Next frame</source>
         <translation>Növbəti kadr</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="37"/>
+        <location filename="../src/common/settings_translation.cpp" line="38"/>
         <source>Previous frame</source>
         <translation>Əvvəlki kadr</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="38"/>
+        <location filename="../src/common/settings_translation.cpp" line="39"/>
         <source>Volume down</source>
         <translation>Səsi azalt</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="39"/>
+        <location filename="../src/common/settings_translation.cpp" line="40"/>
         <source>Volume up</source>
         <translation>Səsi çoxalt</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="40"/>
+        <location filename="../src/common/settings_translation.cpp" line="41"/>
         <source>Speed up</source>
         <translation>Sürətləndirmək</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="41"/>
+        <location filename="../src/common/settings_translation.cpp" line="42"/>
         <source>Speed down</source>
         <translation>Yavaşlatmaq</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="42"/>
+        <location filename="../src/common/settings_translation.cpp" line="43"/>
         <source>Fullscreen</source>
         <translation>Tam ekran</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="43"/>
+        <location filename="../src/common/settings_translation.cpp" line="44"/>
         <source>Pause/Play</source>
         <translation>Fasilə/Oynat</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="44"/>
+        <location filename="../src/common/settings_translation.cpp" line="45"/>
         <source>Playlist</source>
         <translation>Oxunma siyahısı</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="45"/>
+        <location filename="../src/common/settings_translation.cpp" line="46"/>
         <source>Reset speed</source>
         <translation>Sürəti sıfırlamaq</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="46"/>
+        <location filename="../src/common/settings_translation.cpp" line="47"/>
         <source>Delete from playlist</source>
         <translation>Mahnı siyahısından silmək</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="47"/>
+        <location filename="../src/common/settings_translation.cpp" line="48"/>
         <source>Film info</source>
         <translation>Film məlumatları</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="48"/>
+        <location filename="../src/common/settings_translation.cpp" line="49"/>
         <source>Rewind</source>
         <translation>Geri çəkmək</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="49"/>
+        <location filename="../src/common/settings_translation.cpp" line="50"/>
         <source>Forward</source>
         <translation>İrəli</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="50"/>
+        <location filename="../src/common/settings_translation.cpp" line="51"/>
         <source>Burst shooting</source>
         <translation>Ardıcıl çəkiliş</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="51"/>
+        <location filename="../src/common/settings_translation.cpp" line="52"/>
         <source>Film screenshot</source>
         <translation>Filmin ekran şəkli</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="52"/>
+        <location filename="../src/common/settings_translation.cpp" line="53"/>
         <source>0.5s backward</source>
         <translation>0.5 san geriyə</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="53"/>
+        <location filename="../src/common/settings_translation.cpp" line="54"/>
         <source>0.5s forward</source>
         <translation>0.5 san irəli</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="54"/>
+        <location filename="../src/common/settings_translation.cpp" line="55"/>
         <source>Font</source>
         <translation>Şrift</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="55"/>
+        <location filename="../src/common/settings_translation.cpp" line="56"/>
         <source>Size</source>
         <translation>Ölçü</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="56"/>
+        <location filename="../src/common/settings_translation.cpp" line="57"/>
         <source>Exit fullscreen/mini mode</source>
         <translation>Tam ekran və ya mini ekran rejimindən çıxmaq</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="60"/>
+        <location filename="../src/common/settings_translation.cpp" line="61"/>
         <source>Decoding</source>
         <translation>Şifrənin açılması</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="61"/>
+        <location filename="../src/common/settings_translation.cpp" line="62"/>
         <source>Auto select (Recommended)</source>
         <translation>Öz-özünə seçim (Tövsiyyə olunur)</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="62"/>
+        <location filename="../src/common/settings_translation.cpp" line="63"/>
         <source>Hardware decoding</source>
         <translation>Avadanlığın şifrəsinin açılması</translation>
     </message>
     <message>
-        <location filename="../src/common/settings_translation.cpp" line="63"/>
+        <location filename="../src/common/settings_translation.cpp" line="64"/>
         <source>Software decoding</source>
         <translation>Pr. Təminatının şifrəsinin aşılması</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="200"/>
-        <location filename="../src/common/mainwindow.cpp" line="202"/>
+        <location filename="../src/common/settings_translation.cpp" line="65"/>
+        <source>Customize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/settings_translation.cpp" line="66"/>
+        <source>Decode mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/settings_translation.cpp" line="67"/>
+        <source>Video out</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/settings_translation.cpp" line="68"/>
+        <source>Rendering engine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/mainwindow.cpp" line="328"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="325"/>
         <source>You don&apos;t have permission to operate this folder</source>
         <translation>Bu qovluqla işləmək üçün icazəniz yoxdur</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="202"/>
-        <location filename="../src/common/mainwindow.cpp" line="204"/>
+        <location filename="../src/common/mainwindow.cpp" line="330"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="327"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="218"/>
-        <location filename="../src/common/mainwindow.cpp" line="220"/>
+        <location filename="../src/common/mainwindow.cpp" line="346"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="343"/>
         <source>Invalid folder</source>
         <translation>Səhv qovluq</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="238"/>
-        <location filename="../src/common/mainwindow.cpp" line="240"/>
+        <location filename="../src/common/mainwindow.cpp" line="366"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="363"/>
         <source>Open folder</source>
         <translation>Qovluğu aç</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
-        <location filename="../src/common/mainwindow.cpp" line="2972"/>
+        <location filename="../src/common/mainwindow.cpp" line="2890"/>
+        <location filename="../src/common/mainwindow.cpp" line="2915"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2955"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2980"/>
+        <source>The custom decoding method needs to be restarted before it can take effect,
+and whether to restart it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/mainwindow.cpp" line="3275"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3297"/>
         <source>Network disconnected</source>
         <translation>Şəbəkə bağlantısı kəsildi</translation>
     </message>
@@ -687,258 +722,276 @@ Bu əməliyyat zamanı lütfən Kino tətbiqini bağlamayın.</translation>
 <context>
     <name>dmr::MainWindow</name>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="889"/>
-        <location filename="../src/common/mainwindow.cpp" line="2423"/>
-        <location filename="../src/common/mainwindow.cpp" line="4362"/>
+        <location filename="../src/common/mainwindow.cpp" line="1015"/>
+        <location filename="../src/common/mainwindow.cpp" line="2591"/>
+        <location filename="../src/common/mainwindow.cpp" line="4702"/>
         <source>Load successfully</source>
         <translation>Uğurla yükləndi</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="889"/>
-        <location filename="../src/common/mainwindow.cpp" line="2423"/>
-        <location filename="../src/common/mainwindow.cpp" line="2426"/>
-        <location filename="../src/common/mainwindow.cpp" line="4362"/>
+        <location filename="../src/common/mainwindow.cpp" line="1015"/>
+        <location filename="../src/common/mainwindow.cpp" line="2591"/>
+        <location filename="../src/common/mainwindow.cpp" line="2594"/>
+        <location filename="../src/common/mainwindow.cpp" line="4702"/>
         <source>Load failed</source>
         <translation>Yüklənə bilmədi</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="1728"/>
-        <location filename="../src/common/mainwindow.cpp" line="2753"/>
+        <location filename="../src/common/mainwindow.cpp" line="1884"/>
+        <location filename="../src/common/mainwindow.cpp" line="3052"/>
         <source>Cannot play the disc</source>
         <translation>Disk oxunmur</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="1745"/>
-        <location filename="../src/common/mainwindow.cpp" line="3312"/>
+        <location filename="../src/common/mainwindow.cpp" line="1901"/>
+        <location filename="../src/common/mainwindow.cpp" line="3617"/>
         <source>Parse failed</source>
         <translation>Təhlil alınmadı</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="1753"/>
+        <location filename="../src/common/mainwindow.cpp" line="1909"/>
         <source>Open folder</source>
         <translation>Qovluğu aç</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2160"/>
-        <location filename="../src/common/mainwindow.cpp" line="2168"/>
-        <location filename="../src/common/mainwindow.cpp" line="2176"/>
-        <location filename="../src/common/mainwindow.cpp" line="2184"/>
-        <location filename="../src/common/mainwindow.cpp" line="2192"/>
-        <location filename="../src/common/mainwindow.cpp" line="2398"/>
-        <location filename="../src/common/mainwindow.cpp" line="4546"/>
+        <location filename="../src/common/mainwindow.cpp" line="2328"/>
+        <location filename="../src/common/mainwindow.cpp" line="2336"/>
+        <location filename="../src/common/mainwindow.cpp" line="2344"/>
+        <location filename="../src/common/mainwindow.cpp" line="2352"/>
+        <location filename="../src/common/mainwindow.cpp" line="2360"/>
+        <location filename="../src/common/mainwindow.cpp" line="2566"/>
+        <location filename="../src/common/mainwindow.cpp" line="4909"/>
         <source>Speed: %1x</source>
         <translation>Sürət: %1x</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2199"/>
+        <location filename="../src/common/mainwindow.cpp" line="2367"/>
         <source>Stereo</source>
         <translation>Stereo</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2204"/>
+        <location filename="../src/common/mainwindow.cpp" line="2372"/>
         <source>Left channel</source>
         <translation>Sol kanal</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2209"/>
+        <location filename="../src/common/mainwindow.cpp" line="2377"/>
         <source>Right channel</source>
         <translation>Sağ kanal</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2314"/>
+        <location filename="../src/common/mainwindow.cpp" line="2482"/>
         <source>Track: %1</source>
         <translation>Cığır: %1</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2356"/>
-        <location filename="../src/common/mainwindow.cpp" line="2373"/>
+        <location filename="../src/common/mainwindow.cpp" line="2524"/>
+        <location filename="../src/common/mainwindow.cpp" line="2541"/>
         <source>Unable to adjust the subtitle</source>
         <translation>Alt yazını tənzimləmək mümkün deyil</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2361"/>
-        <location filename="../src/common/mainwindow.cpp" line="2378"/>
+        <location filename="../src/common/mainwindow.cpp" line="2529"/>
+        <location filename="../src/common/mainwindow.cpp" line="2546"/>
         <source>Subtitle %1: %2s</source>
         <translation>Alt yazı %1: %2</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2362"/>
-        <location filename="../src/common/mainwindow.cpp" line="2379"/>
+        <location filename="../src/common/mainwindow.cpp" line="2530"/>
+        <location filename="../src/common/mainwindow.cpp" line="2547"/>
         <source>delayed</source>
         <translation>gecikmə</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2362"/>
-        <location filename="../src/common/mainwindow.cpp" line="2379"/>
+        <location filename="../src/common/mainwindow.cpp" line="2530"/>
+        <location filename="../src/common/mainwindow.cpp" line="2547"/>
         <source>advanced</source>
         <translation>təkmilləşdirilmiş</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2520"/>
+        <location filename="../src/common/mainwindow.cpp" line="2688"/>
         <source>View</source>
         <translation>Baxış</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2529"/>
+        <location filename="../src/common/mainwindow.cpp" line="2697"/>
         <source>Film screenshot</source>
         <translation>Filmin ekran şəkli</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2530"/>
+        <location filename="../src/common/mainwindow.cpp" line="2698"/>
         <source>Saved to</source>
         <translation>Burada saxlamaq</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2551"/>
-        <location filename="../src/common/mainwindow.cpp" line="2679"/>
+        <location filename="../src/common/mainwindow.cpp" line="2719"/>
+        <location filename="../src/common/mainwindow.cpp" line="2847"/>
         <source>The screenshot is saved</source>
         <translation>Ekran şəkli saxlanıldı</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2555"/>
-        <location filename="../src/common/mainwindow.cpp" line="2683"/>
+        <location filename="../src/common/mainwindow.cpp" line="2723"/>
+        <location filename="../src/common/mainwindow.cpp" line="2851"/>
         <source>Failed to save the screenshot</source>
         <translation>Ekran şəkli saxlanıla bilmədi</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2639"/>
+        <location filename="../src/common/mainwindow.cpp" line="2807"/>
         <source>Taking the screenshots, please wait...</source>
         <translation>Ekran şəkli çəkilir, lütfən, gözləyin...</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2758"/>
+        <location filename="../src/common/mainwindow.cpp" line="2891"/>
+        <location filename="../src/common/mainwindow.cpp" line="2916"/>
+        <source>Cancel</source>
+        <translation type="unfinished">İmtina</translation>
+    </message>
+    <message>
+        <location filename="../src/common/mainwindow.cpp" line="2892"/>
+        <location filename="../src/common/mainwindow.cpp" line="2917"/>
+        <source>Restart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/mainwindow.cpp" line="2988"/>
+        <source>Professional mode is only for professionals to use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/mainwindow.cpp" line="2989"/>
+        <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
+unsynchronized audio and video, and player crashes. Please use with caution.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/mainwindow.cpp" line="3057"/>
         <source>Reading DVD files...</source>
         <translation>DVD fayllar oxunur...</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="4658"/>
+        <location filename="../src/common/mainwindow.cpp" line="5021"/>
         <source>Invalid file: %1</source>
         <translation>Xətalı fayl: %1</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="4689"/>
+        <location filename="../src/common/mainwindow.cpp" line="5052"/>
         <source>Miracast disconnected</source>
         <translation>Miracast ayrıldı</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2979"/>
+        <location filename="../src/common/mainwindow.cpp" line="3282"/>
         <source>No matching online subtitles</source>
         <translation>Onlayn alt yazılar uyğun deyil</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="1789"/>
-        <location filename="../src/common/mainwindow.cpp" line="1826"/>
+        <location filename="../src/common/mainwindow.cpp" line="1945"/>
+        <location filename="../src/common/mainwindow.cpp" line="1982"/>
         <source>All (*)</source>
         <translation>Hamısı (*)</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2995"/>
+        <location filename="../src/common/mainwindow.cpp" line="3298"/>
         <source>4K video may be stuck</source>
         <translation>4K video dona bilər</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2996"/>
+        <location filename="../src/common/mainwindow.cpp" line="2991"/>
+        <location filename="../src/common/mainwindow.cpp" line="3299"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3028"/>
-        <location filename="../src/common/mainwindow.cpp" line="3980"/>
+        <location filename="../src/common/mainwindow.cpp" line="3331"/>
+        <location filename="../src/common/mainwindow.cpp" line="4287"/>
         <source>Order play</source>
         <translation>Oynatma sırası</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3031"/>
-        <location filename="../src/common/mainwindow.cpp" line="3983"/>
+        <location filename="../src/common/mainwindow.cpp" line="3334"/>
+        <location filename="../src/common/mainwindow.cpp" line="4290"/>
         <source>Shuffle play</source>
         <translation>Qarışıq</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3034"/>
-        <location filename="../src/common/mainwindow.cpp" line="3986"/>
+        <location filename="../src/common/mainwindow.cpp" line="3337"/>
+        <location filename="../src/common/mainwindow.cpp" line="4293"/>
         <source>Single play</source>
         <translation>Tək</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3037"/>
-        <location filename="../src/common/mainwindow.cpp" line="3989"/>
+        <location filename="../src/common/mainwindow.cpp" line="3340"/>
+        <location filename="../src/common/mainwindow.cpp" line="4296"/>
         <source>Single loop</source>
         <translation>Birini təkrar</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3040"/>
-        <location filename="../src/common/mainwindow.cpp" line="3992"/>
+        <location filename="../src/common/mainwindow.cpp" line="3343"/>
+        <location filename="../src/common/mainwindow.cpp" line="4299"/>
         <source>List loop</source>
         <translation>Siyahını təkrar</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3184"/>
+        <location filename="../src/common/mainwindow.cpp" line="3489"/>
         <source>Buffering...</source>
         <translation>Yedəklənir...</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3207"/>
-        <location filename="../src/common/mainwindow.cpp" line="3232"/>
+        <location filename="../src/common/mainwindow.cpp" line="3512"/>
+        <location filename="../src/common/mainwindow.cpp" line="3537"/>
         <source>Mute</source>
         <translation>Səssiz</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3209"/>
-        <location filename="../src/common/mainwindow.cpp" line="3234"/>
+        <location filename="../src/common/mainwindow.cpp" line="3514"/>
+        <location filename="../src/common/mainwindow.cpp" line="3539"/>
         <source>Volume: %1%</source>
         <translation>Səs səviyyəsi: %1</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3252"/>
-        <location filename="../src/common/mainwindow.cpp" line="3303"/>
+        <location filename="../src/common/mainwindow.cpp" line="3557"/>
+        <location filename="../src/common/mainwindow.cpp" line="3608"/>
         <source>Cannot open file or stream</source>
         <translation>Faylı və ya yayımı açmaq olmur</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="4647"/>
+        <location filename="../src/common/mainwindow.cpp" line="5010"/>
         <source>The action is not supported in this video</source>
         <translation>Əməl bu videoda dəstəklənmir</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="4682"/>
+        <location filename="../src/common/mainwindow.cpp" line="5045"/>
         <source>Connection failed</source>
         <translation>Qoşulma alınmadı</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3320"/>
-        <location filename="../src/common/mainwindow.cpp" line="3325"/>
+        <location filename="../src/common/mainwindow.cpp" line="3625"/>
+        <location filename="../src/common/mainwindow.cpp" line="3630"/>
         <source>Invalid file</source>
         <translation>Etibarsız fayl</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="2407"/>
+        <location filename="../src/common/mainwindow.cpp" line="2575"/>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
         <translation>Alt yazı (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3327"/>
+        <location filename="../src/common/mainwindow.cpp" line="3632"/>
         <source>Please insert a CD/DVD</source>
         <translation>CD/DVD daxil edin</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3332"/>
+        <location filename="../src/common/mainwindow.cpp" line="3637"/>
         <source>No video file found</source>
         <translation>Video faylı tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="3971"/>
+        <location filename="../src/common/mainwindow.cpp" line="4278"/>
         <source>Please load the video first</source>
         <translation>Öncə videonu yükləyin</translation>
     </message>
     <message>
-        <location filename="../src/common/mainwindow.cpp" line="4094"/>
-        <location filename="../src/common/mainwindow.cpp" line="4104"/>
-        <source>Please exit smart dock</source>
-        <translation>Lütfən ağıllı dok&apos;dan çıxın</translation>
-    </message>
-    <message>
-        <location filename="../src/common/mainwindow.cpp" line="4407"/>
+        <location filename="../src/common/mainwindow.cpp" line="4747"/>
         <source>The CD/DVD has been ejected</source>
         <translation>CD/DVD çıxarıldı</translation>
     </message>
@@ -946,20 +999,24 @@ Bu əməliyyat zamanı lütfən Kino tətbiqini bağlamayın.</translation>
 <context>
     <name>dmr::MovieInfo</name>
     <message>
+        <location filename="../src/libdmr/playlist_model.h" line="102"/>
         <source>%1G</source>
-        <translation type="vanished">%1G</translation>
+        <translation>%1G</translation>
     </message>
     <message>
+        <location filename="../src/libdmr/playlist_model.h" line="104"/>
         <source>%1M</source>
-        <translation type="vanished">%1M</translation>
+        <translation>%1M</translation>
     </message>
     <message>
+        <location filename="../src/libdmr/playlist_model.h" line="106"/>
         <source>%1K</source>
-        <translation type="vanished">%1K</translation>
+        <translation>%1K</translation>
     </message>
     <message>
+        <location filename="../src/libdmr/playlist_model.h" line="108"/>
         <source>%1</source>
-        <translation type="vanished">%1</translation>
+        <translation>%1</translation>
     </message>
 </context>
 <context>
@@ -1090,7 +1147,7 @@ Bu əməliyyat zamanı lütfən Kino tətbiqini bağlamayın.</translation>
 <context>
     <name>dmr::MpvProxy</name>
     <message>
-        <location filename="../src/backends/mpv/mpv_proxy.cpp" line="1885"/>
+        <location filename="../src/backends/mpv/mpv_proxy.cpp" line="2197"/>
         <source>Internal</source>
         <translation>Daxili</translation>
     </message>
@@ -1098,257 +1155,275 @@ Bu əməliyyat zamanı lütfən Kino tətbiqini bağlamayın.</translation>
 <context>
     <name>dmr::Platform_MainWindow</name>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="915"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2440"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4318"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1052"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2647"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4736"/>
         <source>Load successfully</source>
         <translation>Uğurla yükləndi</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="915"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2440"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2443"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4318"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1052"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2647"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2650"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4736"/>
         <source>Load failed</source>
         <translation>Yüklənə bilmədi</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1792"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2779"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1982"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3091"/>
         <source>Cannot play the disc</source>
         <translation>Disk oxunmur</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1809"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3299"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1999"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3675"/>
         <source>Parse failed</source>
         <translation>Təhlil alınmadı</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1817"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2007"/>
         <source>Open folder</source>
         <translation>Qovluğu aç</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1845"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="1874"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2035"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2064"/>
         <source>All (*)</source>
         <translation>Hamısı (*)</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2177"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2185"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2193"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2201"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2209"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2415"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4508"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2384"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2392"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2400"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2408"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2416"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2622"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4929"/>
         <source>Speed: %1x</source>
         <translation>Sürət: %1x</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2216"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2423"/>
         <source>Stereo</source>
         <translation>Stereo</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2221"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2428"/>
         <source>Left channel</source>
         <translation>Sol kanal</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2226"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2433"/>
         <source>Right channel</source>
         <translation>Sağ kanal</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2331"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2538"/>
         <source>Track: %1</source>
         <translation>Cığır: %1</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2373"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2390"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2580"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2597"/>
         <source>Unable to adjust the subtitle</source>
         <translation>Alt yazını tənzimləmək mümkün deyil</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2378"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2395"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2585"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2602"/>
         <source>Subtitle %1: %2s</source>
         <translation>Alt yazı %1: %2</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2379"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2396"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2586"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2603"/>
         <source>delayed</source>
         <translation>gecikmə</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2379"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2396"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2586"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2603"/>
         <source>advanced</source>
         <translation>təkmilləşdirilmiş</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2424"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2631"/>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
         <translation>Alt yazı (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2547"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2754"/>
         <source>View</source>
         <translation>Baxış</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2556"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2763"/>
         <source>Film screenshot</source>
         <translation>Filmin ekran şəkli</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2557"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2764"/>
         <source>Saved to</source>
         <translation>Burada saxlamaq</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2578"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2705"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2785"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2912"/>
         <source>The screenshot is saved</source>
         <translation>Ekran şəkli saxlanıldı</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2582"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2709"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2789"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2916"/>
         <source>Failed to save the screenshot</source>
         <translation>Ekran şəkli saxlanıla bilmədi</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2666"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2873"/>
         <source>Taking the screenshots, please wait...</source>
         <translation>Ekran şəkli çəkilir, lütfən, gözləyin...</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2784"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2956"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
+        <source>Cancel</source>
+        <translation type="unfinished">İmtina</translation>
+    </message>
+    <message>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2957"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2982"/>
+        <source>Restart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
+        <source>Professional mode is only for professionals to use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3050"/>
+        <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
+unsynchronized audio and video, and player crashes. Please use with caution.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3096"/>
         <source>Reading DVD files...</source>
         <translation>DVD fayllar oxunur...</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="2988"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3304"/>
         <source>No matching online subtitles</source>
         <translation>Onlayn alt yazılar uyğun deyil</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3004"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3320"/>
         <source>4K video may be stuck</source>
         <translation>4K video dona bilər</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3005"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3052"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3321"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3046"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4000"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3362"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4404"/>
         <source>Order play</source>
         <translation>Oynatma sırası</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4003"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3365"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4407"/>
         <source>Shuffle play</source>
         <translation>Qarışıq</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3052"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4006"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3368"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4410"/>
         <source>Single play</source>
         <translation>Tək</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3055"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4009"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3371"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4413"/>
         <source>Single loop</source>
         <translation>Birini təkrar</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3058"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4012"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3374"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4416"/>
         <source>List loop</source>
         <translation>Siyahını təkrar</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3196"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3563"/>
         <source>Buffering...</source>
         <translation>Yedəklənir...</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3219"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3244"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3586"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3613"/>
         <source>Mute</source>
         <translation>Səssiz</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3221"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3246"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3588"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3615"/>
         <source>Volume: %1%</source>
         <translation>Səs səviyyəsi: %1</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3290"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3666"/>
         <source>Cannot open file or stream</source>
         <translation>Faylı və ya yayımı açmaq olmur</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3307"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3312"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3683"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3688"/>
         <source>Invalid file</source>
         <translation>Etibarsız fayl</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3314"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3690"/>
         <source>Please insert a CD/DVD</source>
         <translation>CD/DVD daxil edin</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3320"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3696"/>
         <source>No video file found</source>
         <translation>Video faylı tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="3991"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4395"/>
         <source>Please load the video first</source>
         <translation>Öncə videonu yükləyin</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4111"/>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4120"/>
-        <source>Please exit smart dock</source>
-        <translation>Lütfən ağıllı dok&apos;dan çıxın</translation>
-    </message>
-    <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4363"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4781"/>
         <source>The CD/DVD has been ejected</source>
         <translation>CD/DVD çıxarıldı</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4609"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="5038"/>
         <source>The action is not supported in this video</source>
         <translation>Əməl bu videoda dəstəklənmir</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4620"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="5049"/>
         <source>Invalid file: %1</source>
         <translation>Xətalı fayl: %1</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4644"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="5073"/>
         <source>Connection failed</source>
         <translation>Qoşulma alınmadı</translation>
     </message>
     <message>
-        <location filename="../src/common/platform/platform_mainwindow.cpp" line="4651"/>
+        <location filename="../src/common/platform/platform_mainwindow.cpp" line="5080"/>
         <source>Miracast disconnected</source>
         <translation>Miracast ayrıldı</translation>
     </message>
@@ -1388,50 +1463,50 @@ Bu əməliyyat zamanı lütfən Kino tətbiqini bağlamayın.</translation>
 <context>
     <name>dmr::Platform_ToolboxProxy</name>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1189"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Play/Pause</source>
         <translation>Oxut/Fasilə</translation>
     </message>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1189"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Previous</source>
         <translation>Əvvəlki</translation>
     </message>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1189"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Next</source>
         <translation>Sonrakı</translation>
     </message>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1190"/>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2135"/>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2572"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2139"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2585"/>
         <source>Fullscreen</source>
         <translation>Tam ekran</translation>
     </message>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1190"/>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2589"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2602"/>
         <source>Playlist</source>
         <translation>Oxunma siyahısı</translation>
     </message>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1190"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <source>Miracast</source>
         <translation>Miracast</translation>
     </message>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2132"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2136"/>
         <source>Exit fullscreen</source>
         <translation>Tam ekrandan çıx</translation>
     </message>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2217"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2221"/>
         <source>Pause</source>
         <translation>Fasilə</translation>
     </message>
     <message>
-        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2277"/>
+        <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2281"/>
         <source>Play</source>
         <translation>Oxut</translation>
     </message>
@@ -1471,47 +1546,47 @@ Bu əməliyyat zamanı lütfən Kino tətbiqini bağlamayın.</translation>
 <context>
     <name>dmr::Settings</name>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="76"/>
+        <location filename="../src/common/dmr_settings.cpp" line="152"/>
         <source>Order play</source>
         <translation>Oynatma sırası</translation>
     </message>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="77"/>
+        <location filename="../src/common/dmr_settings.cpp" line="153"/>
         <source>Shuffle play</source>
         <translation>Qarışıq</translation>
     </message>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="78"/>
+        <location filename="../src/common/dmr_settings.cpp" line="154"/>
         <source>Single play</source>
         <translation>Tək</translation>
     </message>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="79"/>
+        <location filename="../src/common/dmr_settings.cpp" line="155"/>
         <source>Single loop</source>
         <translation>Birini təkrarlamaq</translation>
     </message>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="80"/>
+        <location filename="../src/common/dmr_settings.cpp" line="156"/>
         <source>List loop</source>
         <translation>Siyahını təkrar</translation>
     </message>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="85"/>
+        <location filename="../src/common/dmr_settings.cpp" line="162"/>
         <source>Auto</source>
         <translation>Avtomatik</translation>
     </message>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="86"/>
+        <location filename="../src/common/dmr_settings.cpp" line="163"/>
         <source>Open</source>
         <translation>Aç</translation>
     </message>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="87"/>
+        <location filename="../src/common/dmr_settings.cpp" line="164"/>
         <source>Close</source>
         <translation>Bağlayın</translation>
     </message>
     <message>
-        <location filename="../src/common/dmr_settings.cpp" line="204"/>
+        <location filename="../src/common/dmr_settings.cpp" line="358"/>
         <source>%1/Movie%2(%3).jpg</source>
         <translation>%1/Film%2(%3).jpg</translation>
     </message>
@@ -1519,63 +1594,63 @@ Bu əməliyyat zamanı lütfən Kino tətbiqini bağlamayın.</translation>
 <context>
     <name>dmr::ToolboxProxy</name>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="1311"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="1305"/>
         <source>Play/Pause</source>
         <translation>Oxut/Fasilə</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="1311"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2752"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="1305"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2768"/>
         <source>Previous</source>
         <translation>Əvvəlki</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="1311"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2769"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="1305"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2785"/>
         <source>Next</source>
         <translation>Sonrakı</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="1312"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2293"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2295"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2786"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2305"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2307"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2802"/>
         <source>Fullscreen</source>
         <translation>Tam ekran</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="1312"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2802"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2818"/>
         <source>Playlist</source>
         <translation>Oxunma siyahısı</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="1312"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2836"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2852"/>
         <source>Miracast</source>
         <translation>Miracast</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2287"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2289"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2299"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2301"/>
         <source>Exit fullscreen</source>
         <translation>Tam ekrandan çıx</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2383"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2385"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2395"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2397"/>
         <source>Pause</source>
         <translation>Dayandır</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2448"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2450"/>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2737"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2460"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2462"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2753"/>
         <source>Play</source>
         <translation>Oxut</translation>
     </message>
     <message>
-        <location filename="../src/widgets/toolbox_proxy.cpp" line="2819"/>
+        <location filename="../src/widgets/toolbox_proxy.cpp" line="2835"/>
         <source>Volume</source>
         <translation type="unfinished">Səs səviyyəsi</translation>
     </message>

@@ -270,6 +270,31 @@ Please do not exit the Movie app during the process.</source>
         <source>Software decoding</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>The custom decoding method needs to be restarted before it can take effect,
+and whether to restart it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Display countdown in full screen mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Customize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decode mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Video out</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rendering engine</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>UrlDialog</name>
@@ -651,10 +676,6 @@ Please do not exit the Movie app during the process.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Please exit smart dock</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Cannot play the disc</source>
         <translation type="unfinished"></translation>
     </message>
@@ -683,24 +704,41 @@ Please do not exit the Movie app during the process.</source>
         <source>Miracast disconnected</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished">Zrušiť</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Professional mode is only for professionals to use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
+unsynchronized audio and video, and player crashes. Please use with caution.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>dmr::MovieInfo</name>
     <message>
         <source>%1G</source>
-        <translation type="vanished">%1G</translation>
+        <translation>%1G</translation>
     </message>
     <message>
         <source>%1M</source>
-        <translation type="vanished">%1M</translation>
+        <translation>%1M</translation>
     </message>
     <message>
         <source>%1K</source>
-        <translation type="vanished">%1K</translation>
+        <translation>%1K</translation>
     </message>
     <message>
         <source>%1</source>
-        <translation type="vanished">%1</translation>
+        <translation>%1</translation>
     </message>
 </context>
 <context>
@@ -969,10 +1007,6 @@ Please do not exit the Movie app during the process.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Please exit smart dock</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>The CD/DVD has been ejected</source>
         <translation type="unfinished"></translation>
     </message>
@@ -990,6 +1024,23 @@ Please do not exit the Movie app during the process.</source>
     </message>
     <message>
         <source>Miracast disconnected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished">Zrušiť</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Professional mode is only for professionals to use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
+unsynchronized audio and video, and player crashes. Please use with caution.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
