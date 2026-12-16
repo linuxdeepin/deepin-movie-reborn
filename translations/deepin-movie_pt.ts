@@ -84,7 +84,7 @@ Não saia da aplicação Vídeo durante o processo.</translation>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="10"/>
         <source>Display countdown in full screen mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Exibir contagem regressiva em modo tela cheia</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="12"/>
@@ -331,22 +331,22 @@ Não saia da aplicação Vídeo durante o processo.</translation>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="65"/>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>Personalizar</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="66"/>
         <source>Decode mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Modo de decodificação</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="67"/>
         <source>Video out</source>
-        <translation type="unfinished"></translation>
+        <translation>Vídeo saída</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="68"/>
         <source>Rendering engine</source>
-        <translation type="unfinished"></translation>
+        <translation>Motor de renderização</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="328"/>
@@ -379,7 +379,8 @@ Não saia da aplicação Vídeo durante o processo.</translation>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2980"/>
         <source>The custom decoding method needs to be restarted before it can take effect,
 and whether to restart it?</source>
-        <translation type="unfinished"></translation>
+        <translation>O método de decodificação personalizado precisa ser reiniciado antes de entrar em vigor,
+e deseja reiniciá-lo?</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3275"/>
@@ -844,24 +845,25 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2891"/>
         <location filename="../src/common/mainwindow.cpp" line="2916"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2892"/>
         <location filename="../src/common/mainwindow.cpp" line="2917"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Reiniciar</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2988"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>O modo profissional é apenas para profissionais</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2989"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>Durante o processo de adaptação, podem ocorrer problemas como distorção da tela, travamento, engasgo, imagens rasgadas, 
+áudio e vídeo dessincronizados e travamentos do reprodutor. Use com cuidado.</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3057"/>
@@ -1289,24 +1291,25 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2956"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2957"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2982"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Reiniciar</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>O modo profissional é apenas para profissionais</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3050"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>Durante o processo de adaptação, podem ocorrer problemas como distorção da tela, travamento, engasgo, imagens rasgadas, 
+áudio e vídeo dessincronizados e travamentos do reprodutor. Use com cuidado.</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3096"/>
@@ -1652,7 +1655,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2835"/>
         <source>Volume</source>
-        <translation type="unfinished">Volume</translation>
+        <translation>Volume</translation>
     </message>
 </context>
 <context>

@@ -6,18 +6,19 @@
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="57"/>
         <source>Exit Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast ནས་ཕྱིར་ཐོན།</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="74"/>
         <source>Projecting... 
 Please do not exit the Movie app during the process.</source>
-        <translation type="unfinished"></translation>
+        <translation>མངོན་རྩན་བྱེད་བཞིན་པ།... 
+ལས་རིམ་གྱི་སྐབས་སུ་སྒྲ་བརྙན་ཉེར་སྤྱོད་ནས་ཕྱིར་མ་ཐོན་རོགས།</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="102"/>
         <source>Display device</source>
-        <translation type="unfinished"></translation>
+        <translation>མངོན་སྟོན་སྒྲིག་ཆ།</translation>
     </message>
 </context>
 <context>
@@ -25,17 +26,17 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="71"/>
         <source>Project to</source>
-        <translation type="unfinished"></translation>
+        <translation>འདིར་མངོན་རྩན།</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="369"/>
         <source>Searching for devices...</source>
-        <translation type="unfinished"></translation>
+        <translation>སྒྲིག་ཆ་འཚོལ་བཞིན་པ།...</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="378"/>
         <source>No Miracast display devices were found. Please connect the device and your computer to the same WLAN network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast མངོན་སྟོན་སྒྲིག་ཆ་མ་རྙེད། སྒྲིག་ཆ་དང་ཁྱེད་ཀྱི་རྩིས་འཁོར་མཉམ་གྲངས་དྲ་ཐག་གཅིག་པའི་ WLAN དྲ་བར་མཐུད་རོགས།</translation>
     </message>
 </context>
 <context>
@@ -83,7 +84,7 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="10"/>
         <source>Display countdown in full screen mode</source>
-        <translation type="unfinished"></translation>
+        <translation>ཡོངས་གཅོད་དཔེ་ཚུལ་ནང་གོང་འཕེལ་ཚོད་རྩིས་མངོན་སྟོན།</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="12"/>
@@ -330,22 +331,22 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="65"/>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>རང་བཞིན་སྒྲིག་བཀོད།</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="66"/>
         <source>Decode mode</source>
-        <translation type="unfinished"></translation>
+        <translation>བརྡ་ཨང་གྲོལ་བའི་དཔེ་ཚུལ།</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="67"/>
         <source>Video out</source>
-        <translation type="unfinished"></translation>
+        <translation>བརྙན་ཐོན།</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="68"/>
         <source>Rendering engine</source>
-        <translation type="unfinished"></translation>
+        <translation>རི་མོ་བཟོ་འཕྲུལ་ཆས།</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="328"/>
@@ -378,7 +379,8 @@ Please do not exit the Movie app during the process.</source>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2980"/>
         <source>The custom decoding method needs to be restarted before it can take effect,
 and whether to restart it?</source>
-        <translation type="unfinished"></translation>
+        <translation>རང་བཞིན་གྱི་བརྡ་ཨང་གྲོལ་བའི་ཐབས་ལམ་ལ་བསྐྱར་འགོ་འཛུགས་དགོས་ཏེ་དེ་ལས་ནུས་པ་ཐོན་གྱི་ཡོད།
+བསྐྱར་འགོ་འཛུགས་འདོད་པ་ཡིན་ནམ།</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3275"/>
@@ -843,24 +845,25 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2891"/>
         <location filename="../src/common/mainwindow.cpp" line="2916"/>
         <source>Cancel</source>
-        <translation type="unfinished">འདོར་བ། </translation>
+        <translation>འདོར་བ།</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2892"/>
         <location filename="../src/common/mainwindow.cpp" line="2917"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>བསྐྱར་འགོ་འཛུགས་པ།</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2988"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>ཆེད་ལས་ཀྱི་དཔེ་ཚུལ་ནི་ཆེད་ལས་པ་ཙམ་གྱིས་བེད་སྤྱོད་བྱེད་རུང་བ་ཡིན།</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2989"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་སྒྲིག་བྱེད་བཞིན་པའི་སྐབས་སུ། བརྙན་འཕྲིན་ལོག་སྒྱུར། འཁྱགས་འགག དགའ་འཁྱུག གཏོར་སྦྱོར་འཚུབ་པ། སྒྲ་དང་བརྙན་མི་མཐུན་པ། གཏམས་འཆད་འཁྱོལ་བ་སོགས་ཀྱི་གནད་དོན་འབྱུང་སྲིད་པས།
+གཟབ་ནན་གྱིས་བེད་སྤྱོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3057"/>
@@ -875,7 +878,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5052"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast ཟུང་འབྲེལ་ཆད་སོང་།</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3282"/>
@@ -1288,24 +1291,25 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2956"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
         <source>Cancel</source>
-        <translation type="unfinished">འདོར་བ། </translation>
+        <translation>འདོར་བ།</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2957"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2982"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>བསྐྱར་འགོ་འཛུགས་པ།</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>ཆེད་ལས་ཀྱི་དཔེ་ཚུལ་ནི་ཆེད་ལས་པ་ཙམ་གྱིས་བེད་སྤྱོད་བྱེད་རུང་བ་ཡིན།</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3050"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>མཐུན་སྒྲིག་བྱེད་བཞིན་པའི་སྐབས་སུ། བརྙན་འཕྲིན་ལོག་སྒྱུར། འཁྱགས་འགག དགའ་འཁྱུག གཏོར་སྦྱོར་འཚུབ་པ། སྒྲ་དང་བརྙན་མི་མཐུན་པ། གཏམས་འཆད་འཁྱོལ་བ་སོགས་ཀྱི་གནད་དོན་འབྱུང་སྲིད་པས།
+གཟབ་ནན་གྱིས་བེད་སྤྱོད་བྱེད་རོགས།</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3096"/>
@@ -1424,7 +1428,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5080"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast ཟུང་འབྲེལ་ཆད་སོང་།</translation>
     </message>
 </context>
 <context>
@@ -1492,7 +1496,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2136"/>
@@ -1627,7 +1631,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2852"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2299"/>
@@ -1651,7 +1655,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2835"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>སྒྲ་ཚད།</translation>
     </message>
 </context>
 <context>
@@ -1659,7 +1663,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbutton.cpp" line="19"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>སྒྲ་ཚད།</translation>
     </message>
 </context>
 </TS>

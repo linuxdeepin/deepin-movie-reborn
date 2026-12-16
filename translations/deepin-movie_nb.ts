@@ -6,18 +6,19 @@
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="57"/>
         <source>Exit Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Avslutt Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="74"/>
         <source>Projecting... 
 Please do not exit the Movie app during the process.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projiserer... 
+Vennligst avslutt ikke Movie-appen under prosessen.</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="102"/>
         <source>Display device</source>
-        <translation type="unfinished"></translation>
+        <translation>Viseutstyr</translation>
     </message>
 </context>
 <context>
@@ -25,17 +26,17 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="71"/>
         <source>Project to</source>
-        <translation type="unfinished"></translation>
+        <translation>Projiser til</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="369"/>
         <source>Searching for devices...</source>
-        <translation type="unfinished"></translation>
+        <translation>Søker etter enheter...</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="378"/>
         <source>No Miracast display devices were found. Please connect the device and your computer to the same WLAN network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen Miracast-viseenheter ble funnet. Vennligst tilknytt enheten og datamaskinen til samme WLAN-nettverk.</translation>
     </message>
 </context>
 <context>
@@ -83,7 +84,7 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="10"/>
         <source>Display countdown in full screen mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis nedtelling i fullskjermmodus</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="12"/>
@@ -275,7 +276,7 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="51"/>
         <source>Burst shooting</source>
-        <translation type="unfinished"></translation>
+        <translation>Burst-fotografi</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="52"/>
@@ -310,42 +311,42 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="61"/>
         <source>Decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Avkoding</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="62"/>
         <source>Auto select (Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatisk valg (Anbefalt)</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="63"/>
         <source>Hardware decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Hardvara-avkoding</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="64"/>
         <source>Software decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Programvara-avkoding</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="65"/>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilpass</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="66"/>
         <source>Decode mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Avkodingstype</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="67"/>
         <source>Video out</source>
-        <translation type="unfinished"></translation>
+        <translation>Video-ut</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="68"/>
         <source>Rendering engine</source>
-        <translation type="unfinished"></translation>
+        <translation>Renderingsmotor</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="328"/>
@@ -378,7 +379,8 @@ Please do not exit the Movie app during the process.</source>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2980"/>
         <source>The custom decoding method needs to be restarted before it can take effect,
 and whether to restart it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Den tilpassede avkodingsmetoden må restartes før den kan bli aktivert,
+og skal den restartes?</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3275"/>
@@ -511,42 +513,42 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="149"/>
         <location filename="../src/common/actions.cpp" line="336"/>
         <source>Playback Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillhastighet</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="101"/>
         <location filename="../src/common/actions.cpp" line="151"/>
         <location filename="../src/common/actions.cpp" line="338"/>
         <source>0.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>0.5x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="102"/>
         <location filename="../src/common/actions.cpp" line="152"/>
         <location filename="../src/common/actions.cpp" line="339"/>
         <source>1.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.0x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="103"/>
         <location filename="../src/common/actions.cpp" line="153"/>
         <location filename="../src/common/actions.cpp" line="340"/>
         <source>1.2x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.2x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="104"/>
         <location filename="../src/common/actions.cpp" line="154"/>
         <location filename="../src/common/actions.cpp" line="341"/>
         <source>1.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.5x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="105"/>
         <location filename="../src/common/actions.cpp" line="155"/>
         <location filename="../src/common/actions.cpp" line="342"/>
         <source>2.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>2.0x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="129"/>
@@ -654,7 +656,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/actions.cpp" line="299"/>
         <source>Burst Shooting</source>
-        <translation type="unfinished"></translation>
+        <translation>Burst-fotografi</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="300"/>
@@ -739,7 +741,7 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="1884"/>
         <location filename="../src/common/mainwindow.cpp" line="3052"/>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke spille på disken</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1901"/>
@@ -787,7 +789,7 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2524"/>
         <location filename="../src/common/mainwindow.cpp" line="2541"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke justere undertekst</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2529"/>
@@ -843,24 +845,25 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2891"/>
         <location filename="../src/common/mainwindow.cpp" line="2916"/>
         <source>Cancel</source>
-        <translation type="unfinished">Avbryt</translation>
+        <translation>Avbryt</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2892"/>
         <location filename="../src/common/mainwindow.cpp" line="2917"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Gjenstart</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2988"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Profesjonell modus er kun for profesjonelle</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2989"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>Under tilpasningsprosessen kan det oppstå problemer som skjermforvrengning, frysing, hakking, revne bilder, 
+usynkron lyd og video og spillerkrasj. Bruk med forsiktighet.</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3057"/>
@@ -875,7 +878,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5052"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast-kobling avbrutt</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3282"/>
@@ -886,7 +889,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/mainwindow.cpp" line="1945"/>
         <location filename="../src/common/mainwindow.cpp" line="1982"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle (*),</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3298"/>
@@ -950,17 +953,17 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/mainwindow.cpp" line="3557"/>
         <location filename="../src/common/mainwindow.cpp" line="3608"/>
         <source>Cannot open file or stream</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke åpne fil eller strøm</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5010"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>Den handlingen støttes ikke i denne videoen</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5045"/>
         <source>Connection failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbundet feilet</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3625"/>
@@ -972,7 +975,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/mainwindow.cpp" line="2575"/>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
-        <translation type="unfinished">Tekst  (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
+        <translation>Undertekst (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3632"/>
@@ -992,7 +995,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/mainwindow.cpp" line="4747"/>
         <source>The CD/DVD has been ejected</source>
-        <translation type="unfinished"></translation>
+        <translation>CD/DVD har blitt fjernet</translation>
     </message>
 </context>
 <context>
@@ -1000,22 +1003,22 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="102"/>
         <source>%1G</source>
-        <translation type="unfinished">%1G</translation>
+        <translation>%1G</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="104"/>
         <source>%1M</source>
-        <translation type="unfinished">%1M</translation>
+        <translation>%1M</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="106"/>
         <source>%1K</source>
-        <translation type="unfinished">%1K</translation>
+        <translation>%1K</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="108"/>
         <source>%1</source>
-        <translation type="unfinished">%1</translation>
+        <translation>%1</translation>
     </message>
 </context>
 <context>
@@ -1048,44 +1051,44 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="307"/>
         <source>Codec info</source>
-        <translation type="unfinished"></translation>
+        <translation>Kodeteinfo</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="328"/>
         <source>Video CodecID</source>
-        <translation type="unfinished"></translation>
+        <translation>Video CodecID</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="329"/>
         <source>Video CodeRate</source>
-        <translation type="unfinished"></translation>
+        <translation>Video CodeRate</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="275"/>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="288"/>
         <source>%1 kbps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kbps</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="276"/>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="289"/>
         <source>%1 bps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bps</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="330"/>
         <source>FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>FPS</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="278"/>
         <source>%1 fps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 fps</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="331"/>
         <source>Proportion</source>
-        <translation type="unfinished"></translation>
+        <translation>Proporsjon</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="279"/>
@@ -1100,47 +1103,47 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="337"/>
         <source>Audio info</source>
-        <translation type="unfinished"></translation>
+        <translation>Lydinfo</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="358"/>
         <source>Audio CodecID</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio CodecID</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="359"/>
         <source>Audio CodeRate</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio CodeRate</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="360"/>
         <source>Audio digit</source>
-        <translation type="unfinished"></translation>
+        <translation>Lydbit</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="291"/>
         <source>%1 bits</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bits</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="361"/>
         <source>Channels</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanaler</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="292"/>
         <source>%1 channels</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kanaler</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="362"/>
         <source>Sampling</source>
-        <translation type="unfinished"></translation>
+        <translation>Sampling</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="293"/>
         <source>%1hz</source>
-        <translation type="unfinished"></translation>
+        <translation>%1hz</translation>
     </message>
 </context>
 <context>
@@ -1148,7 +1151,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/backends/mpv/mpv_proxy.cpp" line="2197"/>
         <source>Internal</source>
-        <translation type="unfinished"></translation>
+        <translation>Internt</translation>
     </message>
 </context>
 <context>
@@ -1158,7 +1161,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2647"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4736"/>
         <source>Load successfully</source>
-        <translation type="unfinished">Innlasting vellykket</translation>
+        <translation>Innlasting vellykket</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1052"/>
@@ -1166,30 +1169,30 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2650"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4736"/>
         <source>Load failed</source>
-        <translation type="unfinished">Innlasting feilet</translation>
+        <translation>Innlasting feilet</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1982"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3091"/>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke spille på disken</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1999"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3675"/>
         <source>Parse failed</source>
-        <translation type="unfinished">Parsingen feilet</translation>
+        <translation>Parsingen feilet</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2007"/>
         <source>Open folder</source>
-        <translation type="unfinished">Åpne mappe</translation>
+        <translation>Åpne mappe</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2035"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2064"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle (*),</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2384"/>
@@ -1200,231 +1203,232 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2622"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4929"/>
         <source>Speed: %1x</source>
-        <translation type="unfinished">Hastighet: %1x</translation>
+        <translation>Hastighet: %1x</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2423"/>
         <source>Stereo</source>
-        <translation type="unfinished">Stereo</translation>
+        <translation>Stereo</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2428"/>
         <source>Left channel</source>
-        <translation type="unfinished">Venstre kanal</translation>
+        <translation>Venstre kanal</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2433"/>
         <source>Right channel</source>
-        <translation type="unfinished">Høyre kanal</translation>
+        <translation>Høyre kanal</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2538"/>
         <source>Track: %1</source>
-        <translation type="unfinished">Spor: %1</translation>
+        <translation>Spor: %1</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2580"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2597"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke justere undertekst</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2585"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2602"/>
         <source>Subtitle %1: %2s</source>
-        <translation type="unfinished">Tekst %1: %2s</translation>
+        <translation>Tekst %1: %2s</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2603"/>
         <source>delayed</source>
-        <translation type="unfinished">forsinket</translation>
+        <translation>forsinket</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2603"/>
         <source>advanced</source>
-        <translation type="unfinished">avansert</translation>
+        <translation>avansert</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2631"/>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
-        <translation type="unfinished">Tekst  (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
+        <translation>Undertekst (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2754"/>
         <source>View</source>
-        <translation type="unfinished">Vis</translation>
+        <translation>Vis</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2763"/>
         <source>Film screenshot</source>
-        <translation type="unfinished">Film skjermbilde</translation>
+        <translation>Film skjermbilde</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2764"/>
         <source>Saved to</source>
-        <translation type="unfinished">Lagret til</translation>
+        <translation>Lagret til</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2785"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2912"/>
         <source>The screenshot is saved</source>
-        <translation type="unfinished">Skjermbilde er lagret</translation>
+        <translation>Skjermbilde er lagret</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2789"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2916"/>
         <source>Failed to save the screenshot</source>
-        <translation type="unfinished">Lagring av skjermbilde feilet</translation>
+        <translation>Lagring av skjermbilde feilet</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2873"/>
         <source>Taking the screenshots, please wait...</source>
-        <translation type="unfinished">Tar skjermbildet, vennligst vent...</translation>
+        <translation>Tar skjermbildet, vennligst vent...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2956"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
         <source>Cancel</source>
-        <translation type="unfinished">Avbryt</translation>
+        <translation>Avbryt</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2957"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2982"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Gjenstart</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Profesjonell modus er kun for profesjonelle</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3050"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>Under tilpasningsprosessen kan det oppstå problemer som skjermforvrengning, frysing, hakking, revne bilder, 
+usynkron lyd og video og spillerkrasj. Bruk med forsiktighet.</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3096"/>
         <source>Reading DVD files...</source>
-        <translation type="unfinished">Leser DVD-filer...</translation>
+        <translation>Leser DVD-filer...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3304"/>
         <source>No matching online subtitles</source>
-        <translation type="unfinished">Ingen matchende tekster på nett</translation>
+        <translation>Ingen matchende tekster på nett</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3320"/>
         <source>4K video may be stuck</source>
-        <translation type="unfinished">4K-video kan bli stående fast</translation>
+        <translation>4K-video kan bli stående fast</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3052"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3321"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3362"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4404"/>
         <source>Order play</source>
-        <translation type="unfinished">Ordne avspilling</translation>
+        <translation>Ordne avspilling</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3365"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4407"/>
         <source>Shuffle play</source>
-        <translation type="unfinished">Tilfeldig rekkefølge</translation>
+        <translation>Tilfeldig rekkefølge</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3368"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4410"/>
         <source>Single play</source>
-        <translation type="unfinished">Enkel avspilling</translation>
+        <translation>Enkel avspilling</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3371"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4413"/>
         <source>Single loop</source>
-        <translation type="unfinished">Gjenta en gang</translation>
+        <translation>Gjenta en gang</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3374"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4416"/>
         <source>List loop</source>
-        <translation type="unfinished">Gjenta liste</translation>
+        <translation>Gjenta liste</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3563"/>
         <source>Buffering...</source>
-        <translation type="unfinished">Bruffer...</translation>
+        <translation>Bruffer...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3613"/>
         <source>Mute</source>
-        <translation type="unfinished">Demp</translation>
+        <translation>Demp</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3588"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3615"/>
         <source>Volume: %1%</source>
-        <translation type="unfinished">Volume: %1%</translation>
+        <translation>Volume: %1%</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3666"/>
         <source>Cannot open file or stream</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke åpne fil eller strøm</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3683"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3688"/>
         <source>Invalid file</source>
-        <translation type="unfinished">Ugyldig fil</translation>
+        <translation>Ugyldig fil</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3690"/>
         <source>Please insert a CD/DVD</source>
-        <translation type="unfinished">Sett inn CD/DVD</translation>
+        <translation>Sett inn CD/DVD</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3696"/>
         <source>No video file found</source>
-        <translation type="unfinished">Ingen videofil funnet</translation>
+        <translation>Ingen videofil funnet</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4395"/>
         <source>Please load the video first</source>
-        <translation type="unfinished">Vennligst last inn video først</translation>
+        <translation>Vennligst last inn video først</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4781"/>
         <source>The CD/DVD has been ejected</source>
-        <translation type="unfinished"></translation>
+        <translation>CD/DVD har blitt fjernet</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5038"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>Den handlingen støttes ikke i denne videoen</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5049"/>
         <source>Invalid file: %1</source>
-        <translation type="unfinished">Ugyldig fil: %1</translation>
+        <translation>Ugyldig fil: %1</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5073"/>
         <source>Connection failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbundet feilet</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5080"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast-kobling avbrutt</translation>
     </message>
 </context>
 <context>
@@ -1435,7 +1439,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="323"/>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="507"/>
         <source>The file does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>Filen eksisterer ikke</translation>
     </message>
 </context>
 <context>
@@ -1443,12 +1447,12 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="679"/>
         <source>Playlist</source>
-        <translation type="unfinished">Spilleliste</translation>
+        <translation>Spilleliste</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="705"/>
         <source>Empty</source>
-        <translation type="unfinished">Tøm</translation>
+        <translation>Tøm</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="910"/>
@@ -1456,7 +1460,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="1218"/>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="1300"/>
         <source>%1 videos</source>
-        <translation type="unfinished">%1 videoer</translation>
+        <translation>%1 videoer</translation>
     </message>
 </context>
 <context>
@@ -1464,50 +1468,50 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Play/Pause</source>
-        <translation type="unfinished">Spill/Pause</translation>
+        <translation>Spill/Pause</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Previous</source>
-        <translation type="unfinished">Forrige </translation>
+        <translation>Forrige</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Next</source>
-        <translation type="unfinished">Neste</translation>
+        <translation>Neste</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2139"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2585"/>
         <source>Fullscreen</source>
-        <translation type="unfinished">Fullskjerm</translation>
+        <translation>Fullskjerm</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2602"/>
         <source>Playlist</source>
-        <translation type="unfinished">Spilleliste</translation>
+        <translation>Spilleliste</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2136"/>
         <source>Exit fullscreen</source>
-        <translation type="unfinished">Lukk fullskjerm</translation>
+        <translation>Lukk fullskjerm</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2221"/>
         <source>Pause</source>
-        <translation type="unfinished">Pause</translation>
+        <translation>Pause</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2281"/>
         <source>Play</source>
-        <translation type="unfinished">Spill av</translation>
+        <translation>Spill av</translation>
     </message>
 </context>
 <context>
@@ -1518,7 +1522,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/playlist_widget.cpp" line="323"/>
         <location filename="../src/widgets/playlist_widget.cpp" line="507"/>
         <source>The file does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>Filen eksisterer ikke</translation>
     </message>
 </context>
 <context>
@@ -1587,7 +1591,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="358"/>
         <source>%1/Movie%2(%3).jpg</source>
-        <translation type="unfinished"></translation>
+        <translation>%1/Movie%2(%3).jpg</translation>
     </message>
 </context>
 <context>
@@ -1627,7 +1631,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2852"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2299"/>
@@ -1651,7 +1655,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2835"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Volum</translation>
     </message>
 </context>
 <context>
@@ -1659,7 +1663,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbutton.cpp" line="19"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Volum</translation>
     </message>
 </context>
 </TS>

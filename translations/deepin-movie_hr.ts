@@ -6,18 +6,19 @@
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="57"/>
         <source>Exit Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Izađi iz Miracasta</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="74"/>
         <source>Projecting... 
 Please do not exit the Movie app during the process.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projektiranje...
+Nemoj izći iz aplikacije za filmove tokom procesa.</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="102"/>
         <source>Display device</source>
-        <translation type="unfinished"></translation>
+        <translation>Uređaj za prikaz</translation>
     </message>
 </context>
 <context>
@@ -25,17 +26,17 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="71"/>
         <source>Project to</source>
-        <translation type="unfinished"></translation>
+        <translation>Projektiraj na</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="369"/>
         <source>Searching for devices...</source>
-        <translation type="unfinished"></translation>
+        <translation>Traženje uređaja...</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="378"/>
         <source>No Miracast display devices were found. Please connect the device and your computer to the same WLAN network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nijedan uređaj za prikaz Miracasta nije pronađen. Molimo vas da spojite uređaj i računalo na isti WLAN mrežu.</translation>
     </message>
 </context>
 <context>
@@ -44,7 +45,7 @@ Please do not exit the Movie app during the process.</source>
         <location filename="../src/common/mainwindow.cpp" line="330"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="327"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>U redu</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="346"/>
@@ -65,19 +66,20 @@ Please do not exit the Movie app during the process.</source>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2980"/>
         <source>The custom decoding method needs to be restarted before it can take effect,
 and whether to restart it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Prilagođena metoda dekodiranja mora biti ponovno pokrenuta prije nego što postane učinkovita,
+želi li da je ponovno pokrenete?</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3275"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3297"/>
         <source>Network disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Mreža je odspojena</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="328"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="325"/>
         <source>You don&apos;t have permission to operate this folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Nemate dozvolu za rad u ovom folderu</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="11"/>
@@ -92,17 +94,17 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="13"/>
         <source>Show thumbnails in progress bar</source>
-        <translation type="unfinished"></translation>
+        <translation>Prikaži minijature u traci napretka</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="14"/>
         <source>Show video preview on mouseover</source>
-        <translation type="unfinished"></translation>
+        <translation>Prikaži predgled videa pri prelasku miša</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="15"/>
         <source>Open a new player for each file played</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvori novi player za svaki datoteku koja se odvija</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="16"/>
@@ -117,7 +119,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="18"/>
         <source>Default play mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadani način odmora</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="19"/>
@@ -204,12 +206,12 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="37"/>
         <source>Next frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Slijedeća okvir</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="38"/>
         <source>Previous frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Prošli okvir</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="39"/>
@@ -249,67 +251,67 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="46"/>
         <source>Reset speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovi brzinu</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="47"/>
         <source>Delete from playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Izbriši iz popisa</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="48"/>
         <source>Film info</source>
-        <translation type="unfinished">Informacije o filmu</translation>
+        <translation>Informacije o filmu</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="51"/>
         <source>Burst shooting</source>
-        <translation type="unfinished"></translation>
+        <translation>Burst snimanje</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="56"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="61"/>
         <source>Decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Dekodiranje</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="62"/>
         <source>Auto select (Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatski odabir (Preporučeno)</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="63"/>
         <source>Hardware decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Hardver dekodiranje</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="64"/>
         <source>Software decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Softver dekodiranje</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="65"/>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>Prilagodi</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="66"/>
         <source>Decode mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Način dekodiranja</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="67"/>
         <source>Video out</source>
-        <translation type="unfinished"></translation>
+        <translation>Video izlaz</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="68"/>
         <source>Rendering engine</source>
-        <translation type="unfinished"></translation>
+        <translation>Motor renderiranja</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="49"/>
@@ -319,7 +321,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="10"/>
         <source>Display countdown in full screen mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Prikaz odbrojavanja u načinu preko cijelog zaslona</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="50"/>
@@ -329,7 +331,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="52"/>
         <source>Film screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimka filma</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="53"/>
@@ -349,7 +351,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="57"/>
         <source>Exit fullscreen/mini mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Izađi iz načina punog zaslona/mini</translation>
     </message>
     <message>
         <location filename="../src/backends/mpv/mpv_proxy.cpp" line="671"/>
@@ -361,30 +363,30 @@ and whether to restart it?</source>
         <location filename="../src/widgets/platform/platform_volumeslider.cpp" line="116"/>
         <location filename="../src/widgets/volumeslider.cpp" line="113"/>
         <source>Movie</source>
-        <translation type="unfinished"></translation>
+        <translation>Film</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="328"/>
         <source>Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.</source>
-        <translation type="unfinished"></translation>
+        <translation>Film je video reproduktor s punim mogućnostima, podržava reprodukciju lokalnih i streaming medija u više video formata.</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="60"/>
         <location filename="../src/common/shortcut_manager.cpp" line="186"/>
         <source>Settings</source>
-        <translation type="unfinished">Postavke</translation>
+        <translation>Postavke</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="58"/>
         <location filename="../src/common/shortcut_manager.cpp" line="189"/>
         <source>Help</source>
-        <translation type="unfinished"></translation>
+        <translation>Pomoć</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="59"/>
         <location filename="../src/common/shortcut_manager.cpp" line="194"/>
         <source>Display shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Prikaži prečace</translation>
     </message>
 </context>
 <context>
@@ -397,7 +399,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/widgets/url_dialog.cpp" line="20"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>U redu</translation>
     </message>
     <message>
         <location filename="../src/widgets/url_dialog.cpp" line="26"/>
@@ -431,52 +433,52 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="151"/>
         <location filename="../src/common/actions.cpp" line="338"/>
         <source>0.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>0.5x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="102"/>
         <location filename="../src/common/actions.cpp" line="152"/>
         <location filename="../src/common/actions.cpp" line="339"/>
         <source>1.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.0x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="103"/>
         <location filename="../src/common/actions.cpp" line="153"/>
         <location filename="../src/common/actions.cpp" line="340"/>
         <source>1.2x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.2x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="104"/>
         <location filename="../src/common/actions.cpp" line="154"/>
         <location filename="../src/common/actions.cpp" line="341"/>
         <source>1.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.5x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="105"/>
         <location filename="../src/common/actions.cpp" line="155"/>
         <location filename="../src/common/actions.cpp" line="342"/>
         <source>2.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>2.0x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="89"/>
         <location filename="../src/common/actions.cpp" line="176"/>
         <source>Next Frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Sljedeći kadar</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="90"/>
         <location filename="../src/common/actions.cpp" line="177"/>
         <source>Previous Frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Prethodni kadar</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="376"/>
         <source>Empty playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Isprazni popis</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="378"/>
@@ -534,35 +536,35 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="141"/>
         <location filename="../src/common/actions.cpp" line="328"/>
         <source>Shuffle Play</source>
-        <translation type="unfinished"></translation>
+        <translation>Slučajna reprodukcija</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="70"/>
         <location filename="../src/common/actions.cpp" line="142"/>
         <location filename="../src/common/actions.cpp" line="329"/>
         <source>Single Play</source>
-        <translation type="unfinished"></translation>
+        <translation>Jednokratna reprodukcija</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="71"/>
         <location filename="../src/common/actions.cpp" line="143"/>
         <location filename="../src/common/actions.cpp" line="330"/>
         <source>Single Loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedna petlja</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="72"/>
         <location filename="../src/common/actions.cpp" line="144"/>
         <location filename="../src/common/actions.cpp" line="331"/>
         <source>List Loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponavljaj popis</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="99"/>
         <location filename="../src/common/actions.cpp" line="149"/>
         <location filename="../src/common/actions.cpp" line="336"/>
         <source>Playback Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Brzina reprodukcije</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="77"/>
@@ -647,7 +649,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/actions.cpp" line="228"/>
         <source>Encodings</source>
-        <translation type="unfinished"></translation>
+        <translation>Kodiranja</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="295"/>
@@ -659,18 +661,18 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="298"/>
         <location filename="../src/common/actions.cpp" line="355"/>
         <source>Film Screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimka filma</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="299"/>
         <source>Burst Shooting</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimanje u nizu</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="300"/>
         <location filename="../src/common/actions.cpp" line="356"/>
         <source>Open screenshot folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvori mapu snimki</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="308"/>
@@ -687,7 +689,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/actions.cpp" line="375"/>
         <source>Delete from playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Izbriši iz popisa</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="377"/>
@@ -700,17 +702,17 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/widgets/burst_screenshots_dialog.cpp" line="44"/>
         <source>Duration: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Trajanje: %1</translation>
     </message>
     <message>
         <location filename="../src/widgets/burst_screenshots_dialog.cpp" line="49"/>
         <source>Resolution: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Razlučivost: %1</translation>
     </message>
     <message>
         <location filename="../src/widgets/burst_screenshots_dialog.cpp" line="54"/>
         <source>Size: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina: %1</translation>
     </message>
     <message>
         <location filename="../src/widgets/burst_screenshots_dialog.cpp" line="77"/>
@@ -739,18 +741,18 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="1945"/>
         <location filename="../src/common/mainwindow.cpp" line="1982"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sve (*)</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2575"/>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podnaslov (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3489"/>
         <source>Buffering...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje...</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1909"/>
@@ -760,29 +762,29 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2367"/>
         <source>Stereo</source>
-        <translation type="unfinished">Stereo</translation>
+        <translation>Stereo</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2372"/>
         <source>Left channel</source>
-        <translation type="unfinished">Lijevi kanal</translation>
+        <translation>Lijevi kanal</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2377"/>
         <source>Right channel</source>
-        <translation type="unfinished">Desni kanal</translation>
+        <translation>Desni kanal</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1901"/>
         <location filename="../src/common/mainwindow.cpp" line="3617"/>
         <source>Parse failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Parsiranje nije uspjelo</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3512"/>
         <location filename="../src/common/mainwindow.cpp" line="3537"/>
         <source>Mute</source>
-        <translation type="unfinished">Utišaj</translation>
+        <translation>Utišaj</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3514"/>
@@ -793,7 +795,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2482"/>
         <source>Track: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Staza: %1</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2529"/>
@@ -828,13 +830,13 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="1884"/>
         <location filename="../src/common/mainwindow.cpp" line="3052"/>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće reproducirati disk</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2524"/>
         <location filename="../src/common/mainwindow.cpp" line="2541"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće prilagoditi podnaslov</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2688"/>
@@ -844,111 +846,112 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2697"/>
         <source>Film screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimka filma</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2807"/>
         <source>Taking the screenshots, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimam snimke, molimo pričekajte...</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3057"/>
         <source>Reading DVD files...</source>
-        <translation type="unfinished"></translation>
+        <translation>Čitam DVD datoteke...</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3298"/>
         <source>4K video may be stuck</source>
-        <translation type="unfinished"></translation>
+        <translation>4K video se može zakočiti</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2991"/>
         <location filename="../src/common/mainwindow.cpp" line="3299"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>U redu</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2891"/>
         <location filename="../src/common/mainwindow.cpp" line="2916"/>
         <source>Cancel</source>
-        <translation type="unfinished">Otkaži</translation>
+        <translation>Otkaži</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2892"/>
         <location filename="../src/common/mainwindow.cpp" line="2917"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovno pokreni</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2988"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Profesionalni način je samo za profesionalce</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2989"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijekom procesa prilagodbe mogu se pojaviti problemi poput izobličenja zaslona, zamrzavanja, trzanja, poderanih slika, 
+nesinhronizacije zvuka i videozapisa i rušenja reproduktora. Molimo koristite s oprezom.</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3331"/>
         <location filename="../src/common/mainwindow.cpp" line="4287"/>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>Redoslijed reprodukcije</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3334"/>
         <location filename="../src/common/mainwindow.cpp" line="4290"/>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>Slučajna reprodukcija</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3337"/>
         <location filename="../src/common/mainwindow.cpp" line="4293"/>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>Jednokratna reprodukcija</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3340"/>
         <location filename="../src/common/mainwindow.cpp" line="4296"/>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedna petlja</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3343"/>
         <location filename="../src/common/mainwindow.cpp" line="4299"/>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponavljaj popis</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3632"/>
         <source>Please insert a CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo umetnite CD/DVD</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5010"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>Ova radnja nije podržana u ovom videu</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5045"/>
         <source>Connection failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Povezivanje nije uspjelo</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5052"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast je odspojen</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="4747"/>
         <source>The CD/DVD has been ejected</source>
-        <translation type="unfinished"></translation>
+        <translation>CD/DVD je izbačen</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="4278"/>
         <source>Please load the video first</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo prvo učitajte video</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2698"/>
@@ -959,13 +962,13 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/mainwindow.cpp" line="2719"/>
         <location filename="../src/common/mainwindow.cpp" line="2847"/>
         <source>The screenshot is saved</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimka je spremljena</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2723"/>
         <location filename="../src/common/mainwindow.cpp" line="2851"/>
         <source>Failed to save the screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće spremiti snimku</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5021"/>
@@ -975,24 +978,24 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3282"/>
         <source>No matching online subtitles</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema odgovarajućih online podnaslova</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3557"/>
         <location filename="../src/common/mainwindow.cpp" line="3608"/>
         <source>Cannot open file or stream</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće otvoriti datoteku ili strujanje</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3625"/>
         <location filename="../src/common/mainwindow.cpp" line="3630"/>
         <source>Invalid file</source>
-        <translation type="unfinished"></translation>
+        <translation>Nevažeća datoteka</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3637"/>
         <source>No video file found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađena video datoteka</translation>
     </message>
 </context>
 <context>
@@ -1000,22 +1003,22 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="102"/>
         <source>%1G</source>
-        <translation type="unfinished"></translation>
+        <translation>%1G</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="104"/>
         <source>%1M</source>
-        <translation type="unfinished"></translation>
+        <translation>%1M</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="106"/>
         <source>%1K</source>
-        <translation type="unfinished"></translation>
+        <translation>%1K</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="108"/>
         <source>%1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1</translation>
     </message>
 </context>
 <context>
@@ -1023,124 +1026,124 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="243"/>
         <source>Film info</source>
-        <translation type="unfinished">Informacije o filmu</translation>
+        <translation>Informacije o filmu</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="295"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tip</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="296"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="302"/>
         <source>Path</source>
-        <translation type="unfinished">Putanja</translation>
+        <translation>Putanja</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="307"/>
         <source>Codec info</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o koderskom standardu</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="328"/>
         <source>Video CodecID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID kodera videa</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="329"/>
         <source>Video CodeRate</source>
-        <translation type="unfinished"></translation>
+        <translation>Brzina kodiranja videa</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="275"/>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="288"/>
         <source>%1 kbps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kbps</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="276"/>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="289"/>
         <source>%1 bps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bps</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="330"/>
         <source>FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>FPS</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="278"/>
         <source>%1 fps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 fps</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="331"/>
         <source>Proportion</source>
-        <translation type="unfinished"></translation>
+        <translation>Proporcija</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="279"/>
         <source>%1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="332"/>
         <source>Resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Razlučivost</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="337"/>
         <source>Audio info</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio informacije</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="358"/>
         <source>Audio CodecID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID kodera audio</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="359"/>
         <source>Audio CodeRate</source>
-        <translation type="unfinished"></translation>
+        <translation>Brzina kodiranja audio</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="360"/>
         <source>Audio digit</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio bit</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="291"/>
         <source>%1 bits</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bits</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="361"/>
         <source>Channels</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanali</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="292"/>
         <source>%1 channels</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kanala</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="362"/>
         <source>Sampling</source>
-        <translation type="unfinished"></translation>
+        <translation>Obrada uzorka</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="293"/>
         <source>%1hz</source>
-        <translation type="unfinished"></translation>
+        <translation>%1hz</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="297"/>
         <source>Duration</source>
-        <translation type="unfinished"></translation>
+        <translation>Trajanje</translation>
     </message>
 </context>
 <context>
@@ -1148,7 +1151,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/backends/mpv/mpv_proxy.cpp" line="2197"/>
         <source>Internal</source>
-        <translation type="unfinished"></translation>
+        <translation>Unutarnji</translation>
     </message>
 </context>
 <context>
@@ -1158,7 +1161,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2647"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4736"/>
         <source>Load successfully</source>
-        <translation type="unfinished">Uspješno učitano</translation>
+        <translation>Uspješno učitano</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1052"/>
@@ -1166,30 +1169,30 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2650"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4736"/>
         <source>Load failed</source>
-        <translation type="unfinished">Neuspjelo učitavanje</translation>
+        <translation>Neuspjelo učitavanje</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1982"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3091"/>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće reproducirati disk</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1999"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3675"/>
         <source>Parse failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Parsiranje nije uspjelo</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2007"/>
         <source>Open folder</source>
-        <translation type="unfinished">Otvori mapu</translation>
+        <translation>Otvori mapu</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2035"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2064"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sve (*)</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2384"/>
@@ -1200,231 +1203,232 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2622"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4929"/>
         <source>Speed: %1x</source>
-        <translation type="unfinished">Brzina: %1x</translation>
+        <translation>Brzina: %1x</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2423"/>
         <source>Stereo</source>
-        <translation type="unfinished">Stereo</translation>
+        <translation>Stereo</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2428"/>
         <source>Left channel</source>
-        <translation type="unfinished">Lijevi kanal</translation>
+        <translation>Lijevi kanal</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2433"/>
         <source>Right channel</source>
-        <translation type="unfinished">Desni kanal</translation>
+        <translation>Desni kanal</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2538"/>
         <source>Track: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Staza: %1</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2580"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2597"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće prilagoditi podnaslov</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2585"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2602"/>
         <source>Subtitle %1: %2s</source>
-        <translation type="unfinished">Podnapis %1: %2s</translation>
+        <translation>Podnapis %1: %2s</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2603"/>
         <source>delayed</source>
-        <translation type="unfinished">odgođeno</translation>
+        <translation>odgođeno</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2603"/>
         <source>advanced</source>
-        <translation type="unfinished">napredno</translation>
+        <translation>napredno</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2631"/>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podnaslov (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2754"/>
         <source>View</source>
-        <translation type="unfinished">Pogled</translation>
+        <translation>Pogled</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2763"/>
         <source>Film screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimka filma</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2764"/>
         <source>Saved to</source>
-        <translation type="unfinished">Spremljeno u</translation>
+        <translation>Spremljeno u</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2785"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2912"/>
         <source>The screenshot is saved</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimka je spremljena</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2789"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2916"/>
         <source>Failed to save the screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće spremiti snimku</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2873"/>
         <source>Taking the screenshots, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Snimam snimke, molimo pričekajte...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2956"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
         <source>Cancel</source>
-        <translation type="unfinished">Otkaži</translation>
+        <translation>Otkaži</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2957"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2982"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovno pokreni</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Profesionalni način je samo za profesionalce</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3050"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijekom procesa prilagodbe mogu se pojaviti problemi poput izobličenja zaslona, zamrzavanja, trzanja, poderanih slika, 
+nesinhronizacije zvuka i videozapisa i rušenja reproduktora. Molimo koristite s oprezom.</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3096"/>
         <source>Reading DVD files...</source>
-        <translation type="unfinished"></translation>
+        <translation>Čitam DVD datoteke...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3304"/>
         <source>No matching online subtitles</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema odgovarajućih online podnaslova</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3320"/>
         <source>4K video may be stuck</source>
-        <translation type="unfinished"></translation>
+        <translation>4K video se može zakočiti</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3052"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3321"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>U redu</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3362"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4404"/>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>Redoslijed reprodukcije</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3365"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4407"/>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>Slučajna reprodukcija</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3368"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4410"/>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>Jednokratna reprodukcija</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3371"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4413"/>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedna petlja</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3374"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4416"/>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponavljaj popis</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3563"/>
         <source>Buffering...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3613"/>
         <source>Mute</source>
-        <translation type="unfinished">Utišaj</translation>
+        <translation>Utišaj</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3588"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3615"/>
         <source>Volume: %1%</source>
-        <translation type="unfinished">Glasnoća: %1%</translation>
+        <translation>Glasnoća: %1%</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3666"/>
         <source>Cannot open file or stream</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće otvoriti datoteku ili strujanje</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3683"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3688"/>
         <source>Invalid file</source>
-        <translation type="unfinished"></translation>
+        <translation>Nevažeća datoteka</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3690"/>
         <source>Please insert a CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo umetnite CD/DVD</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3696"/>
         <source>No video file found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađena video datoteka</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4395"/>
         <source>Please load the video first</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo prvo učitajte video</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4781"/>
         <source>The CD/DVD has been ejected</source>
-        <translation type="unfinished"></translation>
+        <translation>CD/DVD je izbačen</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5038"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>Ova radnja nije podržana u ovom videu</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5049"/>
         <source>Invalid file: %1</source>
-        <translation type="unfinished">Neispravna datoteka: %1</translation>
+        <translation>Neispravna datoteka: %1</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5073"/>
         <source>Connection failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Povezivanje nije uspjelo</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5080"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast je odspojen</translation>
     </message>
 </context>
 <context>
@@ -1435,7 +1439,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="323"/>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="507"/>
         <source>The file does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>Datoteka ne postoji</translation>
     </message>
 </context>
 <context>
@@ -1443,12 +1447,12 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="679"/>
         <source>Playlist</source>
-        <translation type="unfinished">Popis izvođenja</translation>
+        <translation>Popis izvođenja</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="705"/>
         <source>Empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Isprazni</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="910"/>
@@ -1456,7 +1460,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="1218"/>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="1300"/>
         <source>%1 videos</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 videa</translation>
     </message>
 </context>
 <context>
@@ -1464,50 +1468,50 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Play/Pause</source>
-        <translation type="unfinished">Reprodukcija/Pauza</translation>
+        <translation>Reprodukcija/Pauza</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Previous</source>
-        <translation type="unfinished">Prijašnje</translation>
+        <translation>Prijašnje</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Next</source>
-        <translation type="unfinished">Slijedeće</translation>
+        <translation>Slijedeće</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2139"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2585"/>
         <source>Fullscreen</source>
-        <translation type="unfinished">Cijeli zaslon</translation>
+        <translation>Cijeli zaslon</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2602"/>
         <source>Playlist</source>
-        <translation type="unfinished">Popis izvođenja</translation>
+        <translation>Popis izvođenja</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2136"/>
         <source>Exit fullscreen</source>
-        <translation type="unfinished">Izađi iz cijelog zaslona</translation>
+        <translation>Izađi iz cijelog zaslona</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2221"/>
         <source>Pause</source>
-        <translation type="unfinished">Pauziraj</translation>
+        <translation>Pauziraj</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2281"/>
         <source>Play</source>
-        <translation type="unfinished">Reprodukcija</translation>
+        <translation>Reprodukcija</translation>
     </message>
 </context>
 <context>
@@ -1518,7 +1522,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/playlist_widget.cpp" line="323"/>
         <location filename="../src/widgets/playlist_widget.cpp" line="507"/>
         <source>The file does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>Datoteka ne postoji</translation>
     </message>
 </context>
 <context>
@@ -1526,12 +1530,12 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/playlist_widget.cpp" line="679"/>
         <source>Playlist</source>
-        <translation type="unfinished">Popis izvođenja</translation>
+        <translation>Popis izvođenja</translation>
     </message>
     <message>
         <location filename="../src/widgets/playlist_widget.cpp" line="705"/>
         <source>Empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Isprazni</translation>
     </message>
     <message>
         <location filename="../src/widgets/playlist_widget.cpp" line="910"/>
@@ -1539,7 +1543,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/playlist_widget.cpp" line="1218"/>
         <location filename="../src/widgets/playlist_widget.cpp" line="1300"/>
         <source>%1 videos</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 videa</translation>
     </message>
 </context>
 <context>
@@ -1547,47 +1551,47 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="152"/>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>Redoslijed reprodukcije</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="153"/>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>Slučajna reprodukcija</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="154"/>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>Jednokratna reprodukcija</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="155"/>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedna petlja</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="156"/>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponavljaj popis</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="162"/>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatski</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="163"/>
         <source>Open</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvori</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="164"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Zatvori</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="358"/>
         <source>%1/Movie%2(%3).jpg</source>
-        <translation type="unfinished"></translation>
+        <translation>%1/Film%2(%3).jpg</translation>
     </message>
 </context>
 <context>
@@ -1628,7 +1632,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2835"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvuk</translation>
     </message>
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="1305"/>
@@ -1639,7 +1643,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2852"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2299"/>
@@ -1659,7 +1663,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbutton.cpp" line="19"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvuk</translation>
     </message>
 </context>
 </TS>
