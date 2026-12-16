@@ -6,18 +6,19 @@
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="57"/>
         <source>Exit Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>मिराकास्ट छोड़ें</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="74"/>
         <source>Projecting... 
 Please do not exit the Movie app during the process.</source>
-        <translation type="unfinished"></translation>
+        <translation>प्रोजेक्टिंग...
+कृपया प्रक्रिया के दौरान मूवी एप्प बंद न करें।</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="102"/>
         <source>Display device</source>
-        <translation type="unfinished"></translation>
+        <translation>दिखाए जाने वाले उपकरण</translation>
     </message>
 </context>
 <context>
@@ -25,17 +26,17 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="71"/>
         <source>Project to</source>
-        <translation type="unfinished"></translation>
+        <translation>प्रोजेक्ट करें</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="369"/>
         <source>Searching for devices...</source>
-        <translation type="unfinished"></translation>
+        <translation>उपकरण खोज रहे हैं...</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="378"/>
         <source>No Miracast display devices were found. Please connect the device and your computer to the same WLAN network.</source>
-        <translation type="unfinished"></translation>
+        <translation>कोई मिराकास्ट डिस्प्ले उपकरण नहीं खोजा गया। कृपया उपकरण और आपके कंप्यूटर को समान WLAN नेटवर्क में जोड़ें।</translation>
     </message>
 </context>
 <context>
@@ -44,19 +45,19 @@ Please do not exit the Movie app during the process.</source>
         <location filename="../src/common/mainwindow.cpp" line="330"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="327"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>ठीक है</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="346"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="343"/>
         <source>Invalid folder</source>
-        <translation type="unfinished"></translation>
+        <translation>अमान्य फोल्डर</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="366"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="363"/>
         <source>Open folder</source>
-        <translation type="unfinished"></translation>
+        <translation>फोल्डर खोलें</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2890"/>
@@ -65,44 +66,45 @@ Please do not exit the Movie app during the process.</source>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2980"/>
         <source>The custom decoding method needs to be restarted before it can take effect,
 and whether to restart it?</source>
-        <translation type="unfinished"></translation>
+        <translation>कस्टम डिकोडिंग विधि के प्रभाव के लिए इसे पहले रीस्टार्ट करना आवश्यक है,
+और इसे रीस्टार्ट करना चाहिए क्या?</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3275"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3297"/>
         <source>Network disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>नेटवर्क डिस्कॉनेक्ट कर दिया गया</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="328"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="325"/>
         <source>You don&apos;t have permission to operate this folder</source>
-        <translation type="unfinished"></translation>
+        <translation>आपके पास इस फोल्डर के उपयोग हेतु अनुमति नहीं है</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="11"/>
         <source>Auto add similar files to play</source>
-        <translation type="unfinished"></translation>
+        <translation>स्वचालित रूप से खेलने वाले फाइल जोड़ें</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="12"/>
         <source>Clear playlist when exit</source>
-        <translation type="unfinished"></translation>
+        <translation>बाहर निकलते समय प्लेलिस्ट साफ करें</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="13"/>
         <source>Show thumbnails in progress bar</source>
-        <translation type="unfinished"></translation>
+        <translation>प्रगति बार में छोटी छवियां दिखाएं</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="14"/>
         <source>Show video preview on mouseover</source>
-        <translation type="unfinished"></translation>
+        <translation>माउस ओवर पर वीडियो प्रीव्यू दिखाएं</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="15"/>
         <source>Open a new player for each file played</source>
-        <translation type="unfinished"></translation>
+        <translation>प्रत्येक खेले गए फाइल के लिए एक नया प्लेयर खोलें</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="16"/>
@@ -117,12 +119,12 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="18"/>
         <source>Default play mode</source>
-        <translation type="unfinished"></translation>
+        <translation>डिफ़ॉल्ट प्लेज़ डिस्प्ले</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="19"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>पथ</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="20"/>
@@ -164,12 +166,12 @@ and whether to restart it?</source>
         <location filename="../src/common/settings_translation.cpp" line="28"/>
         <location filename="../src/common/settings_translation.cpp" line="29"/>
         <source>Subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>उपशीर्षक</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="30"/>
         <source>Font Style</source>
-        <translation type="unfinished"></translation>
+        <translation>मुद्रलिपि शैली</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="31"/>
@@ -204,12 +206,12 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="37"/>
         <source>Next frame</source>
-        <translation type="unfinished"></translation>
+        <translation>अगली कैड्र</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="38"/>
         <source>Previous frame</source>
-        <translation type="unfinished"></translation>
+        <translation>पिछली कैड्र</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="39"/>
@@ -224,12 +226,12 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="41"/>
         <source>Speed up</source>
-        <translation type="unfinished"></translation>
+        <translation>गति बढ़ाएं</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="42"/>
         <source>Speed down</source>
-        <translation type="unfinished"></translation>
+        <translation>गति कम करें</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="43"/>
@@ -249,67 +251,67 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="46"/>
         <source>Reset speed</source>
-        <translation type="unfinished"></translation>
+        <translation>गति फिर से सेट करें</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="47"/>
         <source>Delete from playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>प्लेलिस्ट से हटाएं</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="48"/>
         <source>Film info</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म की जानकारी</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="51"/>
         <source>Burst shooting</source>
-        <translation type="unfinished"></translation>
+        <translation>बर्स्ट शूटिंग</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="56"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>आकार</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="61"/>
         <source>Decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>अनकोडिंग</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="62"/>
         <source>Auto select (Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>स्वचालित चयन (अनुशंसित)</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="63"/>
         <source>Hardware decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>हार्डवेयर अनकोडिंग</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="64"/>
         <source>Software decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>सॉफ्टवेयर अनकोडिंग</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="65"/>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>अनुकूलन</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="66"/>
         <source>Decode mode</source>
-        <translation type="unfinished"></translation>
+        <translation>देकोड मोड</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="67"/>
         <source>Video out</source>
-        <translation type="unfinished"></translation>
+        <translation>वीडियो आउट</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="68"/>
         <source>Rendering engine</source>
-        <translation type="unfinished"></translation>
+        <translation>रेंडरिंग इंजिन</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="49"/>
@@ -319,7 +321,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="10"/>
         <source>Display countdown in full screen mode</source>
-        <translation type="unfinished"></translation>
+        <translation>पूर्ण स्क्रीन मोड में उलटी गिनती दिखाएं</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="50"/>
@@ -329,17 +331,17 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="52"/>
         <source>Film screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म स्क्रीनशॉट</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="53"/>
         <source>0.5s backward</source>
-        <translation type="unfinished"></translation>
+        <translation>0.5 सेकंड पीछे</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="54"/>
         <source>0.5s forward</source>
-        <translation type="unfinished"></translation>
+        <translation>0.5 सेकंड आगे</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="55"/>
@@ -349,7 +351,7 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="57"/>
         <source>Exit fullscreen/mini mode</source>
-        <translation type="unfinished"></translation>
+        <translation>फुलस्क्रीन/मिनी मोड छोड़ें</translation>
     </message>
     <message>
         <location filename="../src/backends/mpv/mpv_proxy.cpp" line="671"/>
@@ -361,30 +363,30 @@ and whether to restart it?</source>
         <location filename="../src/widgets/platform/platform_volumeslider.cpp" line="116"/>
         <location filename="../src/widgets/volumeslider.cpp" line="113"/>
         <source>Movie</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="328"/>
         <source>Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.</source>
-        <translation type="unfinished"></translation>
+        <translation>मूवी एक पूर्ण फीचर्ड वीडियो प्लेयर है, जो लोकल और स्ट्रीमिंग मीडिया के विभिन्न वीडियो फॉर्मेट में चलाने का समर्थन करता है।</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="60"/>
         <location filename="../src/common/shortcut_manager.cpp" line="186"/>
         <source>Settings</source>
-        <translation type="unfinished">व्यवस्था</translation>
+        <translation>सेटिंग्स</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="58"/>
         <location filename="../src/common/shortcut_manager.cpp" line="189"/>
         <source>Help</source>
-        <translation type="unfinished"></translation>
+        <translation>सहायता</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="59"/>
         <location filename="../src/common/shortcut_manager.cpp" line="194"/>
         <source>Display shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>शॉर्टकट दिखाएँ</translation>
     </message>
 </context>
 <context>
@@ -397,12 +399,12 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/widgets/url_dialog.cpp" line="20"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>ठीक है</translation>
     </message>
     <message>
         <location filename="../src/widgets/url_dialog.cpp" line="26"/>
         <source>Please enter the URL:</source>
-        <translation type="unfinished"></translation>
+        <translation>कृपया URL दर्ज करें:</translation>
     </message>
 </context>
 <context>
@@ -424,64 +426,64 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="134"/>
         <location filename="../src/common/actions.cpp" line="321"/>
         <source>Always on Top</source>
-        <translation type="unfinished"></translation>
+        <translation>हमेशा शीर्ष पर</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="101"/>
         <location filename="../src/common/actions.cpp" line="151"/>
         <location filename="../src/common/actions.cpp" line="338"/>
         <source>0.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>0.5x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="102"/>
         <location filename="../src/common/actions.cpp" line="152"/>
         <location filename="../src/common/actions.cpp" line="339"/>
         <source>1.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.0x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="103"/>
         <location filename="../src/common/actions.cpp" line="153"/>
         <location filename="../src/common/actions.cpp" line="340"/>
         <source>1.2x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.2x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="104"/>
         <location filename="../src/common/actions.cpp" line="154"/>
         <location filename="../src/common/actions.cpp" line="341"/>
         <source>1.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.5x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="105"/>
         <location filename="../src/common/actions.cpp" line="155"/>
         <location filename="../src/common/actions.cpp" line="342"/>
         <source>2.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>2.0x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="89"/>
         <location filename="../src/common/actions.cpp" line="176"/>
         <source>Next Frame</source>
-        <translation type="unfinished"></translation>
+        <translation>अगला कैड्र</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="90"/>
         <location filename="../src/common/actions.cpp" line="177"/>
         <source>Previous Frame</source>
-        <translation type="unfinished"></translation>
+        <translation>पिछला कैड्र</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="376"/>
         <source>Empty playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>खाली प्लेलिस्ट</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="378"/>
         <source>Film info</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म की जानकारी</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="53"/>
@@ -495,7 +497,7 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="128"/>
         <location filename="../src/common/actions.cpp" line="315"/>
         <source>Open folder</source>
-        <translation type="unfinished"></translation>
+        <translation>फोल्डर खोलें</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="129"/>
@@ -507,7 +509,7 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="130"/>
         <location filename="../src/common/actions.cpp" line="317"/>
         <source>Open CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>सीडी/डीवीडी खोलें</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="133"/>
@@ -527,21 +529,21 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="140"/>
         <location filename="../src/common/actions.cpp" line="327"/>
         <source>Order Play</source>
-        <translation type="unfinished"></translation>
+        <translation>क्रमिक चलाओ</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="69"/>
         <location filename="../src/common/actions.cpp" line="141"/>
         <location filename="../src/common/actions.cpp" line="328"/>
         <source>Shuffle Play</source>
-        <translation type="unfinished"></translation>
+        <translation>शफल चलाओ</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="70"/>
         <location filename="../src/common/actions.cpp" line="142"/>
         <location filename="../src/common/actions.cpp" line="329"/>
         <source>Single Play</source>
-        <translation type="unfinished"></translation>
+        <translation>एकल चलाओ</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="71"/>
@@ -562,7 +564,7 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="149"/>
         <location filename="../src/common/actions.cpp" line="336"/>
         <source>Playback Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>प्लेबैक गति</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="77"/>
@@ -580,13 +582,13 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="86"/>
         <location filename="../src/common/actions.cpp" line="173"/>
         <source>Clockwise</source>
-        <translation type="unfinished"></translation>
+        <translation>घड़ी की दिशा</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="87"/>
         <location filename="../src/common/actions.cpp" line="174"/>
         <source>Counterclockwise</source>
-        <translation type="unfinished"></translation>
+        <translation>विपरीत घड़ी की दिशा</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="187"/>
@@ -606,12 +608,12 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/actions.cpp" line="195"/>
         <source>Left channel</source>
-        <translation type="unfinished"></translation>
+        <translation>बाएं कैनल</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="196"/>
         <source>Right channel</source>
-        <translation type="unfinished"></translation>
+        <translation>दाएं कैनल</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="201"/>
@@ -622,17 +624,17 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/actions.cpp" line="214"/>
         <source>Subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>उपशीर्षक</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="216"/>
         <source>Load</source>
-        <translation type="unfinished"></translation>
+        <translation>लोड करो</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="217"/>
         <source>Online Search</source>
-        <translation type="unfinished"></translation>
+        <translation>ऑनलाइन खोज</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="221"/>
@@ -642,12 +644,12 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/actions.cpp" line="225"/>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>छुपाओ</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="228"/>
         <source>Encodings</source>
-        <translation type="unfinished"></translation>
+        <translation>एन्कोडिंग्स</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="295"/>
@@ -659,18 +661,18 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="298"/>
         <location filename="../src/common/actions.cpp" line="355"/>
         <source>Film Screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म स्क्रीनशॉट</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="299"/>
         <source>Burst Shooting</source>
-        <translation type="unfinished"></translation>
+        <translation>बर्स्ट शूटिंग</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="300"/>
         <location filename="../src/common/actions.cpp" line="356"/>
         <source>Open screenshot folder</source>
-        <translation type="unfinished"></translation>
+        <translation>स्क्रीनशॉट फोल्डर खोलो</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="308"/>
@@ -682,12 +684,12 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="309"/>
         <location filename="../src/common/actions.cpp" line="365"/>
         <source>Film Info</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म जानकारी</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="375"/>
         <source>Delete from playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>प्लेलिस्ट से हटाएं</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="377"/>
@@ -700,17 +702,17 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/widgets/burst_screenshots_dialog.cpp" line="44"/>
         <source>Duration: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>समय: %1</translation>
     </message>
     <message>
         <location filename="../src/widgets/burst_screenshots_dialog.cpp" line="49"/>
         <source>Resolution: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>चौड़ाई: %1</translation>
     </message>
     <message>
         <location filename="../src/widgets/burst_screenshots_dialog.cpp" line="54"/>
         <source>Size: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>आकार: %1</translation>
     </message>
     <message>
         <location filename="../src/widgets/burst_screenshots_dialog.cpp" line="77"/>
@@ -725,7 +727,7 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2591"/>
         <location filename="../src/common/mainwindow.cpp" line="4702"/>
         <source>Load successfully</source>
-        <translation type="unfinished"></translation>
+        <translation>लोड सफलतापूर्वक करो</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1015"/>
@@ -733,85 +735,85 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2594"/>
         <location filename="../src/common/mainwindow.cpp" line="4702"/>
         <source>Load failed</source>
-        <translation type="unfinished"></translation>
+        <translation>लोड असफल रहा</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1945"/>
         <location filename="../src/common/mainwindow.cpp" line="1982"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>सभी (*)</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2575"/>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
-        <translation type="unfinished"></translation>
+        <translation>उपशीर्षक (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3489"/>
         <source>Buffering...</source>
-        <translation type="unfinished"></translation>
+        <translation>बफरिंग...</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1909"/>
         <source>Open folder</source>
-        <translation type="unfinished"></translation>
+        <translation>फोल्डर खोलें</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2367"/>
         <source>Stereo</source>
-        <translation type="unfinished">स्टीरियो</translation>
+        <translation>स्टीरियो</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2372"/>
         <source>Left channel</source>
-        <translation type="unfinished"></translation>
+        <translation>बाएं कैनल</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2377"/>
         <source>Right channel</source>
-        <translation type="unfinished"></translation>
+        <translation>दाएं कैनल</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1901"/>
         <location filename="../src/common/mainwindow.cpp" line="3617"/>
         <source>Parse failed</source>
-        <translation type="unfinished"></translation>
+        <translation>पार्स असफल रहा</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3512"/>
         <location filename="../src/common/mainwindow.cpp" line="3537"/>
         <source>Mute</source>
-        <translation type="unfinished">मूक</translation>
+        <translation>मूक</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3514"/>
         <location filename="../src/common/mainwindow.cpp" line="3539"/>
         <source>Volume: %1%</source>
-        <translation type="unfinished"></translation>
+        <translation>वॉल्यूम: %1%</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2482"/>
         <source>Track: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ट्रैक: %1</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2529"/>
         <location filename="../src/common/mainwindow.cpp" line="2546"/>
         <source>Subtitle %1: %2s</source>
-        <translation type="unfinished"></translation>
+        <translation>उपशीर्षक %1: %2s</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2530"/>
         <location filename="../src/common/mainwindow.cpp" line="2547"/>
         <source>delayed</source>
-        <translation type="unfinished"></translation>
+        <translation>अपरिवर्तित</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2530"/>
         <location filename="../src/common/mainwindow.cpp" line="2547"/>
         <source>advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>उन्नत</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2328"/>
@@ -822,19 +824,19 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2566"/>
         <location filename="../src/common/mainwindow.cpp" line="4909"/>
         <source>Speed: %1x</source>
-        <translation type="unfinished"></translation>
+        <translation>गति: %1x</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1884"/>
         <location filename="../src/common/mainwindow.cpp" line="3052"/>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>डिस्क प्लेन नहीं कर सकते</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2524"/>
         <location filename="../src/common/mainwindow.cpp" line="2541"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>उपशीर्षक समायोजित करने में असमर्थ</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2688"/>
@@ -844,155 +846,156 @@ and whether to restart it?</source>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2697"/>
         <source>Film screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म स्क्रीनशॉट</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2807"/>
         <source>Taking the screenshots, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>स्क्रीनशॉट ले रहे हैं, कृपया इंतजार करें...</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3057"/>
         <source>Reading DVD files...</source>
-        <translation type="unfinished"></translation>
+        <translation>DVD फ़ाइलें पढ़ रहे हैं...</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3298"/>
         <source>4K video may be stuck</source>
-        <translation type="unfinished"></translation>
+        <translation>4K वीडियो अटक सकता है</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2991"/>
         <location filename="../src/common/mainwindow.cpp" line="3299"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>ठीक है</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2891"/>
         <location filename="../src/common/mainwindow.cpp" line="2916"/>
         <source>Cancel</source>
-        <translation type="unfinished">रद्द करो</translation>
+        <translation>रद्द करें</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2892"/>
         <location filename="../src/common/mainwindow.cpp" line="2917"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>पुनर्शुरू करें</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2988"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>प्रोफेशनल मोड केवल पेशेवरों के लिए है</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2989"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>अनुकूलन प्रक्रिया के दौरान स्क्रीन विकृति, फ़्रीज़िंग, स्टटरिंग, फटी छवियाँ, 
+ऑडियो और वीडियो का असंगत होना और प्लेयर क्रैश जैसी समस्याएँ हो सकती हैं। कृपया सावधानी से उपयोग करें।</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3331"/>
         <location filename="../src/common/mainwindow.cpp" line="4287"/>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>क्रमिक प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3334"/>
         <location filename="../src/common/mainwindow.cpp" line="4290"/>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>शूअल व्यवस्था प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3337"/>
         <location filename="../src/common/mainwindow.cpp" line="4293"/>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>एकल प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3340"/>
         <location filename="../src/common/mainwindow.cpp" line="4296"/>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>एकल लूप</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3343"/>
         <location filename="../src/common/mainwindow.cpp" line="4299"/>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>सूची लूप</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3632"/>
         <source>Please insert a CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>कृपया एक सीडी/डीवीडी डालें</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5010"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>इस वीडियो में कार्य समर्थित नहीं है</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5045"/>
         <source>Connection failed</source>
-        <translation type="unfinished"></translation>
+        <translation>कनेक्शन विफल</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5052"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>मिराकैस्ट अलग कर दिया गया</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="4747"/>
         <source>The CD/DVD has been ejected</source>
-        <translation type="unfinished"></translation>
+        <translation>सीडी/डीवीडी को निकाल दिया ग या है</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="4278"/>
         <source>Please load the video first</source>
-        <translation type="unfinished"></translation>
+        <translation>कृपया पहले वीडियो लोन करें</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2698"/>
         <source>Saved to</source>
-        <translation type="unfinished"></translation>
+        <translation>जमा किया गया</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2719"/>
         <location filename="../src/common/mainwindow.cpp" line="2847"/>
         <source>The screenshot is saved</source>
-        <translation type="unfinished"></translation>
+        <translation>स्क्रीनशॉट जमा किया गया है</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2723"/>
         <location filename="../src/common/mainwindow.cpp" line="2851"/>
         <source>Failed to save the screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>स्क्रीनशॉट जमा करने में विफल</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5021"/>
         <source>Invalid file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>अमान्य फाइल : %1</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3282"/>
         <source>No matching online subtitles</source>
-        <translation type="unfinished"></translation>
+        <translation>कोई मिलता जुलता ऑनलाइन उपशीर्षक नहीं मिला</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3557"/>
         <location filename="../src/common/mainwindow.cpp" line="3608"/>
         <source>Cannot open file or stream</source>
-        <translation type="unfinished"></translation>
+        <translation>फ़ाइल या स्ट्रीम खोल नहीं सकते</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3625"/>
         <location filename="../src/common/mainwindow.cpp" line="3630"/>
         <source>Invalid file</source>
-        <translation type="unfinished"></translation>
+        <translation>अमान्य फ़ाइल</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3637"/>
         <source>No video file found</source>
-        <translation type="unfinished"></translation>
+        <translation>कोई वीडियो फ़ाइल नहीं मिली</translation>
     </message>
 </context>
 <context>
@@ -1000,22 +1003,22 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="102"/>
         <source>%1G</source>
-        <translation type="unfinished"></translation>
+        <translation>%1G</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="104"/>
         <source>%1M</source>
-        <translation type="unfinished"></translation>
+        <translation>%1M</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="106"/>
         <source>%1K</source>
-        <translation type="unfinished"></translation>
+        <translation>%1K</translation>
     </message>
     <message>
         <location filename="../src/libdmr/playlist_model.h" line="108"/>
         <source>%1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1</translation>
     </message>
 </context>
 <context>
@@ -1023,124 +1026,124 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="243"/>
         <source>Film info</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म की जानकारी</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="295"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>प्रकार</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="296"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>आकार</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="302"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>पथ</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="307"/>
         <source>Codec info</source>
-        <translation type="unfinished"></translation>
+        <translation>कोडेक जानकारी</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="328"/>
         <source>Video CodecID</source>
-        <translation type="unfinished"></translation>
+        <translation>वीडियो कोडेक आईडी</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="329"/>
         <source>Video CodeRate</source>
-        <translation type="unfinished"></translation>
+        <translation>वीडियो कोड दर</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="275"/>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="288"/>
         <source>%1 kbps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 किलोबिट प्रति सेकंड</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="276"/>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="289"/>
         <source>%1 bps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 बिट प्रति सेकंड</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="330"/>
         <source>FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>एफपीएस</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="278"/>
         <source>%1 fps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 एफपीएस</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="331"/>
         <source>Proportion</source>
-        <translation type="unfinished"></translation>
+        <translation>अनुपात</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="279"/>
         <source>%1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="332"/>
         <source>Resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>विरलन</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="337"/>
         <source>Audio info</source>
-        <translation type="unfinished"></translation>
+        <translation>ऑडियो जानकारी</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="358"/>
         <source>Audio CodecID</source>
-        <translation type="unfinished"></translation>
+        <translation>ऑडियो कोडेक आईडी</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="359"/>
         <source>Audio CodeRate</source>
-        <translation type="unfinished"></translation>
+        <translation>ऑडियो कोड दर</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="360"/>
         <source>Audio digit</source>
-        <translation type="unfinished"></translation>
+        <translation>ऑडियो डिजिट</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="291"/>
         <source>%1 bits</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 बिट</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="361"/>
         <source>Channels</source>
-        <translation type="unfinished"></translation>
+        <translation>कैनल</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="292"/>
         <source>%1 channels</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 कैनल</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="362"/>
         <source>Sampling</source>
-        <translation type="unfinished"></translation>
+        <translation>सैंपलिंग</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="293"/>
         <source>%1hz</source>
-        <translation type="unfinished"></translation>
+        <translation>%1hz</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="297"/>
         <source>Duration</source>
-        <translation type="unfinished"></translation>
+        <translation>समय अवधि</translation>
     </message>
 </context>
 <context>
@@ -1148,7 +1151,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/backends/mpv/mpv_proxy.cpp" line="2197"/>
         <source>Internal</source>
-        <translation type="unfinished"></translation>
+        <translation>आंतरिक</translation>
     </message>
 </context>
 <context>
@@ -1158,7 +1161,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2647"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4736"/>
         <source>Load successfully</source>
-        <translation type="unfinished"></translation>
+        <translation>लोड सफलतापूर्वक करो</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1052"/>
@@ -1166,30 +1169,30 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2650"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4736"/>
         <source>Load failed</source>
-        <translation type="unfinished"></translation>
+        <translation>लोड असफल रहा</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1982"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3091"/>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>डिस्क प्लेन नहीं कर सकते</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1999"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3675"/>
         <source>Parse failed</source>
-        <translation type="unfinished"></translation>
+        <translation>पार्स असफल रहा</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2007"/>
         <source>Open folder</source>
-        <translation type="unfinished"></translation>
+        <translation>फोल्डर खोलें</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2035"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2064"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>सभी (*)</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2384"/>
@@ -1200,231 +1203,232 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2622"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4929"/>
         <source>Speed: %1x</source>
-        <translation type="unfinished"></translation>
+        <translation>गति: %1x</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2423"/>
         <source>Stereo</source>
-        <translation type="unfinished">स्टीरियो</translation>
+        <translation>स्टीरियो</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2428"/>
         <source>Left channel</source>
-        <translation type="unfinished"></translation>
+        <translation>बाएं कैनल</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2433"/>
         <source>Right channel</source>
-        <translation type="unfinished"></translation>
+        <translation>दाएं कैनल</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2538"/>
         <source>Track: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ट्रैक: %1</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2580"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2597"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>उपशीर्षक समायोजित करने में असमर्थ</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2585"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2602"/>
         <source>Subtitle %1: %2s</source>
-        <translation type="unfinished"></translation>
+        <translation>उपशीर्षक %1: %2s</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2603"/>
         <source>delayed</source>
-        <translation type="unfinished"></translation>
+        <translation>अपरिवर्तित</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2603"/>
         <source>advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>उन्नत</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2631"/>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
-        <translation type="unfinished"></translation>
+        <translation>उपशीर्षक (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2754"/>
         <source>View</source>
-        <translation type="unfinished">देखें</translation>
+        <translation>देखें</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2763"/>
         <source>Film screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>फिल्म स्क्रीनशॉट</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2764"/>
         <source>Saved to</source>
-        <translation type="unfinished"></translation>
+        <translation>जमा किया गया</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2785"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2912"/>
         <source>The screenshot is saved</source>
-        <translation type="unfinished"></translation>
+        <translation>स्क्रीनशॉट जमा किया गया है</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2789"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2916"/>
         <source>Failed to save the screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>स्क्रीनशॉट जमा करने में विफल</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2873"/>
         <source>Taking the screenshots, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>स्क्रीनशॉट ले रहे हैं, कृपया इंतजार करें...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2956"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
         <source>Cancel</source>
-        <translation type="unfinished">रद्द करो</translation>
+        <translation>रद्द करें</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2957"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2982"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>पुनर्शुरू करें</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>प्रोफेशनल मोड केवल पेशेवरों के लिए है</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3050"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>अनुकूलन प्रक्रिया के दौरान स्क्रीन विकृति, फ़्रीज़िंग, स्टटरिंग, फटी छवियाँ, 
+ऑडियो और वीडियो का असंगत होना और प्लेयर क्रैश जैसी समस्याएँ हो सकती हैं। कृपया सावधानी से उपयोग करें।</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3096"/>
         <source>Reading DVD files...</source>
-        <translation type="unfinished"></translation>
+        <translation>DVD फ़ाइलें पढ़ रहे हैं...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3304"/>
         <source>No matching online subtitles</source>
-        <translation type="unfinished"></translation>
+        <translation>कोई मिलता जुलता ऑनलाइन उपशीर्षक नहीं मिला</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3320"/>
         <source>4K video may be stuck</source>
-        <translation type="unfinished"></translation>
+        <translation>4K वीडियो अटक सकता है</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3052"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3321"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>ठीक है</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3362"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4404"/>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>क्रमिक प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3365"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4407"/>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>शूअल व्यवस्था प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3368"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4410"/>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>एकल प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3371"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4413"/>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>एकल लूप</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3374"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4416"/>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>सूची लूप</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3563"/>
         <source>Buffering...</source>
-        <translation type="unfinished"></translation>
+        <translation>बफरिंग...</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3586"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3613"/>
         <source>Mute</source>
-        <translation type="unfinished">मूक</translation>
+        <translation>मूक</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3588"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3615"/>
         <source>Volume: %1%</source>
-        <translation type="unfinished"></translation>
+        <translation>वॉल्यूम: %1%</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3666"/>
         <source>Cannot open file or stream</source>
-        <translation type="unfinished"></translation>
+        <translation>फ़ाइल या स्ट्रीम खोल नहीं सकते</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3683"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3688"/>
         <source>Invalid file</source>
-        <translation type="unfinished"></translation>
+        <translation>अमान्य फ़ाइल</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3690"/>
         <source>Please insert a CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>कृपया एक सीडी/डीवीडी डालें</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3696"/>
         <source>No video file found</source>
-        <translation type="unfinished"></translation>
+        <translation>कोई वीडियो फ़ाइल नहीं मिली</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4395"/>
         <source>Please load the video first</source>
-        <translation type="unfinished"></translation>
+        <translation>कृपया पहले वीडियो लोन करें</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="4781"/>
         <source>The CD/DVD has been ejected</source>
-        <translation type="unfinished"></translation>
+        <translation>सीडी/डीवीडी को निकाल दिया ग या है</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5038"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>इस वीडियो में कार्य समर्थित नहीं है</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5049"/>
         <source>Invalid file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>अमान्य फाइल : %1</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5073"/>
         <source>Connection failed</source>
-        <translation type="unfinished"></translation>
+        <translation>कनेक्शन विफल</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5080"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>मिराकैस्ट अलग कर दिया गया</translation>
     </message>
 </context>
 <context>
@@ -1435,7 +1439,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="323"/>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="507"/>
         <source>The file does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>कोई फ़ाइल नहीं मिली</translation>
     </message>
 </context>
 <context>
@@ -1443,12 +1447,12 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="679"/>
         <source>Playlist</source>
-        <translation type="unfinished">चलाने की सूची</translation>
+        <translation>चलाने की सूची</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="705"/>
         <source>Empty</source>
-        <translation type="unfinished"></translation>
+        <translation>खाली</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="910"/>
@@ -1456,7 +1460,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="1218"/>
         <location filename="../src/widgets/platform/platform_playlist_widget.cpp" line="1300"/>
         <source>%1 videos</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 वीडियो</translation>
     </message>
 </context>
 <context>
@@ -1464,50 +1468,50 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Play/Pause</source>
-        <translation type="unfinished">बजाएं/रोकें </translation>
+        <translation>चलाएं/रोकें</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Previous</source>
-        <translation type="unfinished">पिछला</translation>
+        <translation>पिछली आवृत्ति</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1191"/>
         <source>Next</source>
-        <translation type="unfinished">आगे</translation>
+        <translation>अगली आवृत्ति</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2139"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2585"/>
         <source>Fullscreen</source>
-        <translation type="unfinished">पूर्ण पटल</translation>
+        <translation>पूर्ण स्क्रीन</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2602"/>
         <source>Playlist</source>
-        <translation type="unfinished">चलाने की सूची</translation>
+        <translation>चलाने की सूची</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>मिराकास्ट</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2136"/>
         <source>Exit fullscreen</source>
-        <translation type="unfinished">पूर्ण स्क्रीन से बाहर आयें</translation>
+        <translation>पूर्ण स्क्रीन बंद करें</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2221"/>
         <source>Pause</source>
-        <translation type="unfinished">विराम</translation>
+        <translation>विराम</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2281"/>
         <source>Play</source>
-        <translation type="unfinished">चलायें</translation>
+        <translation>चलायें</translation>
     </message>
 </context>
 <context>
@@ -1518,7 +1522,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/playlist_widget.cpp" line="323"/>
         <location filename="../src/widgets/playlist_widget.cpp" line="507"/>
         <source>The file does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>कोई फ़ाइल नहीं मिली</translation>
     </message>
 </context>
 <context>
@@ -1526,12 +1530,12 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/playlist_widget.cpp" line="679"/>
         <source>Playlist</source>
-        <translation type="unfinished">चलाने की सूची</translation>
+        <translation>चलाने की सूची</translation>
     </message>
     <message>
         <location filename="../src/widgets/playlist_widget.cpp" line="705"/>
         <source>Empty</source>
-        <translation type="unfinished"></translation>
+        <translation>खाली</translation>
     </message>
     <message>
         <location filename="../src/widgets/playlist_widget.cpp" line="910"/>
@@ -1539,7 +1543,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/playlist_widget.cpp" line="1218"/>
         <location filename="../src/widgets/playlist_widget.cpp" line="1300"/>
         <source>%1 videos</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 वीडियो</translation>
     </message>
 </context>
 <context>
@@ -1547,47 +1551,47 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="152"/>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>क्रमिक प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="153"/>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>शूअल व्यवस्था प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="154"/>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>एकल प्लेन</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="155"/>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>एकल लूप</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="156"/>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>सूची लूप</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="162"/>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>ऑटो</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="163"/>
         <source>Open</source>
-        <translation type="unfinished"></translation>
+        <translation>खोलें</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="164"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>बंद करें</translation>
     </message>
     <message>
         <location filename="../src/common/dmr_settings.cpp" line="358"/>
         <source>%1/Movie%2(%3).jpg</source>
-        <translation type="unfinished"></translation>
+        <translation>%1/फ़िल्म%2(%3).jpg</translation>
     </message>
 </context>
 <context>
@@ -1628,7 +1632,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2835"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>वॉल्यूम</translation>
     </message>
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="1305"/>
@@ -1639,7 +1643,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2852"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>मिराकास्ट</translation>
     </message>
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2299"/>
@@ -1659,7 +1663,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbutton.cpp" line="19"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>वॉल्यूम</translation>
     </message>
 </context>
 </TS>

@@ -6,18 +6,19 @@
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="57"/>
         <source>Exit Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Izađi iz Miracasta</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="74"/>
         <source>Projecting... 
 Please do not exit the Movie app during the process.</source>
-        <translation type="unfinished"></translation>
+        <translation>Projekcija... 
+Molimo Vas, ne izlažite aplikaciju za film tokom procesa.</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="102"/>
         <source>Display device</source>
-        <translation type="unfinished"></translation>
+        <translation>Uređaj za prikaz</translation>
     </message>
 </context>
 <context>
@@ -25,17 +26,17 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="71"/>
         <source>Project to</source>
-        <translation type="unfinished"></translation>
+        <translation>Projekcija na</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="369"/>
         <source>Searching for devices...</source>
-        <translation type="unfinished"></translation>
+        <translation>Traženje uređaja...</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="378"/>
         <source>No Miracast display devices were found. Please connect the device and your computer to the same WLAN network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nisu pronađeni uređaji za prikaz Miracasta. Molimo Vas, spojite uređaj i računalo na isti WLAN mrežni okvir.</translation>
     </message>
 </context>
 <context>
@@ -83,7 +84,7 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="10"/>
         <source>Display countdown in full screen mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Прикажи одбројавање у режиму целог екрана</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="12"/>
@@ -330,22 +331,22 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="65"/>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>Прилагоди</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="66"/>
         <source>Decode mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Režim dekodiranja</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="67"/>
         <source>Video out</source>
-        <translation type="unfinished"></translation>
+        <translation>Video izlaz</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="68"/>
         <source>Rendering engine</source>
-        <translation type="unfinished"></translation>
+        <translation>Motor renderovanja</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="328"/>
@@ -378,7 +379,8 @@ Please do not exit the Movie app during the process.</source>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2980"/>
         <source>The custom decoding method needs to be restarted before it can take effect,
 and whether to restart it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Metoda prilagođenog dekodiranja treba da se ponovi pre nego što postane učinkovita,
+I da li da se ponovi?</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3275"/>
@@ -787,7 +789,7 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2524"/>
         <location filename="../src/common/mainwindow.cpp" line="2541"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće prilagoditi podnaslov</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2529"/>
@@ -843,24 +845,25 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2891"/>
         <location filename="../src/common/mainwindow.cpp" line="2916"/>
         <source>Cancel</source>
-        <translation type="unfinished">Откажи</translation>
+        <translation>Откажи</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2892"/>
         <location filename="../src/common/mainwindow.cpp" line="2917"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Поново покрени</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2988"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Професионални режим је само за професионалце</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2989"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>Током процеса прилагођавања могу се појавити проблеми као што су изобличење екрана, замрзавање, трзање, поцепане слике, 
+несинхронизован звук и видео и рушење плејера. Користите са опрезом.</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3057"/>
@@ -875,7 +878,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5052"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast je odbijen</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3282"/>
@@ -886,7 +889,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/mainwindow.cpp" line="1945"/>
         <location filename="../src/common/mainwindow.cpp" line="1982"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sve (*)</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3298"/>
@@ -955,7 +958,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5010"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>Ova akcija nije podržana za ovaj video</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5045"/>
@@ -1189,7 +1192,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2035"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2064"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sve (*)</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2384"/>
@@ -1226,7 +1229,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2580"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2597"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće prilagoditi podnaslov</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2585"/>
@@ -1288,24 +1291,25 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2956"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
         <source>Cancel</source>
-        <translation type="unfinished">Откажи</translation>
+        <translation>Откажи</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2957"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2982"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Поново покрени</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Професионални режим је само за професионалце</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3050"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>Током процеса прилагођавања могу се појавити проблеми као што су изобличење екрана, замрзавање, трзање, поцепане слике, 
+несинхронизован звук и видео и рушење плејера. Користите са опрезом.</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3096"/>
@@ -1409,7 +1413,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5038"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>Ova akcija nije podržana za ovaj video</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5049"/>
@@ -1424,7 +1428,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5080"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast je odbijen</translation>
     </message>
 </context>
 <context>
@@ -1492,7 +1496,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2136"/>
@@ -1627,7 +1631,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2852"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2299"/>
@@ -1651,7 +1655,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2835"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvuk</translation>
     </message>
 </context>
 <context>
@@ -1659,7 +1663,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbutton.cpp" line="19"/>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvuk</translation>
     </message>
 </context>
 </TS>

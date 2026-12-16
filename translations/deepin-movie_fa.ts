@@ -6,30 +6,31 @@
     <message>
         <source>Projecting... 
 Please do not exit the Movie app during the process.</source>
-        <translation type="unfinished"></translation>
+        <translation>در حال پروژه کردن است
+لطفا در طول فرآیند از برنامه فیلم خارج نشوید.</translation>
     </message>
     <message>
         <source>Display device</source>
-        <translation type="unfinished"></translation>
+        <translation>دستگاه نمایش</translation>
     </message>
     <message>
         <source>Exit Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>خروج از میرکست</translation>
     </message>
 </context>
 <context>
     <name>MircastWidget</name>
     <message>
         <source>Project to</source>
-        <translation type="unfinished"></translation>
+        <translation>پروژه کردن به</translation>
     </message>
     <message>
         <source>Searching for devices...</source>
-        <translation type="unfinished"></translation>
+        <translation>جستجو در دستگاه‌ها...</translation>
     </message>
     <message>
         <source>No Miracast display devices were found. Please connect the device and your computer to the same WLAN network.</source>
-        <translation type="unfinished"></translation>
+        <translation>هیچ دستگاه نمایش میرکستی یافت نشد. لطفا دستگاه و کامپیوتر خود را به همان شبکه WLAN متصل کنید.</translation>
     </message>
 </context>
 <context>
@@ -44,7 +45,7 @@ Please do not exit the Movie app during the process.</source>
     </message>
     <message>
         <source>Network disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>شبکه قطع شد</translation>
     </message>
     <message>
         <source>You don&apos;t have permission to operate this folder</source>
@@ -204,7 +205,7 @@ Please do not exit the Movie app during the process.</source>
     </message>
     <message>
         <source>Exit fullscreen/mini mode</source>
-        <translation type="unfinished"></translation>
+        <translation>خروج از حالت پرصفحه/کوچک</translation>
     </message>
     <message>
         <source>Movie</source>
@@ -224,7 +225,7 @@ Please do not exit the Movie app during the process.</source>
     </message>
     <message>
         <source>Delete from playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>حذف از لیست پخش</translation>
     </message>
     <message>
         <source>Film info</source>
@@ -232,7 +233,7 @@ Please do not exit the Movie app during the process.</source>
     </message>
     <message>
         <source>Burst shooting</source>
-        <translation type="unfinished"></translation>
+        <translation>عکس‌برداری متوالی</translation>
     </message>
     <message>
         <source>Size</source>
@@ -240,60 +241,61 @@ Please do not exit the Movie app during the process.</source>
     </message>
     <message>
         <source>Movie is a full-featured video player, supporting playing local and streaming media in multiple video formats.</source>
-        <translation type="unfinished"></translation>
+        <translation>فیلم یک پخش‌کننده ویدئوی کامل است، پخش می‌تواند از ویدئوهای محلی و جریانی در چند فرمت ویدئویی مختلف انجام شود.</translation>
     </message>
     <message>
         <source>Show thumbnails in progress bar</source>
-        <translation type="unfinished"></translation>
+        <translation>نمایش تصاویر کوچک در شاخص پیشرفت</translation>
     </message>
     <message>
         <source>Default play mode</source>
-        <translation type="unfinished"></translation>
+        <translation>حالت پخش پیش‌فرض</translation>
     </message>
     <message>
         <source>OK</source>
-        <translation type="unfinished">باشه</translation>
+        <translation>باشه</translation>
     </message>
     <message>
         <source>Decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>دکوڈ کردن</translation>
     </message>
     <message>
         <source>Auto select (Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>خودکار انتخاب (مورد توصیه)</translation>
     </message>
     <message>
         <source>Hardware decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>دکوڈ کردن سخت‌افزاری</translation>
     </message>
     <message>
         <source>Software decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>دکوڈ کردن نرم‌افزاری</translation>
     </message>
     <message>
         <source>The custom decoding method needs to be restarted before it can take effect,
 and whether to restart it?</source>
-        <translation type="unfinished"></translation>
+        <translation>روش دکوڈ شخصی‌سازی شده نیاز به بازگذاری دارد تا اثر بگیرد،
+و آیا می‌خواهید آن را بازگذاری کنید؟</translation>
     </message>
     <message>
         <source>Display countdown in full screen mode</source>
-        <translation type="unfinished"></translation>
+        <translation>نمایش شمارش معکوس در حالت تمام صفحه</translation>
     </message>
     <message>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>شخصی سازی</translation>
     </message>
     <message>
         <source>Decode mode</source>
-        <translation type="unfinished"></translation>
+        <translation>حالت دکوڈ</translation>
     </message>
     <message>
         <source>Video out</source>
-        <translation type="unfinished"></translation>
+        <translation>خروج ویدئو</translation>
     </message>
     <message>
         <source>Rendering engine</source>
-        <translation type="unfinished"></translation>
+        <translation>محرک رسم</translation>
     </message>
 </context>
 <context>
@@ -327,7 +329,7 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Empty playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>لیست پخش خالی کن</translation>
     </message>
     <message>
         <source>Film info</source>
@@ -463,7 +465,7 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Delete from playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>حذف از لیست پخش</translation>
     </message>
     <message>
         <source>Display in file manager</source>
@@ -471,54 +473,54 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Next Frame</source>
-        <translation type="unfinished"></translation>
+        <translation>چارچر بعدی</translation>
     </message>
     <message>
         <source>Previous Frame</source>
-        <translation type="unfinished"></translation>
+        <translation>چارچر قبلی</translation>
     </message>
     <message>
         <source>Open screenshot folder</source>
-        <translation type="unfinished"></translation>
+        <translation>پوشه عکس‌های شات را باز کن</translation>
     </message>
     <message>
         <source>Playback Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>سرعت پخش</translation>
     </message>
     <message>
         <source>0.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>0.5x</translation>
     </message>
     <message>
         <source>1.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.0x</translation>
     </message>
     <message>
         <source>1.2x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.2x</translation>
     </message>
     <message>
         <source>1.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.5x</translation>
     </message>
     <message>
         <source>2.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>2.0x</translation>
     </message>
 </context>
 <context>
     <name>dmr::BurstScreenshotsDialog</name>
     <message>
         <source>Duration: %1</source>
-        <translation>مدت زمان 1%</translation>
+        <translation>مدت زمان: %1</translation>
     </message>
     <message>
         <source>Resolution: %1</source>
-        <translation>وضوح 1%</translation>
+        <translation>وضوح: %1</translation>
     </message>
     <message>
         <source>Size: %1</source>
-        <translation>سایز 1%</translation>
+        <translation>اندازه: %1</translation>
     </message>
     <message>
         <source>Save</source>
@@ -537,7 +539,7 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Buffering...</source>
-        <translation type="unfinished"></translation>
+        <translation>در حال بافرینگ...</translation>
     </message>
     <message>
         <source>Open folder</source>
@@ -557,7 +559,7 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Parse failed</source>
-        <translation type="unfinished"></translation>
+        <translation>خطا در تجزیه</translation>
     </message>
     <message>
         <source>Mute</source>
@@ -569,11 +571,11 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Track: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ترک: %1</translation>
     </message>
     <message>
         <source>Subtitle %1: %2s</source>
-        <translation>زیرنویس  %1:s2%</translation>
+        <translation>زیرنویس %1: %2s</translation>
     </message>
     <message>
         <source>delayed</source>
@@ -585,7 +587,7 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Speed: %1x</source>
-        <translation>سرعت: x1%</translation>
+        <translation>سرعت: %1x</translation>
     </message>
     <message>
         <source>View</source>
@@ -605,23 +607,23 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Invalid file: %1</source>
-        <translation>فابل نامعتبر : 1%</translation>
+        <translation>فایل نامعتبر: %1</translation>
     </message>
     <message>
         <source>No matching online subtitles</source>
-        <translation type="unfinished"></translation>
+        <translation>هیچ زیرنویس آنلاینی یافت نشد</translation>
     </message>
     <message>
         <source>Cannot open file or stream</source>
-        <translation type="unfinished"></translation>
+        <translation>نمی‌توان فایل یا جریان را باز کرد</translation>
     </message>
     <message>
         <source>Invalid file</source>
-        <translation type="unfinished"></translation>
+        <translation>فایل نامعتبر</translation>
     </message>
     <message>
         <source>No video file found</source>
-        <translation type="unfinished"></translation>
+        <translation>فایل ویدیویی یافت نشد</translation>
     </message>
     <message>
         <source>Film screenshot</source>
@@ -629,7 +631,7 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Taking the screenshots, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>تصاویر را گرفته می‌شود، لطفا منتظر بمانید...</translation>
     </message>
     <message>
         <source>OK</source>
@@ -637,89 +639,90 @@ and whether to restart it?</source>
     </message>
     <message>
         <source>Please insert a CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>لطفا یک سی دی / دی وی دی وارد کنید</translation>
     </message>
     <message>
         <source>Reading DVD files...</source>
-        <translation type="unfinished"></translation>
+        <translation>خواندن فایل‌های دی وی دی...</translation>
     </message>
     <message>
         <source>4K video may be stuck</source>
-        <translation type="unfinished"></translation>
+        <translation>ویدیو 4K ممکن است متوقف شده باشد</translation>
     </message>
     <message>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش به ترتیب</translation>
     </message>
     <message>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش تصادفی</translation>
     </message>
     <message>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش تک</translation>
     </message>
     <message>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>تکرار تک</translation>
     </message>
     <message>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>تکرار لیست</translation>
     </message>
     <message>
         <source>The CD/DVD has been ejected</source>
-        <translation type="unfinished"></translation>
+        <translation>سی دی / دی وی دی اخراج شده است</translation>
     </message>
     <message>
         <source>Please load the video first</source>
-        <translation type="unfinished"></translation>
+        <translation>لطفا قبل از اینکه پخش شود ویدیو را بارگذاری کنید</translation>
     </message>
     <message>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>نمی‌توان دیسک را پخش کرد</translation>
     </message>
     <message>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>نمی‌توان زیرنویس را تنظیم کرد</translation>
     </message>
     <message>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>این عملکرد در این ویدیو پشتیبانی نمی‌شود</translation>
     </message>
     <message>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>همه (*)</translation>
     </message>
     <message>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
-        <translation type="unfinished">زیرنویس (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
+        <translation>زیرنویس (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
         <source>Connection failed</source>
-        <translation type="unfinished"></translation>
+        <translation>اتصال شکست</translation>
     </message>
     <message>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast قطع شد</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished">انصراف</translation>
+        <translation>لغو</translation>
     </message>
     <message>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>راه‌اندازی مجدد</translation>
     </message>
     <message>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>حالت حرفه‌ای فقط برای استفاده حرفه‌ای‌ها است</translation>
     </message>
     <message>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>در طول فرآیند تطبیق، ممکن است مشکلاتی مانند اعوجاج صفحه، انجماد، توقف، پارگی تصویر، 
+عدم همگام‌سازی صدا و ویدیو و خرابی پخش‌کننده رخ دهد. لطفاً با احتیاط استفاده کنید.</translation>
     </message>
 </context>
 <context>
@@ -753,11 +756,11 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     </message>
     <message>
         <source>Duration</source>
-        <translation type="unfinished"></translation>
+        <translation>مدت</translation>
     </message>
     <message>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>نوع</translation>
     </message>
     <message>
         <source>Size</source>
@@ -769,347 +772,348 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     </message>
     <message>
         <source>Codec info</source>
-        <translation type="unfinished"></translation>
+        <translation>اطلاعات کدک</translation>
     </message>
     <message>
         <source>Video CodecID</source>
-        <translation type="unfinished"></translation>
+        <translation>کدک ویدیو ID</translation>
     </message>
     <message>
         <source>Video CodeRate</source>
-        <translation type="unfinished"></translation>
+        <translation>نرخ کدک ویدیو</translation>
     </message>
     <message>
         <source>%1 kbps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 کیلوبیت بر ثانیه</translation>
     </message>
     <message>
         <source>FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>FPS</translation>
     </message>
     <message>
         <source>%1 fps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 فریق در ثانیه</translation>
     </message>
     <message>
         <source>Proportion</source>
-        <translation type="unfinished"></translation>
+        <translation>نسبت</translation>
     </message>
     <message>
         <source>%1</source>
-        <translation type="unfinished">%1</translation>
+        <translation>%1</translation>
     </message>
     <message>
         <source>Audio info</source>
-        <translation type="unfinished"></translation>
+        <translation>اطلاعات صوت</translation>
     </message>
     <message>
         <source>Audio CodecID</source>
-        <translation type="unfinished"></translation>
+        <translation>کدک صوت ID</translation>
     </message>
     <message>
         <source>Audio CodeRate</source>
-        <translation type="unfinished"></translation>
+        <translation>نرخ کدک صوت</translation>
     </message>
     <message>
         <source>Audio digit</source>
-        <translation type="unfinished"></translation>
+        <translation>بیت صوت</translation>
     </message>
     <message>
         <source>%1 bits</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 بیت</translation>
     </message>
     <message>
         <source>Channels</source>
-        <translation type="unfinished"></translation>
+        <translation>کانال ها</translation>
     </message>
     <message>
         <source>%1 channels</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 کانال</translation>
     </message>
     <message>
         <source>Sampling</source>
-        <translation type="unfinished"></translation>
+        <translation>نمونه گیری</translation>
     </message>
     <message>
         <source>%1hz</source>
-        <translation type="unfinished"></translation>
+        <translation>%1hz</translation>
     </message>
     <message>
         <source>%1 bps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 بیت بر ثانیه</translation>
     </message>
 </context>
 <context>
     <name>dmr::MpvProxy</name>
     <message>
         <source>Internal</source>
-        <translation type="unfinished"></translation>
+        <translation>داخلی</translation>
     </message>
 </context>
 <context>
     <name>dmr::Platform_MainWindow</name>
     <message>
         <source>Load successfully</source>
-        <translation type="unfinished">با موفقیت بازگذاری شد</translation>
+        <translation>با موفقیت بازگذاری شد</translation>
     </message>
     <message>
         <source>Load failed</source>
-        <translation type="unfinished">بارگذاری ناموفق بود</translation>
+        <translation>بارگذاری ناموفق بود</translation>
     </message>
     <message>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>نمی‌توان دیسک را پخش کرد</translation>
     </message>
     <message>
         <source>Parse failed</source>
-        <translation type="unfinished"></translation>
+        <translation>خطا در تجزیه</translation>
     </message>
     <message>
         <source>Open folder</source>
-        <translation type="unfinished">باز کردن پوشه</translation>
+        <translation>باز کردن پوشه</translation>
     </message>
     <message>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>همه (*)</translation>
     </message>
     <message>
         <source>Speed: %1x</source>
-        <translation type="unfinished">سرعت: x1%</translation>
+        <translation>سرعت: %1x</translation>
     </message>
     <message>
         <source>Stereo</source>
-        <translation type="unfinished">استریو</translation>
+        <translation>استریو</translation>
     </message>
     <message>
         <source>Left channel</source>
-        <translation type="unfinished">کانال چپ</translation>
+        <translation>کانال چپ</translation>
     </message>
     <message>
         <source>Right channel</source>
-        <translation type="unfinished">کانال راست</translation>
+        <translation>کانال راست</translation>
     </message>
     <message>
         <source>Track: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ترک: %1</translation>
     </message>
     <message>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>نمی‌توان زیرنویس را تنظیم کرد</translation>
     </message>
     <message>
         <source>Subtitle %1: %2s</source>
-        <translation type="unfinished">زیرنویس  %1:s2%</translation>
+        <translation>زیرنویس %1: %2s</translation>
     </message>
     <message>
         <source>delayed</source>
-        <translation type="unfinished">تعویق افتاده</translation>
+        <translation>تعویق افتاده</translation>
     </message>
     <message>
         <source>advanced</source>
-        <translation type="unfinished">پیشرفته</translation>
+        <translation>پیشرفته</translation>
     </message>
     <message>
         <source>Subtitle (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</source>
         <comment>All (*)</comment>
-        <translation type="unfinished">زیرنویس (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
+        <translation>زیرنویس (*.ass *.aqt *.jss *.gsub *.ssf *.srt *.sub *.ssa *.smi *.usf *.idx)</translation>
     </message>
     <message>
         <source>View</source>
-        <translation type="unfinished">نما</translation>
+        <translation>نما</translation>
     </message>
     <message>
         <source>Film screenshot</source>
-        <translation type="unfinished">عکس گرفتن از فیلم</translation>
+        <translation>عکس گرفتن از فیلم</translation>
     </message>
     <message>
         <source>Saved to</source>
-        <translation type="unfinished">ذخیره شده در</translation>
+        <translation>ذخیره شده در</translation>
     </message>
     <message>
         <source>The screenshot is saved</source>
-        <translation type="unfinished">اسکرین شات ذخیره شد</translation>
+        <translation>اسکرین شات ذخیره شد</translation>
     </message>
     <message>
         <source>Failed to save the screenshot</source>
-        <translation type="unfinished">اسکرین شات نتوانست ذخیره شود</translation>
+        <translation>اسکرین شات نتوانست ذخیره شود</translation>
     </message>
     <message>
         <source>Taking the screenshots, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>تصاویر را گرفته می‌شود، لطفا منتظر بمانید...</translation>
     </message>
     <message>
         <source>Reading DVD files...</source>
-        <translation type="unfinished"></translation>
+        <translation>خواندن فایل‌های دی وی دی...</translation>
     </message>
     <message>
         <source>No matching online subtitles</source>
-        <translation type="unfinished"></translation>
+        <translation>هیچ زیرنویس آنلاینی یافت نشد</translation>
     </message>
     <message>
         <source>4K video may be stuck</source>
-        <translation type="unfinished"></translation>
+        <translation>ویدیو 4K ممکن است متوقف شده باشد</translation>
     </message>
     <message>
         <source>OK</source>
-        <translation type="unfinished">باشه</translation>
+        <translation>باشه</translation>
     </message>
     <message>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش به ترتیب</translation>
     </message>
     <message>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش تصادفی</translation>
     </message>
     <message>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش تک</translation>
     </message>
     <message>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>تکرار تک</translation>
     </message>
     <message>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>تکرار لیست</translation>
     </message>
     <message>
         <source>Buffering...</source>
-        <translation type="unfinished"></translation>
+        <translation>در حال بافرینگ...</translation>
     </message>
     <message>
         <source>Mute</source>
-        <translation type="unfinished">بی صدا</translation>
+        <translation>بی صدا</translation>
     </message>
     <message>
         <source>Volume: %1%</source>
-        <translation type="unfinished">صدا %1%</translation>
+        <translation>صدا %1%</translation>
     </message>
     <message>
         <source>Cannot open file or stream</source>
-        <translation type="unfinished"></translation>
+        <translation>نمی‌توان فایل یا جریان را باز کرد</translation>
     </message>
     <message>
         <source>Invalid file</source>
-        <translation type="unfinished"></translation>
+        <translation>فایل نامعتبر</translation>
     </message>
     <message>
         <source>Please insert a CD/DVD</source>
-        <translation type="unfinished"></translation>
+        <translation>لطفا یک سی دی / دی وی دی وارد کنید</translation>
     </message>
     <message>
         <source>No video file found</source>
-        <translation type="unfinished"></translation>
+        <translation>فایل ویدیویی یافت نشد</translation>
     </message>
     <message>
         <source>Please load the video first</source>
-        <translation type="unfinished"></translation>
+        <translation>لطفا قبل از اینکه پخش شود ویدیو را بارگذاری کنید</translation>
     </message>
     <message>
         <source>The CD/DVD has been ejected</source>
-        <translation type="unfinished"></translation>
+        <translation>سی دی / دی وی دی اخراج شده است</translation>
     </message>
     <message>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>این عملکرد در این ویدیو پشتیبانی نمی‌شود</translation>
     </message>
     <message>
         <source>Invalid file: %1</source>
-        <translation type="unfinished">فابل نامعتبر : 1%</translation>
+        <translation>فایل نامعتبر: %1</translation>
     </message>
     <message>
         <source>Connection failed</source>
-        <translation type="unfinished"></translation>
+        <translation>اتصال شکست</translation>
     </message>
     <message>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast قطع شد</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished">انصراف</translation>
+        <translation>لغو</translation>
     </message>
     <message>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>راه‌اندازی مجدد</translation>
     </message>
     <message>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>حالت حرفه‌ای فقط برای استفاده حرفه‌ای‌ها است</translation>
     </message>
     <message>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>در طول فرآیند تطبیق، ممکن است مشکلاتی مانند اعوجاج صفحه، انجماد، توقف، پارگی تصویر، 
+عدم همگام‌سازی صدا و ویدیو و خرابی پخش‌کننده رخ دهد. لطفاً با احتیاط استفاده کنید.</translation>
     </message>
 </context>
 <context>
     <name>dmr::Platform_PlayItemWidget</name>
     <message>
         <source>The file does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>فایل وجود ندارد</translation>
     </message>
 </context>
 <context>
     <name>dmr::Platform_PlaylistWidget</name>
     <message>
         <source>Playlist</source>
-        <translation type="unfinished">لیست پخش</translation>
+        <translation>لیست پخش</translation>
     </message>
     <message>
         <source>Empty</source>
-        <translation type="unfinished">خالی</translation>
+        <translation>خالی</translation>
     </message>
     <message>
         <source>%1 videos</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ویدیو</translation>
     </message>
 </context>
 <context>
     <name>dmr::Platform_ToolboxProxy</name>
     <message>
         <source>Play/Pause</source>
-        <translation type="unfinished">پخش/مکث</translation>
+        <translation>پخش/مکث</translation>
     </message>
     <message>
         <source>Previous</source>
-        <translation type="unfinished">پیشین</translation>
+        <translation>قبلی</translation>
     </message>
     <message>
         <source>Next</source>
-        <translation type="unfinished">بعدی</translation>
+        <translation>بعدی</translation>
     </message>
     <message>
         <source>Fullscreen</source>
-        <translation type="unfinished">تمام صفحه</translation>
+        <translation>تمام صفحه</translation>
     </message>
     <message>
         <source>Playlist</source>
-        <translation type="unfinished">لیست پخش</translation>
+        <translation>لیست پخش</translation>
     </message>
     <message>
         <source>Exit fullscreen</source>
-        <translation type="unfinished">خروج از تمام صفحه</translation>
+        <translation>خروج از تمام صفحه</translation>
     </message>
     <message>
         <source>Pause</source>
-        <translation type="unfinished">مکث</translation>
+        <translation>مکث</translation>
     </message>
     <message>
         <source>Play</source>
-        <translation type="unfinished">پخش</translation>
+        <translation>پخش</translation>
     </message>
     <message>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
 </context>
 <context>
     <name>dmr::PlayItemWidget</name>
     <message>
         <source>The file does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>فایل وجود ندارد</translation>
     </message>
 </context>
 <context>
@@ -1120,7 +1124,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     </message>
     <message>
         <source>%1 videos</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ویدیو</translation>
     </message>
     <message>
         <source>Empty</source>
@@ -1131,39 +1135,39 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <name>dmr::Settings</name>
     <message>
         <source>%1/Movie%2(%3).jpg</source>
-        <translation type="unfinished"></translation>
+        <translation>%1/فیلم%2(%3).jpg</translation>
     </message>
     <message>
         <source>Order play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش به ترتیب</translation>
     </message>
     <message>
         <source>Shuffle play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش تصادفی</translation>
     </message>
     <message>
         <source>Single play</source>
-        <translation type="unfinished"></translation>
+        <translation>پخش تک</translation>
     </message>
     <message>
         <source>Single loop</source>
-        <translation type="unfinished"></translation>
+        <translation>تکرار تک</translation>
     </message>
     <message>
         <source>List loop</source>
-        <translation type="unfinished"></translation>
+        <translation>تکرار لیست</translation>
     </message>
     <message>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>خودکار</translation>
     </message>
     <message>
         <source>Open</source>
-        <translation type="unfinished"></translation>
+        <translation>باز کردن</translation>
     </message>
     <message>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>بستن</translation>
     </message>
 </context>
 <context>
@@ -1202,18 +1206,18 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     </message>
     <message>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>حجم صدا</translation>
     </message>
 </context>
 <context>
     <name>dmr::VolumeButton</name>
     <message>
         <source>Volume</source>
-        <translation type="unfinished"></translation>
+        <translation>حجم صدا</translation>
     </message>
 </context>
 </TS>

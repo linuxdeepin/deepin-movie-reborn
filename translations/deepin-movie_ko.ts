@@ -6,18 +6,19 @@
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="57"/>
         <source>Exit Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast 종료</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="74"/>
         <source>Projecting... 
 Please do not exit the Movie app during the process.</source>
-        <translation type="unfinished"></translation>
+        <translation>프로젝팅 중...
+프로세스 중에는 영화 앱을 종료하지 마세요.</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastshowwidget.cpp" line="102"/>
         <source>Display device</source>
-        <translation type="unfinished"></translation>
+        <translation>디스플레이 장치</translation>
     </message>
 </context>
 <context>
@@ -25,17 +26,17 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="71"/>
         <source>Project to</source>
-        <translation type="unfinished"></translation>
+        <translation>프로젝트 대상</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="369"/>
         <source>Searching for devices...</source>
-        <translation type="unfinished"></translation>
+        <translation>장치를 검색 중...</translation>
     </message>
     <message>
         <location filename="../src/widgets/mircastwidget.cpp" line="378"/>
         <source>No Miracast display devices were found. Please connect the device and your computer to the same WLAN network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast 디스플레이 장치가 발견되지 않았습니다. 장치와 컴퓨터가 동일한 WLAN 네트워크에 연결되어 있도록 해주세요.</translation>
     </message>
 </context>
 <context>
@@ -83,7 +84,7 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="10"/>
         <source>Display countdown in full screen mode</source>
-        <translation type="unfinished"></translation>
+        <translation>전체 화면 모드에서 카운트다운 표시</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="12"/>
@@ -310,42 +311,42 @@ Please do not exit the Movie app during the process.</source>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="61"/>
         <source>Decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>디코딩</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="62"/>
         <source>Auto select (Recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>자동 선택 (권장됨)</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="63"/>
         <source>Hardware decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>하드웨어 디코딩</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="64"/>
         <source>Software decoding</source>
-        <translation type="unfinished"></translation>
+        <translation>소프트웨어 디코딩</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="65"/>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>사용자 정의</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="66"/>
         <source>Decode mode</source>
-        <translation type="unfinished"></translation>
+        <translation>디코딩 모드</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="67"/>
         <source>Video out</source>
-        <translation type="unfinished"></translation>
+        <translation>비디오 출력</translation>
     </message>
     <message>
         <location filename="../src/common/settings_translation.cpp" line="68"/>
         <source>Rendering engine</source>
-        <translation type="unfinished"></translation>
+        <translation>렌더링 엔진</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="328"/>
@@ -378,7 +379,8 @@ Please do not exit the Movie app during the process.</source>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2980"/>
         <source>The custom decoding method needs to be restarted before it can take effect,
 and whether to restart it?</source>
-        <translation type="unfinished"></translation>
+        <translation>커스터마이즈 디코딩 방법은 실행되기 전에 재시작이 필요합니다,
+재시작하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3275"/>
@@ -511,42 +513,42 @@ and whether to restart it?</source>
         <location filename="../src/common/actions.cpp" line="149"/>
         <location filename="../src/common/actions.cpp" line="336"/>
         <source>Playback Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>재생 속도</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="101"/>
         <location filename="../src/common/actions.cpp" line="151"/>
         <location filename="../src/common/actions.cpp" line="338"/>
         <source>0.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>0.5x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="102"/>
         <location filename="../src/common/actions.cpp" line="152"/>
         <location filename="../src/common/actions.cpp" line="339"/>
         <source>1.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.0x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="103"/>
         <location filename="../src/common/actions.cpp" line="153"/>
         <location filename="../src/common/actions.cpp" line="340"/>
         <source>1.2x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.2x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="104"/>
         <location filename="../src/common/actions.cpp" line="154"/>
         <location filename="../src/common/actions.cpp" line="341"/>
         <source>1.5x</source>
-        <translation type="unfinished"></translation>
+        <translation>1.5x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="105"/>
         <location filename="../src/common/actions.cpp" line="155"/>
         <location filename="../src/common/actions.cpp" line="342"/>
         <source>2.0x</source>
-        <translation type="unfinished"></translation>
+        <translation>2.0x</translation>
     </message>
     <message>
         <location filename="../src/common/actions.cpp" line="129"/>
@@ -739,7 +741,7 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="1884"/>
         <location filename="../src/common/mainwindow.cpp" line="3052"/>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>디스크를 재생할 수 없습니다</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="1901"/>
@@ -787,7 +789,7 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2524"/>
         <location filename="../src/common/mainwindow.cpp" line="2541"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>자막을 조정할 수 없습니다</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2529"/>
@@ -843,24 +845,25 @@ and whether to restart it?</source>
         <location filename="../src/common/mainwindow.cpp" line="2891"/>
         <location filename="../src/common/mainwindow.cpp" line="2916"/>
         <source>Cancel</source>
-        <translation type="unfinished">취소</translation>
+        <translation>취소</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2892"/>
         <location filename="../src/common/mainwindow.cpp" line="2917"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>재시작</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2988"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>전문가 모드는 전문가만 사용할 수 있습니다</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="2989"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>적응 과정에서 화면 왜곡, 멈춤, 끊김, 화면 찢어짐, 
+오디오와 비디오 비동기화, 플레이어 충돌 등의 문제가 발생할 수 있습니다. 주의해서 사용하세요.</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3057"/>
@@ -875,7 +878,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5052"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast 연결 해제</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3282"/>
@@ -886,7 +889,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/mainwindow.cpp" line="1945"/>
         <location filename="../src/common/mainwindow.cpp" line="1982"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>모두 (*)</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="3298"/>
@@ -955,7 +958,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5010"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>이 비디오에서는 해당 동작을 지원하지 않습니다</translation>
     </message>
     <message>
         <location filename="../src/common/mainwindow.cpp" line="5045"/>
@@ -1070,7 +1073,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="276"/>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="289"/>
         <source>%1 bps</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bps</translation>
     </message>
     <message>
         <location filename="../src/widgets/movieinfo_dialog.cpp" line="330"/>
@@ -1172,7 +1175,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1982"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3091"/>
         <source>Cannot play the disc</source>
-        <translation type="unfinished"></translation>
+        <translation>디스크를 재생할 수 없습니다</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="1999"/>
@@ -1189,7 +1192,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2035"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2064"/>
         <source>All (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>모두 (*)</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2384"/>
@@ -1226,7 +1229,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2580"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2597"/>
         <source>Unable to adjust the subtitle</source>
-        <translation type="unfinished"></translation>
+        <translation>자막을 조정할 수 없습니다</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2585"/>
@@ -1288,24 +1291,25 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2956"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2981"/>
         <source>Cancel</source>
-        <translation type="unfinished">취소</translation>
+        <translation>취소</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2957"/>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="2982"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>재시작</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3049"/>
         <source>Professional mode is only for professionals to use</source>
-        <translation type="unfinished"></translation>
+        <translation>전문가 모드는 전문가만 사용할 수 있습니다</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3050"/>
         <source>During the adaptation process, there may be issues such as screen distortion, freezing, stuttering, torn images, 
 unsynchronized audio and video, and player crashes. Please use with caution.</source>
-        <translation type="unfinished"></translation>
+        <translation>적응 과정에서 화면 왜곡, 멈춤, 끊김, 화면 찢어짐, 
+오디오와 비디오 비동기화, 플레이어 충돌 등의 문제가 발생할 수 있습니다. 주의해서 사용하세요.</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="3096"/>
@@ -1409,7 +1413,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5038"/>
         <source>The action is not supported in this video</source>
-        <translation type="unfinished"></translation>
+        <translation>이 비디오에서는 해당 동작을 지원하지 않습니다</translation>
     </message>
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5049"/>
@@ -1424,7 +1428,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/common/platform/platform_mainwindow.cpp" line="5080"/>
         <source>Miracast disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast 연결 해제</translation>
     </message>
 </context>
 <context>
@@ -1492,7 +1496,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="1192"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/platform/platform_toolbox_proxy.cpp" line="2136"/>
@@ -1627,7 +1631,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
         <location filename="../src/widgets/toolbox_proxy.cpp" line="1306"/>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2852"/>
         <source>Miracast</source>
-        <translation type="unfinished"></translation>
+        <translation>Miracast</translation>
     </message>
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2299"/>
@@ -1651,7 +1655,7 @@ unsynchronized audio and video, and player crashes. Please use with caution.</so
     <message>
         <location filename="../src/widgets/toolbox_proxy.cpp" line="2835"/>
         <source>Volume</source>
-        <translation type="unfinished">음량</translation>
+        <translation>음량</translation>
     </message>
 </context>
 <context>
