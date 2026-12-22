@@ -148,7 +148,14 @@ TEST_F(MovieProgressIndicatorExtTest, MovieProgressIndicator_Ctor_InitMemberZero
     EXPECT_EQ(ind.m_nElapsed, 0);
     EXPECT_DOUBLE_EQ(ind.m_pert, 0.0);
     EXPECT_EQ(ind.m_fixedSize, QSize(0, 0));
-    EXPECT_EQ(ind.size(), QSize(52, 30));
+    // 控件尺寸 = 构造期 setFixedSize 的公式值(字体度量派生), 期望值与
+    // 源码同源计算, 不写死魔法数: 容器 fontconfig 缺字体时 fm.height()
+    // 与集群不同(#1094 实测容器 26 vs 集群 30), 写死即假失败
+    QFont f;
+    f.setPixelSize(14);
+    QFontMetrics fm(f);
+    const QSize expected(qMax(52, fm.horizontalAdvance("999:99")), fm.height() + 10);
+    EXPECT_EQ(ind.size(), expected);
 }
 
 // ═══════════════════════════════════════════════════════════════

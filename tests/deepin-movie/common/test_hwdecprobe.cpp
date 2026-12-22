@@ -55,6 +55,9 @@ struct AvFuncs
     void (*freeContext)(AVCodecContext **) = nullptr;
     const AVCodecHWConfig *(*getHwConfig)(const AVCodec *, int) = nullptr;
     AVHWDeviceType (*iterateTypes)(AVHWDeviceType) = nullptr;
+    int (*createDevice)(AVBufferRef **, AVHWDeviceType, const char *,
+                        AVDictionary *, unsigned) = nullptr;
+    void (*bufferUnref)(AVBufferRef **) = nullptr;
 
     static AvFuncs &instance()
     {
@@ -73,6 +76,12 @@ struct AvFuncs
                 avcodec.resolve("avcodec_get_hw_config"));
             f.iterateTypes = reinterpret_cast<AVHWDeviceType (*)(AVHWDeviceType)>(
                 avutil.resolve("av_hwdevice_iterate_types"));
+            f.createDevice = reinterpret_cast<int (*)(AVBufferRef **, AVHWDeviceType,
+                                                      const char *, AVDictionary *,
+                                                      unsigned)>(
+                avutil.resolve("av_hwdevice_ctx_create"));
+            f.bufferUnref = reinterpret_cast<void (*)(AVBufferRef **)>(
+                avutil.resolve("av_buffer_unref"));
             return f;
         }();
         return f;
@@ -84,14 +93,32 @@ bool vaapiAvailable()
     const AVCodec *dec = AvFuncs::instance().findDecoder(AV_CODEC_ID_H264);
     if (!dec)
         return false;
+    bool declared = false;
     for (int j = 0;; ++j) {
         const AVCodecHWConfig *cfg = AvFuncs::instance().getHwConfig(dec, j);
         if (!cfg)
-            return false;
+            break;
         if ((cfg->methods & AV_CODEC_HW_CONFIG_METHOD_HW_DEVICE_CTX) &&
-                cfg->device_type == AV_HWDEVICE_TYPE_VAAPI)
-            return true;
+                cfg->device_type == AV_HWDEVICE_TYPE_VAAPI) {
+            declared = true;
+            break;
+        }
     }
+    if (!declared)
+        return false;
+    // 能力声明 ≠ 设备可用: 离屏容器无 DRM 渲染节点时 libavcodec 仍声明
+    // VAAPI 能力, 但设备初始化失败(#1094 实测 hwDecoderInit 返回 -542398533,
+    // 旧预检漏过)。此处真创建一次设备, 与 hwDecoderInit 同路径, 不可用即
+    // 跳过(环境不存在时跳过先例: 72cc96b mwDeconstruction)。
+    if (!AvFuncs::instance().createDevice)
+        return false;
+    AVBufferRef *ref = nullptr;
+    if (AvFuncs::instance().createDevice(&ref, AV_HWDEVICE_TYPE_VAAPI,
+                                         nullptr, nullptr, 0) < 0)
+        return false;
+    if (ref)
+        AvFuncs::instance().bufferUnref(&ref);
+    return true;
 }
 
 class HwdecProbeTest : public ::testing::Test

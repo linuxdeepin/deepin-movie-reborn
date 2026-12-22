@@ -344,11 +344,21 @@ TEST(boost_dm_lib2, bdl2_engine_idleSafeGetters_returnDefaults)
     e->_current = saved;
 }
 
+// 无后端语义受控化: sub-codepage 是 mpv 运行期属性, "未加载字幕时的实际值"
+// 随 mpv 版本/环境漂移(#1094 容器实测返回 UTF-8, 桌面返回 auto)。沿用
+// bdl2_engine_idleSafeGetters_returnDefaults 的 _current 分离范式, 精确
+// 复现用例名的"无后端"前提, 使断言只验证 PlayerEngine 的空后端回退分支
+// (→ auto), 在任意环境下确定。
+// 注意: 不能对 MpvProxy::subCodepage 打桩——它是 Backend 的虚函数, ADDR
+// stub 对 vtable offset memcpy 会崩(test_mainwindow.cpp:2047 有实证)。
 TEST(boost_dm_lib2, bdl2_engine_subCodepage_returnsAutoWhenNoBackend)
 {
     PlayerEngine *e = bdl2_engine();
     ASSERT_NE(e, nullptr);
+    Backend *saved = e->_current;
+    e->_current = nullptr;
     EXPECT_EQ(e->subCodepage().toStdString(), "auto");
+    e->_current = saved;
 }
 
 TEST(boost_dm_lib2, bdl2_engine_aid_sid_zeroWhenIdle)
