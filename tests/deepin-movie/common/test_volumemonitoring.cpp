@@ -209,7 +209,8 @@ TEST_F(VolumeMonitoringTest, timeoutSlot_sinkInterfaceInvalid_returnsEarly)
     st.sinkInputs = QVariant::fromValue(
         QList<QDBusObjectPath>{QDBusObjectPath(QStringLiteral("/ut/sink1"))});
     st.sinkName = QVariant(QStringLiteral("deepin-movie"));  // 命中匹配
-    st.calls = 1;
+    st.calls = 0;   // 计数从 0 起: 期望 2 = 1(SinkInputs) + 1(Name 命中);
+                    // 原值 1 使本轮实际恒为 3, 假失败(#1094 容器首跑即暴露)
     s_stubState = &st;
     m_stub.set_lamda(&DBusUtils::readDBusProperty,
                      [](const QString &s, const QString &p, const QString &i, const char *m) {

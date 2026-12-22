@@ -501,11 +501,21 @@ PlayerEngine *ut_createPlayerEngine(Stub &stub)
 // ============================ mpv_init ============================
 // 源码路径：src/backends/mpv/mpv_proxy.cpp mpv_init()
 
+// 容器内跑在虚拟机(/proc/cpuinfo 含 hypervisor) → mpv_init 的 AUTO 分支走
+// isVirtualMachine 分支(只设 vo=x11, 不设 hwdec), 与物理机走 else 分支
+// (设 hwdec=auto) 行为不同 → #1094 容器实测 m_mapWaitSet 无 hwdec 假失败。
+// 桩死 QIODevice::readAll 返回空, 使 cpuInfo.readAll().contains("hypervisor")
+// 恒为 false, 让用例在容器与物理机上都走同一分支(用例语义即 AUTO 模式设
+// hwdec=auto)。readAll 为非虚函数, 与 QProcess::readAllStandardOutput 同款
+// ADDR 桩先例(本文件 isSpecialHWHardware 用例)。
+static QByteArray ut_qioReadAll_empty_stub(void *) { return QByteArray(); }
+
 // BUG376907：AUTO 模式 + 合成器开启，hwdec 应保留 "auto"（isCanHwdec 默认 true 不拦截），
 // 且 composited 模式最终 vo 必须回退为 libmpv
 TEST_F(MpvProxyTest, mpv_init_AutoModeCompositedKeepsHwdecAuto)
 {
     Stub stub;
+    stub.set(ADDR(QIODevice, readAll), ut_qioReadAll_empty_stub);
     MpvProxy *proxy = ut_createProxy(stub, nullptr, true);
     ASSERT_NE(nullptr, proxy);
     proxy->m_decodeMode = DecodeMode::AUTO;
