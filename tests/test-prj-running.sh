@@ -149,7 +149,11 @@ case_names() {  # $1=源码目录 $2=套件名
 # $1=rundir $2=exe $3=filter $4=超时秒 $5=目标xml $6=内置xml $7=runner数组名
 # 返回 0 表示该次运行完成(rc<128)或已产出有效 XML
 run_once() {
-    local rundir="$1" exe="$2" filter="$3" tmo="$4" dst="$5" fixed="$6" runner="$7" rc
+    local rundir="$1" exe="$2" filter="$3" tmo="$4" dst="$5" fixed="$6" rc
+    shift 6
+    # runner 可能是多元素数组（xvfb-run + env VAR=1），必须以数组形式传递；
+    # #619 实证标量传参只收到首元素，env LIBGL_ALWAYS_SOFTWARE 等全部丢失
+    local runner=("$@")
     rm -f "${fixed}"
     ( cd "${rundir}" && "${runner[@]}" timeout -k 5 -s ABRT "${tmo}" "./${exe}" --gtest_filter="${filter}" )
     rc=$?
@@ -165,7 +169,10 @@ run_once() {
 # 分片运行一个纯 gtest 测试二进制 (通过 --gtest_filter 注入套件过滤)
 # 参数: $1=构建子目录 $2=可执行名 $3=测试源码目录 $4=XML 文件前缀 $5=runner数组名
 run_chunked_suite() {
-    local sub="$1" exe="$2" srcdir="$3" prefix="$4" runner="$5"
+    local sub="$1" exe="$2" srcdir="$3" prefix="$4"
+    shift 4
+    # 接收剩余参数为 runner 数组（#619: 位置参数 runner="$5" 只收到首元素）
+    local runner=("$@")
     local rundir="${build_path}/tests/${sub}"
     if [ ! -x "${rundir}/${exe}" ]; then
         echo "WARNING: ${rundir}/${exe} not found, skip ${exe}"
@@ -196,7 +203,7 @@ run_chunked_suite() {
         for attempt in 1 2; do
             echo ">>> ${exe} chunk $((i / CHUNK + 1)) attempt ${attempt}: suites [${i}-${last}]"
             clean_user_state
-            if run_once "${rundir}" "${exe}" "${filter}" 900 "${xml}" "${fixedxml}" "${runner}"; then
+            if run_once "${rundir}" "${exe}" "${filter}" 900 "${xml}" "${fixedxml}" "${runner[@]}"; then
                 ok=1
                 break
             fi
@@ -214,7 +221,7 @@ run_chunked_suite() {
                 for attempt in 1 2; do
                     echo ">>> ${exe} suite [${s}] attempt ${attempt}"
                     clean_user_state
-                    if run_once "${rundir}" "${exe}" "${s}.*" 600 "${sxml}" "${fixedxml}" "${runner}"; then
+                    if run_once "${rundir}" "${exe}" "${s}.*" 600 "${sxml}" "${fixedxml}" "${runner[@]}"; then
                         sok=1
                         break
                     fi
@@ -227,7 +234,7 @@ run_chunked_suite() {
                     for c in "${cases[@]}"; do
                         cxml="${build_path}/report/${prefix}_c$(printf '%03d' "${j}")_${c}.xml"
                         clean_user_state
-                        if run_once "${rundir}" "${exe}" "${s}.${c}" 240 "${cxml}" "${fixedxml}" "${runner}" >/dev/null 2>&1; then
+                        if run_once "${rundir}" "${exe}" "${s}.${c}" 240 "${cxml}" "${fixedxml}" "${runner[@]}" >/dev/null 2>&1; then
                             :
                         else
                             echo "WARNING: ${exe} case ${s}.${c} hung/crashed alone, excluded from stats"
