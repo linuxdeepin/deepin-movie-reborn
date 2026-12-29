@@ -152,6 +152,10 @@ void mwa_stubMenus(stub_ext::StubExt &st)
            reinterpret_cast<MwaMenuExec2>(&mwa_menu_exec_point));
 }
 
+void mwa_toggleRoundedClip_noop(bool)
+{
+}
+
 // dvdDevice 空/非空桩(沿用 test_mainwindow.cpp 的裸函数 + stub.set 模式,
 // const 成员函数经 typedef 转换)
 QString mwa_dvdDevice_empty(CommandLineManager *)
@@ -632,14 +636,25 @@ TEST(mw_uimode_ext, toggleUIMode_maximizedFirstNormal)
 {
     MainWindow *w = dApp->getMainWindow();
     ASSERT_TRUE(w);
+    // CI 的 Xvfb 无窗口管理器, showMaximized 触发 GL 纹理路径 4 秒内段
+    // 错误(UT #1909 实测, 早于任何桩生效点), 该分支的真身覆盖交由
+    // 带真实显示/WM 的环境承担
+    if (qgetenv("DMR_UT_XVFB") == "1") {
+        GTEST_SKIP() << "maximized GL transitions crash on WM-less Xvfb";
+    }
     mwa_restoreNormal(w);
 
-    // 最大化 -> toggleUIMode: showNormal+hide+100ms 单发递归分支
+    // 最大化 -> toggleUIMode: showNormal+hide+100ms 单发递归分支。
+    // CI(Xvfb 无 WM + 软 GL) 下 toggleUIMode 经引擎进入 mpv GL 纹理路径会
+    // 挂死, 桩掉引擎的圆角切换(平台孪生用例同款修复)
     w->showMaximized();
     QTest::qWait(250);
     w->m_bStartMini = false;
     stub_ext::StubExt st;
     st.set_lamda(ADDR(ToolboxProxy, getbAnimationFinash), mwa_animFinished);
+    typedef void (*MwaTrcFptr)(PlayerEngine *, bool);
+    st.set(reinterpret_cast<MwaTrcFptr>(&PlayerEngine::toggleRoundedClip),
+           reinterpret_cast<MwaTrcFptr>(&mwa_toggleRoundedClip_noop));
     w->m_bStartAnimation = false;
     EXPECT_NO_FATAL_FAILURE(w->toggleUIMode());
     QTest::qWait(400);   // 等 singleShot 递归完成
@@ -650,6 +665,11 @@ TEST(mw_uimode_ext, toggleUIMode_dockedHintBranches)
 {
     MainWindow *w = dApp->getMainWindow();
     ASSERT_TRUE(w);
+    // 停靠判定未命中时会落入真实 toggleUIMode(含 GL 路径), 同样在无 WM
+    // 的 CI Xvfb 下不稳定, 与 maximized 用例保持一致跳过
+    if (qgetenv("DMR_UT_XVFB") == "1") {
+        GTEST_SKIP() << "dock-miss fallback reaches GL paths on Xvfb";
+    }
     mwa_restoreNormal(w);
     const QRect avail = qApp->primaryScreen()->availableGeometry();
 
@@ -659,6 +679,9 @@ TEST(mw_uimode_ext, toggleUIMode_dockedHintBranches)
     {
         stub_ext::StubExt st;
         st.set_lamda(ADDR(ToolboxProxy, getbAnimationFinash), mwa_animFinished);
+        typedef void (*MwaTrcFptr2)(PlayerEngine *, bool);
+        st.set(reinterpret_cast<MwaTrcFptr2>(&PlayerEngine::toggleRoundedClip),
+               reinterpret_cast<MwaTrcFptr2>(&mwa_toggleRoundedClip_noop));
         w->m_bStartAnimation = false;
         EXPECT_NO_FATAL_FAILURE(w->toggleUIMode());
     }
@@ -672,6 +695,9 @@ TEST(mw_uimode_ext, toggleUIMode_dockedHintBranches)
     {
         stub_ext::StubExt st;
         st.set_lamda(ADDR(ToolboxProxy, getbAnimationFinash), mwa_animFinished);
+        typedef void (*MwaTrcFptr2)(PlayerEngine *, bool);
+        st.set(reinterpret_cast<MwaTrcFptr2>(&PlayerEngine::toggleRoundedClip),
+               reinterpret_cast<MwaTrcFptr2>(&mwa_toggleRoundedClip_noop));
         w->m_bStartAnimation = false;
         EXPECT_NO_FATAL_FAILURE(w->toggleUIMode());
     }

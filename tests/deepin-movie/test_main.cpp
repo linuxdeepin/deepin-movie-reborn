@@ -57,6 +57,8 @@
 #include <QJsonArray>
 #include <QProcess>
 #include <QStandardPaths>
+#include <QFile>
+#include <unistd.h>
 #include <gtest/gtest.h>
 
 #include "stub/stubext.h"
@@ -175,17 +177,40 @@ protected:
 
 TEST_F(MainFunctionsTest, runSingleInstance_lockAndPath)
 {
-    // Act + Assert: 非 root 用户走 AppConfigLocation, lockf 成功
+    // Act + Assert: lockf 成功 (root 走 /tmp/deepin-movie, 非 root 走
+    // AppConfigLocation; CI 容器以 root 运行, 两条路径都必须通过)
     EXPECT_TRUE(runSingleInstance());
     // 同进程重复调用: lockf 记录锁进程内可重入, 仍返回 true
     EXPECT_TRUE(runSingleInstance());
 
-    // open 失败分支: 指向不可创建目录 (无系统路径写入)
-    m_stub.set_lamda(&Dtk::Core::DStandardPaths::writableLocation,
-                     [](QStandardPaths::StandardLocation) -> QString {
-                         return QStringLiteral("/proc/1/ut-t19-no-such-dir");
-                     });
-    EXPECT_FALSE(runSingleInstance());
+    // open 失败分支: 让锁文件路径 open() 必然失败 (EISDIR)。
+    // root 环境下 runSingleInstance 硬编码 /tmp/deepin-movie, 不经过
+    // DStandardPaths::writableLocation, 桩该接口无效 (UT #1909 实测)。
+    // 前两步断言已把锁文件创建为普通文件, 这里先移除它, 再把锁文件
+    // 位置占位为目录, open 即 EISDIR; 用例结束恢复原状。
+    const QString lockParent = (getuid() == 0)
+        ? QStringLiteral("/tmp/deepin-movie")
+        : Dtk::Core::DStandardPaths::writableLocation(
+              QStandardPaths::AppConfigLocation);
+    const QString lockPath = lockParent + QStringLiteral("/single");
+    ASSERT_TRUE(QFile::exists(lockPath));
+    ASSERT_TRUE(QFile::remove(lockPath));
+    ASSERT_TRUE(QDir().mkpath(lockPath));
+
+    EXPECT_FALSE(runSingleInstance());            // open 目录 -> EISDIR
+
+    ASSERT_TRUE(QDir(lockParent).rmdir(QStringLiteral("single")));
+
+    if (getuid() != 0) {
+        // 仅非 root 额外覆盖 DStandardPaths 指向不可创建目录的分支
+        m_stub.set_lamda(&Dtk::Core::DStandardPaths::writableLocation,
+                         [](QStandardPaths::StandardLocation) -> QString {
+                             return QStringLiteral("/proc/1/ut-t19-no-such-dir");
+                         });
+        EXPECT_FALSE(runSingleInstance());
+        m_stub.reset(&Dtk::Core::DStandardPaths::writableLocation);
+        EXPECT_TRUE(runSingleInstance());         // 桩移除后恢复真实锁
+    }
 }
 
 // --- getFunctionMovieName ----------------------------------------------------------
