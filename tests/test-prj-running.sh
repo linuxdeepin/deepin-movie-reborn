@@ -130,16 +130,20 @@ clean_user_state() {
     rm -rf "${HOME}/Pictures/DMovie"
 }
 
-# 从测试源码 TEST/TEST_F 宏提取套件名/用例名 (入口文件本身无 TEST 宏)
+# 从测试源码 TEST/TEST_F 宏提取套件名/用例名。
+# 注意: test_main* 入口文件也要纳入枚举——deepin-movie/test_main.cpp 的
+# MainFunctionsTest (T19) 定义了 12 个用例, 排除它会让该套件永远不被
+# 任何分片运行 (main.cpp 覆盖率归零); platform/ut_dmr 的入口无 TEST 宏,
+# 纳入枚举无副作用。
 suite_names() {
-    find "$1" -name '*.cpp' ! -name 'test_main*' \
+    find "$1" -name '*.cpp' \
         -exec grep -hE '^TEST(_F)?\([[:space:]]*[A-Za-z0-9_]+[[:space:]]*,' {} + 2>/dev/null \
         | sed -E 's/^TEST(_F)?\([[:space:]]*([A-Za-z0-9_]+)[[:space:]]*,.*/\2/' \
         | grep -E '^[A-Za-z0-9_]+$' | sort -u
 }
 
 case_names() {  # $1=源码目录 $2=套件名
-    find "$1" -name '*.cpp' ! -name 'test_main*' \
+    find "$1" -name '*.cpp' \
         -exec grep -hE "^TEST(_F)?\([[:space:]]*$2[[:space:]]*," {} + 2>/dev/null \
         | sed -E "s/^TEST(_F)?\([[:space:]]*[A-Za-z0-9_]+[[:space:]]*,[[:space:]]*([A-Za-z0-9_]+).*/\2/" \
         | grep -E '^[A-Za-z0-9_]+$'
